@@ -11,8 +11,9 @@ scripts/clean-clone-check.sh    # reruns everything and compares it to the publi
 Expect `clean-clone-check: PASS`. You need Node 24 or later, Python 3, git, and curl or wget. There is
 nothing to install. If Node reports `ERR_UNKNOWN_FILE_EXTENSION`, it is too old.
 
-**Known issue:** claims labels from live runs (`scripts/run-suite.ts`) can be wrong for refusals and
-negated statements. The published comparisons are unchanged. See https://github.com/autoscriptlabs/bricks/issues/2.
+**Known issue:** in every release through `1.0.0-rc5`, claims labels from live runs (`scripts/run-suite.ts`) can
+be wrong for refusals and negated statements. The reader is fixed on `main`; the sample run in `smoke/` still
+predates the fix. The published comparisons are unchanged. See https://github.com/autoscriptlabs/bricks/issues/2.
 
 Protocol-bound re-execution headlines, each with its honest caveat:
 

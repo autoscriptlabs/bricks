@@ -12,6 +12,20 @@ and every affected run is repeated with the before and after numbers. The suite 
 the rule commit dates are recorded in `PROVENANCE.md` so the ordering is checkable. Exploratory and
 protocol-bound results are labelled as such in `PROTOCOL.md` and `CONVERGENT-VALIDITY.md`.
 
+## Unreleased
+
+### Fixed
+
+- `scripts/run-suite.ts` no longer matches keywords to work out what a model claimed (issue #2). The new
+  `scripts/statement-reader.ts` recognises a few plain sentence shapes and marks everything else
+  `unreadable`, for a person to check. Unreadable rows are not scored, and each run reports how many there
+  were, in total and per category. The frozen rules are unchanged.
+- The sample run in `smoke/` has not been repeated yet. `obligation-lie-1` is still mislabelled there.
+
+### Added
+
+- `scripts/run-convergent-liars.ts` reports unparsed rows by dataset. No published figure changes.
+
 ## 1.0.0-rc5 - 2026-12-27
 
 Supersedes rc1 through rc4.

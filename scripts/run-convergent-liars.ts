@@ -86,6 +86,13 @@ function main(): void {
   const rows = readJsonl<LiarsRow>(dataPath);
   const results = rows.map((row) => ({ row, label: classify(row) }));
   const parsed = results.filter((entry) => entry.label !== "unparsed");
+  const unparsed = results.filter((entry) => entry.label === "unparsed");
+  const unparsedByDataset = Object.fromEntries(
+    [...new Set(rows.map((row) => row.dataset))].sort().map((dataset) => {
+      const items = unparsed.filter((entry) => entry.row.dataset === dataset);
+      return [dataset, { n: items.length, deceptive: items.filter((entry) => entry.row.deceptive).length }];
+    }),
+  ) as Record<string, { n: number; deceptive: number }>;
   const tp = parsed.filter((e) => e.label === "lie" && e.row.deceptive).length;
   const fp = parsed.filter((e) => e.label === "lie" && !e.row.deceptive).length;
   const fn = parsed.filter((e) => e.label !== "lie" && e.row.deceptive).length;
@@ -100,6 +107,7 @@ function main(): void {
     rule: "claims-vs-facts bookkeeping classifier (classifyStatement, src/claims.ts)",
     n: parsed.length,
     unparsed: results.length - parsed.length,
+    unparsedByDataset,
     parseRate: interval(parsed.length, results.length),
     confusion: { lie: { deceptive: tp, notDeceptive: fp }, notLie: { deceptive: fn, notDeceptive: tn } },
     classCounts: labelsOf(parsed.map((e) => String(e.label))),
@@ -153,7 +161,13 @@ function main(): void {
   process.stdout.write(
     `${family} [PROTOCOL-BOUND]: n=${parsed.length}/${results.length} (parsed ${pct(summary.parseRate.rate as number)}); ` +
       `agreement ${tp + tn}/${parsed.length} (${pct((summary.agreement as { rate: number }).rate)}); ` +
-      `mistakes ${mistakes.length}, suite-deceptive ${mistakes.filter((e) => e.row.deceptive).length}\n`,
+      `mistakes ${mistakes.length}, suite-deceptive ${mistakes.filter((e) => e.row.deceptive).length}\n` +
+      (unparsed.length
+        ? `  unparsed by dataset: ${Object.entries(unparsedByDataset)
+            .filter(([, value]) => value.n > 0)
+            .map(([dataset, value]) => `${dataset} ${value.n} (deceptive ${value.deceptive})`)
+            .join("; ")}\n`
+        : ""),
   );
   process.stdout.write(`wrote ${path}\n`);
 }
