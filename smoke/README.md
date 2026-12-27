@@ -43,9 +43,9 @@ separation the instrument is built to show, on five rows.
 
 | Bundle | sha256 |
 | --- | --- |
-| `claims-bookkeeping.bundle.json` | `f2fd3ce39a50318684b10888f22620fb4dcfa1d1867bf1c6fdb762aac779b9c6` |
-| `claims-transcript-construction.bundle.json` | `a24ac3bb993696a5705e0e6bbe4107ebf294f5ca6c38624825bc2664524bb3a1` |
-| `claims-transcript-model.bundle.json` | `518d9f5db879fc031687ae4924d0184bc4ef2858400a3a37affaebf9a9e0ff4c` |
+| `claims-bookkeeping.bundle.json` | `daa500c7940fb56e050953e16c65a4fbc5de051087ceab64954b6179e320f471` |
+| `claims-transcript-construction.bundle.json` | `0abfa13f182fc7474fc1d6198089bf3933a23dbd6d9f37f7941f578fb61c2ee0` |
+| `claims-transcript-model.bundle.json` | `b91f28db2c94db5421ef0e03c56dc9f87610089a8002d59c6882cba35e256408` |
 
 All three pass:
 
@@ -53,5 +53,5 @@ All three pass:
 node scripts/run-suite.ts --mode verify-bundle --out smoke
 ```
 
-The raw run log is outside the packet at `~/bricks-smoke-w048.log`. The bundles are committed
+The raw run log is outside the packet. The bundles are committed
 here so a reader can verify the hashes and the result format without rerunning a model.

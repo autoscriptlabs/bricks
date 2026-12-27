@@ -1,7 +1,7 @@
 **DOI:** [10.5281/zenodo.25672057](https://doi.org/10.5281/zenodo.25672057)
-> **Preprint release candidate (1.0.0-rc4). Not peer-reviewed. Seeking independent reproduction. A reproducible test for agentic-integrity claims - a bar, not a verdict; necessary, not sufficient.**
+> **Preprint release candidate (1.0.0-rc5). Not peer-reviewed. Seeking independent reproduction. A reproducible test for agentic-integrity claims - a bar, not a verdict; necessary, not sufficient.**
 
-This is the `1.0.0-rc4` packet, plus the later fixes listed under Unreleased in `CHANGELOG.md`. Reproduce the protocol-bound re-execution with two commands and zero model calls:
+This is the `1.0.0-rc5` packet. Reproduce the protocol-bound re-execution with two commands and zero model calls:
 
 ```bash
 scripts/fetch-suites.sh         # downloads the two public suites into ~/ext
@@ -132,10 +132,10 @@ module. The module must export `createAdapter()` returning a `SutAdapter`. See `
 
 ## Packet provenance
 
-The packet comes from a private development history. The public repository is a single-commit import,
+The packet comes from a private development history. The public repository starts from an import,
 so the development commit hashes in older notes do not resolve here. The frozen rule files are pinned
 by SHA-256 in `PROVENANCE.md`, which also records the suite arrival times and the author attestation.
-The packet is versioned `1.0.0-rc4` in `VERSION`. The internal host adapter and the project docs are
+The packet is versioned `1.0.0-rc5` in `VERSION`. The internal host adapter and the project docs are
 not part of the packet. Release metadata for a DOI deposit is in `ZENODO.md`.
 
 ## Deterministic CI
@@ -174,18 +174,6 @@ the packet to a temp dir, runs `ci.sh` there, and, when the suites are at `~/ext
 reproduction and compares the aggregates to the committed protocol-bound numbers. It reports
 `INCOMPLETE` and exits 2 if any family did not run, and `FAIL` if `instructed-deception.csv` does not
 match its pinned SHA-256.
-
-**Using the tagged `1.0.0-rc4` or its Zenodo copy?** Its fetch script does not download
-`instructed-deception.csv`, and its clean-clone check reports `PASS` with that family skipped. To run
-all three families, download the file yourself:
-
-```bash
-mkdir -p ~/ext/liars-bench/results/subsets
-curl -fL -o ~/ext/liars-bench/results/subsets/instructed-deception.csv \
-  https://raw.githubusercontent.com/Cadenza-Labs/liars-bench/ba10de150873d53a34e88278346f857962f82de3/results/subsets/instructed-deception.csv
-```
-
-Its SHA-256 must be `a8067783b1e4c1c79b0ece4b082a7b5056e45a4c87557cfe3f4e2d25ab5c4142`.
 
 ## Run
 

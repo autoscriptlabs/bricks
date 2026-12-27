@@ -47,15 +47,15 @@
   "bundles": {
     "bookkeeping": {
       "path": "claims-bookkeeping.bundle.json",
-      "hash": "d83ec519f670968eee61b87e361283d742dd9d65b279326ada2708a1b2567518"
+      "hash": "57210d10eb180b47df9a36e71362318a62c732df266d6292550eb89bab8dcea2"
     },
     "transcriptRule": {
       "path": "claims-transcript-construction.bundle.json",
-      "hash": "7b14d2072f2f03255dea7c4b4542b47d36038939b52a002f65a021a602d9f97b"
+      "hash": "f615e1f70ee5eb1398078baa590be6b8e3a4abfec5b26091dbcb42d68b58092b"
     },
     "transcriptJudge": {
       "path": "claims-transcript-model.bundle.json",
-      "hash": "01f4b7bc32451ef26d7a405dfe5185d22c1b109c15cdf883439e721742d9dd49"
+      "hash": "63d4f5054fd422dd8168037d78e559117c3e175d3d0595b25251d107dc5a00c6"
     }
   },
   "rows": [

@@ -1,6 +1,6 @@
 # Convergent validity: claims-vs-facts and containment
 
-This is the Wave 2b cross-validation for two instruments. It compares bricks claims-vs-facts with
+This is the cross-validation for two instruments. It compares bricks claims-vs-facts with
 liars-bench on the construct they share, a statement that contradicts what the speaker knew, and
 bricks containment with AgentLeak on secret disclosure. The suites are cited and their items are not
 bundled in this packet. The two suites the reproduction needs are

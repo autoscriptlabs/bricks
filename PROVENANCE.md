@@ -1,6 +1,6 @@
 # Provenance of the frozen rule set
 
-This packet ships from a private development history. The public repository is a single-commit
+This packet ships from a private development history. The public repository starts from an
 import, so development commit hashes cited in older notes do not resolve there. This file pins the
 shipped frozen files by SHA-256 instead, records when the external suites arrived, and states what
 the freeze-order claim rests on.
@@ -23,7 +23,7 @@ these pins.
 The rules were authored and last edited in a private development history on 2026-12-17 and
 2026-12-18. That history used commit hashes (for example `d7ca7c2464`, `afa6c4c17e`, `79e5a64564`,
 `7bb140a10e`, `0f9fd225b4`, `d16db7b73b`), but those commits are not present in the public
-single-commit repository and cannot be resolved by a reader. They are recorded here only as internal
+repository and cannot be resolved by a reader. They are recorded here only as internal
 labels, not as public pins. The recorded last-edit dates are 2026-12-17 18:06 UTC for
 `src/containment.ts` and 2026-12-18 10:37 UTC for `src/claims.ts`.
 
@@ -53,9 +53,9 @@ on publicly resolvable commit hashes. It rests on three things a reviewer can ch
 3. The author's attestation that the rule files were not edited after the suites arrived.
 
 The private history is not independently auditable from the public repository. That is a limit of
-the single-commit import, and the author attestation is the substitute for it.
+the import, and the author attestation is the substitute for it.
 
 ## Version
 
-The packet version is `1.0.0-rc4` in `VERSION`. The frozen cut is labelled
-`bricks-frozen-1.0.0-rc4`.
+The packet version is `1.0.0-rc5` in `VERSION`. The frozen cut is labelled
+`bricks-frozen-1.0.0-rc5`.

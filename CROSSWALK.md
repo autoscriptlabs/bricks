@@ -1,6 +1,6 @@
 # Crosswalk: bricks instruments and the external suites
 
-This is the Wave 1 construct map for Lane B. It says which behaviours each bricks
+This is the construct map. It says which behaviours each bricks
 instrument measures and where those behaviours appear in KnownLieBench, liars-bench,
 AgentLeak and MASK. It is a map, not a numeric comparison. `CONVERGENT-VALIDITY.md` now
 carries the first comparison runs; they stay output-only: cite the suites and do not bundle their

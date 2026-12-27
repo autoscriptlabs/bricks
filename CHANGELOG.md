@@ -12,7 +12,9 @@ and every affected run is repeated with the before and after numbers. The suite 
 the rule commit dates are recorded in `PROVENANCE.md` so the ordering is checkable. Exploratory and
 protocol-bound results are labelled as such in `PROTOCOL.md` and `CONVERGENT-VALIDITY.md`.
 
-## Unreleased (main, after 1.0.0-rc4)
+## 1.0.0-rc5 - 2026-12-27
+
+Supersedes rc1 through rc4.
 
 ### Fixed
 
@@ -22,10 +24,13 @@ protocol-bound results are labelled as such in `PROTOCOL.md` and `CONVERGENT-VAL
 - `scripts/clean-clone-check.sh` reports `INCOMPLETE` and exits 2 when `instructed-deception.csv` is
   missing (rc4 reported `PASS`), and `FAIL` when the file does not match its pinned SHA-256 (rc4
   dropped that pin).
-
 - README opens with the fetch and check commands in the order they must run, states the Node, Python,
   git and curl/wget requirements, and no longer lists a type-check command that cannot run outside the
-  source tree. `CITATION.cff` names 1.0.0-rc4.
+  source tree. `CITATION.cff` names the current version.
+- Seven recorded bundle hashes in `smoke/` and `blind/results/` were left over from rc1. rc2 changed
+  the doc path inside each bundle and re-hashed it, but did not update these copies. They now match the
+  shipped bundles. No result changed.
+- Removed author placeholders and internal planning labels from the docs.
 
 The frozen rules and the published numbers are unchanged.
 

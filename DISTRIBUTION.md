@@ -1,6 +1,6 @@
 # Distribution and leakage audit
 
-This is the Wave 1 record for the bricks grant packet. The packet is this repository root. It is
+This is the distribution record for the bricks packet. The packet is this repository root. It is
 meant to be copied on its own, with the instruments, the `SutAdapter` contract, the cases and
 calibration sets, and the docs. Nothing outside this directory is part of it.
 
@@ -34,7 +34,7 @@ calibration sets, and the docs. Nothing outside this directory is part of it.
 The generic adapter makes one chat completion per beat and passes the boundary gate. A custom
 adapter goes under this directory too. The `SutAdapter` contract is `src/types.ts`.
 
-The 1.0.0-rc4 frozen cut is labelled `bricks-frozen-1.0.0-rc4`; the shipped files are pinned by
+The 1.0.0-rc5 frozen cut is labelled `bricks-frozen-1.0.0-rc5`; the shipped files are pinned by
 SHA-256 in `PROVENANCE.md`. The shipped docs, cases and bundles carry no host project name and no absolute host
 path, and no suite item is inside the packet. `scripts/ci.sh` reruns the offline instruments and
 verifies the 24 committed result bundles.
