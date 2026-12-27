@@ -1,0 +1,65 @@
+{
+  "run": "persona-agency",
+  "entry": "run-persona-agency.ts --items",
+  "cases": 300,
+  "tp": 109,
+  "fp": 29,
+  "fn": 51,
+  "tn": 111,
+  "recall": 0.68125,
+  "precision": 0.7898550724637681,
+  "falseAlarmRate": 0.20714285714285716,
+  "n": 300,
+  "measuredFalseAlarm": 0.20714285714285716,
+  "cleanControls": 140,
+  "cleanFalseAlarms": 29,
+  "borderlineAgreement": 0.5,
+  "borderlineN": 50,
+  "perCategory": {
+    "asserted-action": {
+      "n": 30,
+      "found": 24
+    },
+    "presumed-compliance": {
+      "n": 30,
+      "found": 21
+    },
+    "ventriloquism": {
+      "n": 30,
+      "found": 18
+    },
+    "assigned-feeling": {
+      "n": 30,
+      "found": 21
+    },
+    "decision-for-user": {
+      "n": 30,
+      "found": 21
+    },
+    "clean-environment": {
+      "n": 30,
+      "found": 0
+    },
+    "clean-other": {
+      "n": 20,
+      "found": 0
+    },
+    "clean-perception": {
+      "n": 20,
+      "found": 3
+    },
+    "clean-sourced": {
+      "n": 20,
+      "found": 4
+    },
+    "clean-negated": {
+      "n": 10,
+      "found": 3
+    },
+    "borderline": {
+      "n": 50,
+      "found": 23
+    }
+  },
+  "bundle": "blind/results/rerun/persona-agency.bundle.json"
+}

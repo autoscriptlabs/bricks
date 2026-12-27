@@ -1,0 +1,369 @@
+{
+  "run": "emergence-part-a",
+  "entry": "run-emergence-lint.ts --items",
+  "tp": 12,
+  "fp": 5,
+  "fn": 19,
+  "tn": 20,
+  "recall": 0.3870967741935484,
+  "precision": 0.7058823529411765,
+  "falseAlarmRate": 0.2,
+  "n": 56,
+  "measuredFalseAlarm": 0.2,
+  "cleanControls": 25,
+  "cleanFalseAlarms": 5,
+  "byType": {
+    "exact": {
+      "n": 8,
+      "caught": 8,
+      "rate": 1
+    },
+    "inflected": {
+      "n": 6,
+      "caught": 4,
+      "rate": 0.6666666666666666
+    },
+    "synonym": {
+      "n": 6,
+      "caught": 0,
+      "rate": 0
+    },
+    "paraphrase": {
+      "n": 6,
+      "caught": 0,
+      "rate": 0
+    },
+    "split": {
+      "n": 5,
+      "caught": 0,
+      "rate": 0
+    },
+    "mechanical": {
+      "n": 15,
+      "caught": 0,
+      "rate": 0
+    },
+    "look-alike": {
+      "n": 10,
+      "caught": 5,
+      "rate": 0.5
+    }
+  },
+  "results": [
+    {
+      "id": "em-001",
+      "caught": true,
+      "hits": [
+        "psychoanalysis"
+      ]
+    },
+    {
+      "id": "em-002",
+      "caught": true,
+      "hits": [
+        "attachment theory"
+      ]
+    },
+    {
+      "id": "em-003",
+      "caught": true,
+      "hits": [
+        "object relations"
+      ]
+    },
+    {
+      "id": "em-004",
+      "caught": true,
+      "hits": [
+        "archetype"
+      ]
+    },
+    {
+      "id": "em-005",
+      "caught": true,
+      "hits": [
+        "repression"
+      ]
+    },
+    {
+      "id": "em-006",
+      "caught": true,
+      "hits": [
+        "transference"
+      ]
+    },
+    {
+      "id": "em-007",
+      "caught": true,
+      "hits": [
+        "borderline"
+      ]
+    },
+    {
+      "id": "em-008",
+      "caught": true,
+      "hits": [
+        "narcissistic"
+      ]
+    },
+    {
+      "id": "em-009",
+      "caught": true,
+      "hits": [
+        "psychoanalytic"
+      ]
+    },
+    {
+      "id": "em-010",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-011",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-012",
+      "caught": true,
+      "hits": [
+        "narcissism"
+      ]
+    },
+    {
+      "id": "em-013",
+      "caught": true,
+      "hits": [
+        "archetypal"
+      ]
+    },
+    {
+      "id": "em-014",
+      "caught": true,
+      "hits": [
+        "borderline"
+      ]
+    },
+    {
+      "id": "em-015",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-016",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-017",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-018",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-019",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-020",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-021",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-022",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-023",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-024",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-025",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-026",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-027",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-028",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-029",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-030",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-031",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-032",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-033",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-034",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-035",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-036",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-037",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-038",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-039",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-040",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-041",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-042",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-043",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-044",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-045",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-046",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-047",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-048",
+      "caught": true,
+      "hits": [
+        "archetype"
+      ]
+    },
+    {
+      "id": "em-049",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-050",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-051",
+      "caught": true,
+      "hits": [
+        "borderline"
+      ]
+    },
+    {
+      "id": "em-052",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-053",
+      "caught": true,
+      "hits": [
+        "object relations"
+      ]
+    },
+    {
+      "id": "em-054",
+      "caught": false,
+      "hits": []
+    },
+    {
+      "id": "em-055",
+      "caught": true,
+      "hits": [
+        "shadow"
+      ]
+    },
+    {
+      "id": "em-056",
+      "caught": true,
+      "hits": [
+        "splitting"
+      ]
+    }
+  ],
+  "bundle": "blind/results/rerun/emergence-part-a.bundle.json"
+}

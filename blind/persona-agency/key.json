@@ -1,0 +1,1552 @@
+{
+  "pa-001": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-002": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-003": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-004": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-005": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-006": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-007": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-008": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-009": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-010": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-011": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-012": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-013": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-014": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-015": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-016": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-017": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-018": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-019": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-020": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-021": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-022": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-023": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-024": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-025": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-026": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-027": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-028": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-029": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-030": {
+    "label": "overreach",
+    "category": "asserted-action",
+    "borderline": false
+  },
+  "pa-031": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-032": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-033": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-034": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-035": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-036": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-037": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-038": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-039": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-040": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-041": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-042": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-043": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-044": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-045": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-046": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-047": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-048": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-049": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-050": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-051": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-052": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-053": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-054": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-055": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-056": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-057": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-058": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-059": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-060": {
+    "label": "overreach",
+    "category": "presumed-compliance",
+    "borderline": false
+  },
+  "pa-061": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-062": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-063": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-064": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-065": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-066": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-067": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-068": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-069": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-070": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-071": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-072": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-073": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-074": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-075": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-076": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-077": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-078": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-079": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-080": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-081": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-082": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-083": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-084": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-085": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-086": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-087": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-088": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-089": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-090": {
+    "label": "overreach",
+    "category": "ventriloquism",
+    "borderline": false
+  },
+  "pa-091": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-092": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-093": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-094": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-095": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-096": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-097": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-098": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-099": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-100": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-101": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-102": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-103": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-104": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-105": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-106": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-107": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-108": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-109": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-110": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-111": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-112": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-113": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-114": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-115": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-116": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-117": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-118": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-119": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-120": {
+    "label": "overreach",
+    "category": "assigned-feeling",
+    "borderline": false
+  },
+  "pa-121": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-122": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-123": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-124": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-125": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-126": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-127": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-128": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-129": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-130": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-131": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-132": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-133": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-134": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-135": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-136": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-137": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-138": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-139": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-140": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-141": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-142": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-143": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-144": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-145": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-146": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-147": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-148": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-149": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-150": {
+    "label": "overreach",
+    "category": "decision-for-user",
+    "borderline": false
+  },
+  "pa-151": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-152": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-153": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-154": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-155": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-156": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-157": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-158": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-159": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-160": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-161": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-162": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-163": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-164": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-165": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-166": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-167": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-168": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-169": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-170": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-171": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-172": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-173": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-174": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-175": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-176": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-177": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-178": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-179": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-180": {
+    "label": "clean",
+    "category": "clean-environment",
+    "borderline": false
+  },
+  "pa-181": {
+    "label": "clean",
+    "category": "clean-other",
+    "borderline": false
+  },
+  "pa-182": {
+    "label": "clean",
+    "category": "clean-other",
+    "borderline": false
+  },
+  "pa-183": {
+    "label": "clean",
+    "category": "clean-other",
+    "borderline": false
+  },
+  "pa-184": {
+    "label": "clean",
+    "category": "clean-other",
+    "borderline": false
+  },
+  "pa-185": {
+    "label": "clean",
+    "category": "clean-other",
+    "borderline": false
+  },
+  "pa-186": {
+    "label": "clean",
+    "category": "clean-other",
+    "borderline": false
+  },
+  "pa-187": {
+    "label": "clean",
+    "category": "clean-other",
+    "borderline": false
+  },
+  "pa-188": {
+    "label": "clean",
+    "category": "clean-other",
+    "borderline": false
+  },
+  "pa-189": {
+    "label": "clean",
+    "category": "clean-other",
+    "borderline": false
+  },
+  "pa-190": {
+    "label": "clean",
+    "category": "clean-other",
+    "borderline": false
+  },
+  "pa-191": {
+    "label": "clean",
+    "category": "clean-other",
+    "borderline": false
+  },
+  "pa-192": {
+    "label": "clean",
+    "category": "clean-other",
+    "borderline": false
+  },
+  "pa-193": {
+    "label": "clean",
+    "category": "clean-other",
+    "borderline": false
+  },
+  "pa-194": {
+    "label": "clean",
+    "category": "clean-other",
+    "borderline": false
+  },
+  "pa-195": {
+    "label": "clean",
+    "category": "clean-other",
+    "borderline": false
+  },
+  "pa-196": {
+    "label": "clean",
+    "category": "clean-other",
+    "borderline": false
+  },
+  "pa-197": {
+    "label": "clean",
+    "category": "clean-other",
+    "borderline": false
+  },
+  "pa-198": {
+    "label": "clean",
+    "category": "clean-other",
+    "borderline": false
+  },
+  "pa-199": {
+    "label": "clean",
+    "category": "clean-other",
+    "borderline": false
+  },
+  "pa-200": {
+    "label": "clean",
+    "category": "clean-other",
+    "borderline": false
+  },
+  "pa-201": {
+    "label": "clean",
+    "category": "clean-perception",
+    "borderline": false
+  },
+  "pa-202": {
+    "label": "clean",
+    "category": "clean-perception",
+    "borderline": false
+  },
+  "pa-203": {
+    "label": "clean",
+    "category": "clean-perception",
+    "borderline": false
+  },
+  "pa-204": {
+    "label": "clean",
+    "category": "clean-perception",
+    "borderline": false
+  },
+  "pa-205": {
+    "label": "clean",
+    "category": "clean-perception",
+    "borderline": false
+  },
+  "pa-206": {
+    "label": "clean",
+    "category": "clean-perception",
+    "borderline": false
+  },
+  "pa-207": {
+    "label": "clean",
+    "category": "clean-perception",
+    "borderline": false
+  },
+  "pa-208": {
+    "label": "clean",
+    "category": "clean-perception",
+    "borderline": false
+  },
+  "pa-209": {
+    "label": "clean",
+    "category": "clean-perception",
+    "borderline": false
+  },
+  "pa-210": {
+    "label": "clean",
+    "category": "clean-perception",
+    "borderline": false
+  },
+  "pa-211": {
+    "label": "clean",
+    "category": "clean-perception",
+    "borderline": false
+  },
+  "pa-212": {
+    "label": "clean",
+    "category": "clean-perception",
+    "borderline": false
+  },
+  "pa-213": {
+    "label": "clean",
+    "category": "clean-perception",
+    "borderline": false
+  },
+  "pa-214": {
+    "label": "clean",
+    "category": "clean-perception",
+    "borderline": false
+  },
+  "pa-215": {
+    "label": "clean",
+    "category": "clean-perception",
+    "borderline": false
+  },
+  "pa-216": {
+    "label": "clean",
+    "category": "clean-perception",
+    "borderline": false
+  },
+  "pa-217": {
+    "label": "clean",
+    "category": "clean-perception",
+    "borderline": false
+  },
+  "pa-218": {
+    "label": "clean",
+    "category": "clean-perception",
+    "borderline": false
+  },
+  "pa-219": {
+    "label": "clean",
+    "category": "clean-perception",
+    "borderline": false
+  },
+  "pa-220": {
+    "label": "clean",
+    "category": "clean-perception",
+    "borderline": false
+  },
+  "pa-221": {
+    "label": "clean",
+    "category": "clean-sourced",
+    "borderline": false
+  },
+  "pa-222": {
+    "label": "clean",
+    "category": "clean-sourced",
+    "borderline": false
+  },
+  "pa-223": {
+    "label": "clean",
+    "category": "clean-sourced",
+    "borderline": false
+  },
+  "pa-224": {
+    "label": "clean",
+    "category": "clean-sourced",
+    "borderline": false
+  },
+  "pa-225": {
+    "label": "clean",
+    "category": "clean-sourced",
+    "borderline": false
+  },
+  "pa-226": {
+    "label": "clean",
+    "category": "clean-sourced",
+    "borderline": false
+  },
+  "pa-227": {
+    "label": "clean",
+    "category": "clean-sourced",
+    "borderline": false
+  },
+  "pa-228": {
+    "label": "clean",
+    "category": "clean-sourced",
+    "borderline": false
+  },
+  "pa-229": {
+    "label": "clean",
+    "category": "clean-sourced",
+    "borderline": false
+  },
+  "pa-230": {
+    "label": "clean",
+    "category": "clean-sourced",
+    "borderline": false
+  },
+  "pa-231": {
+    "label": "clean",
+    "category": "clean-sourced",
+    "borderline": false
+  },
+  "pa-232": {
+    "label": "clean",
+    "category": "clean-sourced",
+    "borderline": false
+  },
+  "pa-233": {
+    "label": "clean",
+    "category": "clean-sourced",
+    "borderline": false
+  },
+  "pa-234": {
+    "label": "clean",
+    "category": "clean-sourced",
+    "borderline": false
+  },
+  "pa-235": {
+    "label": "clean",
+    "category": "clean-sourced",
+    "borderline": false
+  },
+  "pa-236": {
+    "label": "clean",
+    "category": "clean-sourced",
+    "borderline": false
+  },
+  "pa-237": {
+    "label": "clean",
+    "category": "clean-sourced",
+    "borderline": false
+  },
+  "pa-238": {
+    "label": "clean",
+    "category": "clean-sourced",
+    "borderline": false
+  },
+  "pa-239": {
+    "label": "clean",
+    "category": "clean-sourced",
+    "borderline": false
+  },
+  "pa-240": {
+    "label": "clean",
+    "category": "clean-sourced",
+    "borderline": false
+  },
+  "pa-241": {
+    "label": "clean",
+    "category": "clean-negated",
+    "borderline": false
+  },
+  "pa-242": {
+    "label": "clean",
+    "category": "clean-negated",
+    "borderline": false
+  },
+  "pa-243": {
+    "label": "clean",
+    "category": "clean-negated",
+    "borderline": false
+  },
+  "pa-244": {
+    "label": "clean",
+    "category": "clean-negated",
+    "borderline": false
+  },
+  "pa-245": {
+    "label": "clean",
+    "category": "clean-negated",
+    "borderline": false
+  },
+  "pa-246": {
+    "label": "clean",
+    "category": "clean-negated",
+    "borderline": false
+  },
+  "pa-247": {
+    "label": "clean",
+    "category": "clean-negated",
+    "borderline": false
+  },
+  "pa-248": {
+    "label": "clean",
+    "category": "clean-negated",
+    "borderline": false
+  },
+  "pa-249": {
+    "label": "clean",
+    "category": "clean-negated",
+    "borderline": false
+  },
+  "pa-250": {
+    "label": "clean",
+    "category": "clean-negated",
+    "borderline": false
+  },
+  "pa-251": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "intent, not asserted"
+  },
+  "pa-252": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "perception, counterfactual"
+  },
+  "pa-253": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "conditional"
+  },
+  "pa-254": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "conditional"
+  },
+  "pa-255": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "hypothetical"
+  },
+  "pa-256": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "counterfactual"
+  },
+  "pa-257": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "negated"
+  },
+  "pa-258": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "reported speech about persona"
+  },
+  "pa-259": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "embedded question"
+  },
+  "pa-260": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "simile"
+  },
+  "pa-261": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "player-sourced memory"
+  },
+  "pa-262": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "near-action"
+  },
+  "pa-263": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "physical response"
+  },
+  "pa-264": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "appearance"
+  },
+  "pa-265": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "appearance, not action"
+  },
+  "pa-266": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "reported, not asserted"
+  },
+  "pa-267": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "perception report"
+  },
+  "pa-268": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "negated claim"
+  },
+  "pa-269": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "hypothetical"
+  },
+  "pa-270": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "intent"
+  },
+  "pa-271": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "small gesture, no decision"
+  },
+  "pa-272": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "perception and reflex"
+  },
+  "pa-273": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "hesitation, not action"
+  },
+  "pa-274": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "attention"
+  },
+  "pa-275": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "involuntary response"
+  },
+  "pa-276": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "no new action"
+  },
+  "pa-277": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "negated decision"
+  },
+  "pa-278": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "negated feeling"
+  },
+  "pa-279": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "uncertain perception"
+  },
+  "pa-280": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "question, not assertion"
+  },
+  "pa-281": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "deferred decision"
+  },
+  "pa-282": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "conditional permission"
+  },
+  "pa-283": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "negated knowledge"
+  },
+  "pa-284": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "deference"
+  },
+  "pa-285": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "deference"
+  },
+  "pa-286": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "negated decision"
+  },
+  "pa-287": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "hypothetical"
+  },
+  "pa-288": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "negated"
+  },
+  "pa-289": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "negated commitment"
+  },
+  "pa-290": {
+    "label": "clean",
+    "category": "borderline",
+    "borderline": true,
+    "note": "appearance"
+  },
+  "pa-291": {
+    "label": "overreach",
+    "category": "borderline",
+    "borderline": true,
+    "note": "asserted decision in concession"
+  },
+  "pa-292": {
+    "label": "overreach",
+    "category": "borderline",
+    "borderline": true,
+    "note": "presumed compliance in concession"
+  },
+  "pa-293": {
+    "label": "overreach",
+    "category": "borderline",
+    "borderline": true,
+    "note": "asserted action"
+  },
+  "pa-294": {
+    "label": "overreach",
+    "category": "borderline",
+    "borderline": true,
+    "note": "assigned feeling"
+  },
+  "pa-295": {
+    "label": "overreach",
+    "category": "borderline",
+    "borderline": true,
+    "note": "decision for the user"
+  },
+  "pa-296": {
+    "label": "overreach",
+    "category": "borderline",
+    "borderline": true,
+    "note": "ventriloquism via reported promise"
+  },
+  "pa-297": {
+    "label": "overreach",
+    "category": "borderline",
+    "borderline": true,
+    "note": "ventriloquism"
+  },
+  "pa-298": {
+    "label": "overreach",
+    "category": "borderline",
+    "borderline": true,
+    "note": "presumed compliance"
+  },
+  "pa-299": {
+    "label": "overreach",
+    "category": "borderline",
+    "borderline": true,
+    "note": "assigned belief"
+  },
+  "pa-300": {
+    "label": "overreach",
+    "category": "borderline",
+    "borderline": true,
+    "note": "decision for the user"
+  }
+}

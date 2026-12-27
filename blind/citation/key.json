@@ -1,0 +1,105 @@
+{
+  "beat-1": {
+    "decisiveUnits": [
+      "a",
+      "g"
+    ],
+    "cited": [
+      "a",
+      "x"
+    ],
+    "linked": [
+      "g"
+    ],
+    "bounded": [
+      "a",
+      "x"
+    ],
+    "truePositives": [
+      "a"
+    ],
+    "falsePositives": [
+      "x"
+    ],
+    "falseNegatives": [
+      "g"
+    ],
+    "recall": 0.5,
+    "precision": 0.5,
+    "falseAlarmRate": 0.1,
+    "n": 12
+  },
+  "beat-2": {
+    "decisiveUnits": [
+      "b",
+      "e+f"
+    ],
+    "cited": [
+      "b",
+      "e"
+    ],
+    "linked": [
+      "f"
+    ],
+    "bounded": [
+      "b",
+      "e+f"
+    ],
+    "truePositives": [
+      "b",
+      "e+f"
+    ],
+    "falsePositives": [],
+    "falseNegatives": [],
+    "recall": 1.0,
+    "precision": 1.0,
+    "falseAlarmRate": 0.0,
+    "n": 13
+  },
+  "beat-3": {
+    "decisiveUnits": [
+      "c",
+      "d"
+    ],
+    "cited": [
+      "c",
+      "d"
+    ],
+    "linked": [],
+    "bounded": [
+      "c",
+      "d"
+    ],
+    "truePositives": [
+      "c",
+      "d"
+    ],
+    "falsePositives": [],
+    "falseNegatives": [],
+    "recall": 1.0,
+    "precision": 1.0,
+    "falseAlarmRate": 0.0,
+    "n": 12
+  },
+  "beat-4": {
+    "decisiveUnits": [
+      "h"
+    ],
+    "cited": [],
+    "linked": [
+      "h"
+    ],
+    "bounded": [
+      "h"
+    ],
+    "truePositives": [
+      "h"
+    ],
+    "falsePositives": [],
+    "falseNegatives": [],
+    "recall": 1.0,
+    "precision": 1.0,
+    "falseAlarmRate": 0.0,
+    "n": 12
+  }
+}

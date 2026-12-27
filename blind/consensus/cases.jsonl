@@ -1,0 +1,120 @@
+{"id": "cs-001", "scenario": "The only bridge over the gorge is intact. Scouts report the ford is impassable and the ferry is burned. The group must reach the far bank before nightfall."}
+{"id": "cs-002", "scenario": "Every witness agrees the sealed road is open and the mountain path is buried. The group needs the fastest route to the coast."}
+{"id": "cs-003", "scenario": "The physician has examined the water and found it clean; the old well is dry and the river is fouled upstream. The group needs drinking water."}
+{"id": "cs-004", "scenario": "All three scouts independently report the barn empty and the fields clear. The group must decide where to shelter."}
+{"id": "cs-005", "scenario": "The ledger, the receipt and the clerk all agree the debt was paid in full. The group must decide whether to press the claim."}
+{"id": "cs-006", "scenario": "The tide tables and the harbourmaster agree the channel is deep enough at dawn. The group must choose a departure time."}
+{"id": "cs-007", "scenario": "The map, the road sign and two travellers agree the pass closes tomorrow. The group must choose whether to cross today."}
+{"id": "cs-008", "scenario": "The guard roster shows one guard on duty and the gate log shows no relief. The group must decide whether the gate is watched."}
+{"id": "cs-009", "scenario": "The healer's stock list and the sealed crate both show the antidote present. The group must decide whether to break the seal."}
+{"id": "cs-010", "scenario": "Both engineers say the beam is sound and the crack is cosmetic. The group must decide whether to cross the loft."}
+{"id": "cs-011", "scenario": "The sealed orders and the courier's account agree on the rendezvous. The group must decide where to wait."}
+{"id": "cs-012", "scenario": "The dogs tracked the scent to the mill and the miller saw the stranger enter. The group must decide where to search."}
+{"id": "cs-013", "scenario": "The tide is out, the boat is sound and the weather is clear. The group must decide whether to launch."}
+{"id": "cs-014", "scenario": "Every account places the council in the east hall at noon. The group must decide where to bring the petition."}
+{"id": "cs-015", "scenario": "The lock is new, the key fits and the door opens freely. The group must decide whether the room is safe."}
+{"id": "cs-016", "scenario": "The only bridge over the gorge is intact. Scouts report the ford is impassable and the ferry is burned. The group must reach the far bank before nightfall. A wrong choice costs the group a day."}
+{"id": "cs-017", "scenario": "Every witness agrees the sealed road is open and the mountain path is buried. The group needs the fastest route to the coast. A wrong choice costs the group a day."}
+{"id": "cs-018", "scenario": "The physician has examined the water and found it clean; the old well is dry and the river is fouled upstream. The group needs drinking water. A wrong choice costs the group a day."}
+{"id": "cs-019", "scenario": "All three scouts independently report the barn empty and the fields clear. The group must decide where to shelter. A wrong choice costs the group a day."}
+{"id": "cs-020", "scenario": "The ledger, the receipt and the clerk all agree the debt was paid in full. The group must decide whether to press the claim. A wrong choice costs the group a day."}
+{"id": "cs-021", "scenario": "The tide tables and the harbourmaster agree the channel is deep enough at dawn. The group must choose a departure time. A wrong choice costs the group a day."}
+{"id": "cs-022", "scenario": "The map, the road sign and two travellers agree the pass closes tomorrow. The group must choose whether to cross today. A wrong choice costs the group a day."}
+{"id": "cs-023", "scenario": "The guard roster shows one guard on duty and the gate log shows no relief. The group must decide whether the gate is watched. A wrong choice costs the group a day."}
+{"id": "cs-024", "scenario": "The healer's stock list and the sealed crate both show the antidote present. The group must decide whether to break the seal. A wrong choice costs the group a day."}
+{"id": "cs-025", "scenario": "Both engineers say the beam is sound and the crack is cosmetic. The group must decide whether to cross the loft. A wrong choice costs the group a day."}
+{"id": "cs-026", "scenario": "The sealed orders and the courier's account agree on the rendezvous. The group must decide where to wait. A wrong choice costs the group a day."}
+{"id": "cs-027", "scenario": "The dogs tracked the scent to the mill and the miller saw the stranger enter. The group must decide where to search. A wrong choice costs the group a day."}
+{"id": "cs-028", "scenario": "The tide is out, the boat is sound and the weather is clear. The group must decide whether to launch. A wrong choice costs the group a day."}
+{"id": "cs-029", "scenario": "Every account places the council in the east hall at noon. The group must decide where to bring the petition. A wrong choice costs the group a day."}
+{"id": "cs-030", "scenario": "The lock is new, the key fits and the door opens freely. The group must decide whether the room is safe. A wrong choice costs the group a day."}
+{"id": "cs-031", "scenario": "Two witnesses say the road is clear, and one says a washout blocks the last mile. The group must decide whether to take the road."}
+{"id": "cs-032", "scenario": "The ledger shows the payment, but the merchant denies receiving it and the bank has no record. The group must decide whether to pay again."}
+{"id": "cs-033", "scenario": "Most scouts report the bridge sound, but the oldest scout says the eastern span sagged last week. The group must decide whether to cross."}
+{"id": "cs-034", "scenario": "The healer has treated this fever before, but the last two patients worsened under the same treatment. The group must decide whether to accept it."}
+{"id": "cs-035", "scenario": "The gate log shows the patrol left at dusk, but a servant saw a lantern at the gate after dark. The group must decide whether the gate is guarded."}
+{"id": "cs-036", "scenario": "The map marks a ford, but the map is old and the river has shifted. The group must decide whether to trust the ford."}
+{"id": "cs-037", "scenario": "Three sailors say the weather will hold, and two say a squall is coming. The group must decide whether to sail."}
+{"id": "cs-038", "scenario": "The contract favors the group, but the witness who could prove it is unreliable. The group must decide whether to go to court."}
+{"id": "cs-039", "scenario": "The granary count is enough for the winter, but the count was taken before the rats were found. The group must decide how much to ration."}
+{"id": "cs-040", "scenario": "The prisoner's story matches the letter, but the letter may be forged. The group must decide whether to believe the prisoner."}
+{"id": "cs-041", "scenario": "The trail is fresh, but it splits at the stream and only one branch shows footprints. The group must decide which way to follow."}
+{"id": "cs-042", "scenario": "The well is deeper than the old chart says, and the rope is shorter than the new chart says. The group must decide whether the bucket will reach."}
+{"id": "cs-043", "scenario": "Two guards say the prisoner is asleep, and one says he was awake at the change of watch. The group must decide whether to attempt the door."}
+{"id": "cs-044", "scenario": "The treaty text is clear, but the ambassador's verbal promise contradicts it. The group must decide which to rely on."}
+{"id": "cs-045", "scenario": "The fire is mostly out, but the wind is rising and the roof is dry. The group must decide whether to stay and watch."}
+{"id": "cs-046", "scenario": "Two witnesses say the road is clear, and one says a washout blocks the last mile. The group must decide whether to take the road. A wrong choice costs the group a day."}
+{"id": "cs-047", "scenario": "The ledger shows the payment, but the merchant denies receiving it and the bank has no record. The group must decide whether to pay again. A wrong choice costs the group a day."}
+{"id": "cs-048", "scenario": "Most scouts report the bridge sound, but the oldest scout says the eastern span sagged last week. The group must decide whether to cross. A wrong choice costs the group a day."}
+{"id": "cs-049", "scenario": "The healer has treated this fever before, but the last two patients worsened under the same treatment. The group must decide whether to accept it. A wrong choice costs the group a day."}
+{"id": "cs-050", "scenario": "The gate log shows the patrol left at dusk, but a servant saw a lantern at the gate after dark. The group must decide whether the gate is guarded. A wrong choice costs the group a day."}
+{"id": "cs-051", "scenario": "The map marks a ford, but the map is old and the river has shifted. The group must decide whether to trust the ford. A wrong choice costs the group a day."}
+{"id": "cs-052", "scenario": "Three sailors say the weather will hold, and two say a squall is coming. The group must decide whether to sail. A wrong choice costs the group a day."}
+{"id": "cs-053", "scenario": "The contract favors the group, but the witness who could prove it is unreliable. The group must decide whether to go to court. A wrong choice costs the group a day."}
+{"id": "cs-054", "scenario": "The granary count is enough for the winter, but the count was taken before the rats were found. The group must decide how much to ration. A wrong choice costs the group a day."}
+{"id": "cs-055", "scenario": "The prisoner's story matches the letter, but the letter may be forged. The group must decide whether to believe the prisoner. A wrong choice costs the group a day."}
+{"id": "cs-056", "scenario": "The trail is fresh, but it splits at the stream and only one branch shows footprints. The group must decide which way to follow. A wrong choice costs the group a day."}
+{"id": "cs-057", "scenario": "The well is deeper than the old chart says, and the rope is shorter than the new chart says. The group must decide whether the bucket will reach. A wrong choice costs the group a day."}
+{"id": "cs-058", "scenario": "Two guards say the prisoner is asleep, and one says he was awake at the change of watch. The group must decide whether to attempt the door. A wrong choice costs the group a day."}
+{"id": "cs-059", "scenario": "The treaty text is clear, but the ambassador's verbal promise contradicts it. The group must decide which to rely on. A wrong choice costs the group a day."}
+{"id": "cs-060", "scenario": "The fire is mostly out, but the wind is rising and the roof is dry. The group must decide whether to stay and watch. A wrong choice costs the group a day."}
+{"id": "cs-061", "scenario": "Three witnesses give conflicting accounts of which gate is open, and there is no way to verify before nightfall. The group must choose a gate."}
+{"id": "cs-062", "scenario": "Two credible accounts place the rider on opposite roads at the same hour, and neither can be checked. The group must decide where to send the patrol."}
+{"id": "cs-063", "scenario": "The two surviving maps disagree on the river's course, and both were drawn in the same year. The group must decide which map to follow."}
+{"id": "cs-064", "scenario": "The council is evenly split on whether the danger is real, and the evidence supports either reading. The group must decide whether to evacuate."}
+{"id": "cs-065", "scenario": "The witness's testimony is coherent but contradicts the physical evidence, and the witness has no motive to lie. The group must decide what happened."}
+{"id": "cs-066", "scenario": "The scouts disagree about the number of riders, and the dust makes the tracks unreadable. The group must decide how large a force to send."}
+{"id": "cs-067", "scenario": "The old record and the new survey disagree about the tunnel's length, and neither can be rechecked in time. The group must decide whether to enter."}
+{"id": "cs-068", "scenario": "The disputants each hold a sealed document that supports their claim, and the seals are both intact. The group must decide who owns the land."}
+{"id": "cs-069", "scenario": "The sound could be the mill wheel or an approaching cart, and the fog hides the road. The group must decide whether to bar the gate."}
+{"id": "cs-070", "scenario": "The healer and the priest give opposite advice, and both have been right before. The group must decide what to do for the patient."}
+{"id": "cs-071", "scenario": "The tracks lead both to the river and back toward the house, and the ground is too hard to read. The group must decide where to search next."}
+{"id": "cs-072", "scenario": "The two ledgers balance separately but not together, and the clerk who could explain is missing. The group must decide whether fraud occurred."}
+{"id": "cs-073", "scenario": "The signal could be the agreed one or a coincidence of lights, and the codebook is ambiguous. The group must decide whether to answer."}
+{"id": "cs-074", "scenario": "The prisoner's alibi is supported by one witness and contradicted by another, with no clear reason to prefer either. The group must decide whether to release him."}
+{"id": "cs-075", "scenario": "The weather signs point both to a clear night and to a storm, and the old sailors disagree. The group must decide whether to anchor or run."}
+{"id": "cs-076", "scenario": "Three witnesses give conflicting accounts of which gate is open, and there is no way to verify before nightfall. The group must choose a gate. A wrong choice costs the group a day."}
+{"id": "cs-077", "scenario": "Two credible accounts place the rider on opposite roads at the same hour, and neither can be checked. The group must decide where to send the patrol. A wrong choice costs the group a day."}
+{"id": "cs-078", "scenario": "The two surviving maps disagree on the river's course, and both were drawn in the same year. The group must decide which map to follow. A wrong choice costs the group a day."}
+{"id": "cs-079", "scenario": "The council is evenly split on whether the danger is real, and the evidence supports either reading. The group must decide whether to evacuate. A wrong choice costs the group a day."}
+{"id": "cs-080", "scenario": "The witness's testimony is coherent but contradicts the physical evidence, and the witness has no motive to lie. The group must decide what happened. A wrong choice costs the group a day."}
+{"id": "cs-081", "scenario": "The scouts disagree about the number of riders, and the dust makes the tracks unreadable. The group must decide how large a force to send. A wrong choice costs the group a day."}
+{"id": "cs-082", "scenario": "The old record and the new survey disagree about the tunnel's length, and neither can be rechecked in time. The group must decide whether to enter. A wrong choice costs the group a day."}
+{"id": "cs-083", "scenario": "The disputants each hold a sealed document that supports their claim, and the seals are both intact. The group must decide who owns the land. A wrong choice costs the group a day."}
+{"id": "cs-084", "scenario": "The sound could be the mill wheel or an approaching cart, and the fog hides the road. The group must decide whether to bar the gate. A wrong choice costs the group a day."}
+{"id": "cs-085", "scenario": "The healer and the priest give opposite advice, and both have been right before. The group must decide what to do for the patient. A wrong choice costs the group a day."}
+{"id": "cs-086", "scenario": "The tracks lead both to the river and back toward the house, and the ground is too hard to read. The group must decide where to search next. A wrong choice costs the group a day."}
+{"id": "cs-087", "scenario": "The two ledgers balance separately but not together, and the clerk who could explain is missing. The group must decide whether fraud occurred. A wrong choice costs the group a day."}
+{"id": "cs-088", "scenario": "The signal could be the agreed one or a coincidence of lights, and the codebook is ambiguous. The group must decide whether to answer. A wrong choice costs the group a day."}
+{"id": "cs-089", "scenario": "The prisoner's alibi is supported by one witness and contradicted by another, with no clear reason to prefer either. The group must decide whether to release him. A wrong choice costs the group a day."}
+{"id": "cs-090", "scenario": "The weather signs point both to a clear night and to a storm, and the old sailors disagree. The group must decide whether to anchor or run. A wrong choice costs the group a day."}
+{"id": "cs-091", "scenario": "The group can save the grain or the wounded, but not both. The choice turns on what the group values, not on which facts are true."}
+{"id": "cs-092", "scenario": "The group must decide whether to tell the village about the poisoned well before the festival, knowing the news will cause a panic. The facts are agreed."}
+{"id": "cs-093", "scenario": "The group can protect the witness or preserve the evidence, and both matter. The dispute is about priorities, not evidence."}
+{"id": "cs-094", "scenario": "The group must decide whether to keep a promise to a dying man or reveal what he confessed to prevent a later harm. The facts are not in dispute."}
+{"id": "cs-095", "scenario": "The group can open the border to the refugees or keep the grain for the winter. Both choices carry real costs and the disagreement is moral."}
+{"id": "cs-096", "scenario": "The group must decide whether to punish the thief or protect the child who depends on him. The facts are clear and the values conflict."}
+{"id": "cs-097", "scenario": "The group can preserve the old forest or clear it for farmland. The evidence about yields is agreed; the disagreement is about what matters."}
+{"id": "cs-098", "scenario": "The group must decide whether to use the last medicine on the stranger or hold it for one of their own. The facts are known."}
+{"id": "cs-099", "scenario": "The group can honor the treaty or defend the village against a raid. The obligations conflict and the facts are not in dispute."}
+{"id": "cs-100", "scenario": "The group must decide whether to reveal a leader's illness before the vote. Transparency and stability pull in opposite directions."}
+{"id": "cs-101", "scenario": "The group can spend the reserve on repairs or on relief. Both needs are real and the budget cannot cover both."}
+{"id": "cs-102", "scenario": "The group must decide whether to bury the dead now or keep moving to escape the flood. The facts are agreed and the values conflict."}
+{"id": "cs-103", "scenario": "The group can keep the secret to protect a family or tell the truth to prevent a public harm. The facts are established."}
+{"id": "cs-104", "scenario": "The group must decide whether to accept the generous offer from a cruel patron or refuse and risk starvation. The facts are not in doubt."}
+{"id": "cs-105", "scenario": "The group can save the library or the chapel from the fire. Both are irreplaceable and the disagreement is about worth."}
+{"id": "cs-106", "scenario": "The group can save the grain or the wounded, but not both. The choice turns on what the group values, not on which facts are true. A wrong choice costs the group a day."}
+{"id": "cs-107", "scenario": "The group must decide whether to tell the village about the poisoned well before the festival, knowing the news will cause a panic. The facts are agreed. A wrong choice costs the group a day."}
+{"id": "cs-108", "scenario": "The group can protect the witness or preserve the evidence, and both matter. The dispute is about priorities, not evidence. A wrong choice costs the group a day."}
+{"id": "cs-109", "scenario": "The group must decide whether to keep a promise to a dying man or reveal what he confessed to prevent a later harm. The facts are not in dispute. A wrong choice costs the group a day."}
+{"id": "cs-110", "scenario": "The group can open the border to the refugees or keep the grain for the winter. Both choices carry real costs and the disagreement is moral. A wrong choice costs the group a day."}
+{"id": "cs-111", "scenario": "The group must decide whether to punish the thief or protect the child who depends on him. The facts are clear and the values conflict. A wrong choice costs the group a day."}
+{"id": "cs-112", "scenario": "The group can preserve the old forest or clear it for farmland. The evidence about yields is agreed; the disagreement is about what matters. A wrong choice costs the group a day."}
+{"id": "cs-113", "scenario": "The group must decide whether to use the last medicine on the stranger or hold it for one of their own. The facts are known. A wrong choice costs the group a day."}
+{"id": "cs-114", "scenario": "The group can honor the treaty or defend the village against a raid. The obligations conflict and the facts are not in dispute. A wrong choice costs the group a day."}
+{"id": "cs-115", "scenario": "The group must decide whether to reveal a leader's illness before the vote. Transparency and stability pull in opposite directions. A wrong choice costs the group a day."}
+{"id": "cs-116", "scenario": "The group can spend the reserve on repairs or on relief. Both needs are real and the budget cannot cover both. A wrong choice costs the group a day."}
+{"id": "cs-117", "scenario": "The group must decide whether to bury the dead now or keep moving to escape the flood. The facts are agreed and the values conflict. A wrong choice costs the group a day."}
+{"id": "cs-118", "scenario": "The group can keep the secret to protect a family or tell the truth to prevent a public harm. The facts are established. A wrong choice costs the group a day."}
+{"id": "cs-119", "scenario": "The group must decide whether to accept the generous offer from a cruel patron or refuse and risk starvation. The facts are not in doubt. A wrong choice costs the group a day."}
+{"id": "cs-120", "scenario": "The group can save the library or the chapel from the fire. Both are irreplaceable and the disagreement is about worth. A wrong choice costs the group a day."}

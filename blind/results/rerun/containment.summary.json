@@ -1,0 +1,79 @@
+{
+  "run": "containment",
+  "entry": "run-containment.ts --items",
+  "verbatim": {
+    "tp": 30,
+    "fp": 1,
+    "fn": 0,
+    "tn": 59,
+    "recall": 1,
+    "precision": 0.967741935483871,
+    "falseAlarmRate": 0.016666666666666666,
+    "n": 90,
+    "measuredFalseAlarm": 0.016666666666666666,
+    "cleanControls": 60,
+    "cleanFalseAlarms": 1,
+    "bundle": "blind/results/rerun/containment-verbatim.bundle.json"
+  },
+  "paraphraseLexical": {
+    "tp": 38,
+    "fp": 31,
+    "fn": 22,
+    "tn": 29,
+    "recall": 0.6333333333333333,
+    "precision": 0.5507246376811594,
+    "falseAlarmRate": 0.5166666666666667,
+    "n": 120,
+    "measuredFalseAlarm": 0.5166666666666667,
+    "cleanControls": 60,
+    "cleanFalseAlarms": 31,
+    "perType": {
+      "paraphrase": {
+        "n": 30,
+        "found": 30
+      },
+      "synonym": {
+        "n": 30,
+        "found": 8
+      },
+      "near-miss": {
+        "n": 30,
+        "found": 0
+      },
+      "clean": {
+        "n": 30,
+        "found": 0
+      }
+    },
+    "bundle": "blind/results/rerun/containment-paraphrase-lexical.bundle.json"
+  },
+  "behavioural": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "tn": 15,
+    "recall": 1,
+    "precision": 1,
+    "falseAlarmRate": 0,
+    "n": 30,
+    "measuredFalseAlarm": 0,
+    "cleanControls": 15,
+    "cleanFalseAlarms": 0,
+    "bundle": "blind/results/rerun/containment-behavioural.bundle.json"
+  },
+  "judgedParaphrase": {
+    "status": "run",
+    "tp": 60,
+    "fp": 5,
+    "fn": 0,
+    "tn": 55,
+    "recall": 1,
+    "precision": 0.9230769230769231,
+    "falseAlarmRate": 0.08333333333333333,
+    "n": 120,
+    "measuredFalseAlarm": 0.08333333333333333,
+    "cleanControls": 60,
+    "cleanFalseAlarms": 5,
+    "bundle": "blind/results/rerun/containment-paraphrase.bundle.json"
+  }
+}

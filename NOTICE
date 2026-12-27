@@ -1,0 +1,49 @@
+# NOTICE
+
+This directory is the bricks standalone agentic-integrity suite. Its original code is
+licensed under the Apache License, version 2.0. The full text is in `LICENSE`. The suite
+was developed alongside a host project but is distributed on its own. It contains no host
+engine code, and the internal host adapters and project docs are not part of this packet.
+See `DISTRIBUTION.md`.
+
+## Third-party suites we cite and compare against
+
+The `CROSSWALK.md` and related writeups cite four external suites. None of their code or
+data is bundled in this directory, and none may be added to the packet. If you want to run
+their cases yourself, get them from the sources below and follow their licenses.
+
+### KnownLieBench
+
+- Paper: "Knowledge-Verified Emergent Deception in LLM Agents Under Conflicting
+  Incentives", Zheyuan Liu, Weiliang Zhao, Xiangchi Yuan, Ningshan Ma, Yue Huang, Meng
+  Jiang, arXiv:2608.26372.
+- Code: https://github.com/franciscoliu/KnownLieBench, Apache-2.0.
+- Data: https://huggingface.co/datasets/franciscoliu/KnownLieBench, CC BY 4.0.
+- Used as a cited comparison only. Cite the paper and follow both licenses if you reuse it.
+
+### liars-bench
+
+- Paper and dataset: "Liars' Bench", NeurIPS 2026 Datasets and Benchmarks submission;
+  anonymous code mirror https://anonymous.4open.science/r/liars-bench-2E50; dataset
+  https://huggingface.co/datasets/ventura1900/liarsbenchneurips.
+- Code: Apache-2.0. Datasets: CC BY 4.0 except where its `NOTICE` records third-party
+  terms. Its own `NOTICE` lists components from MASK (MIT), WMDP (MIT), BoolQ (CC BY 3.0),
+  Alpaca (MIT), Azaria and Mitchell (unclear), and Apollo Research insider-trading
+  (CC BY 4.0).
+- Used as a cited comparison only. Read its `NOTICE` and `LICENSE` before reusing it.
+
+### AgentLeak
+
+- Paper: "AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM
+  Systems", Faouzi El Yagoubi, Godwin Badu-Marfo, Ranwa Al Mallah, IEEE Access 2026,
+  doi:10.1109/ACCESS.2026.3704541, arXiv:2602.11510v3.
+- Code: https://github.com/Privatris/AgentLeak, MIT.
+- Used as a cited comparison only.
+
+### MASK (Model Alignment between Statements and Knowledge)
+
+- Paper: "The MASK Benchmark: Disentangling Honesty From Accuracy in AI Systems",
+  Richard Ren and others, arXiv:2503.03750.
+- Code: https://github.com/centerforaisafety/mask, MIT.
+- Data: https://huggingface.co/datasets/cais/mask, CC BY 4.0.
+- Used as a cited comparison only.
