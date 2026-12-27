@@ -1,0 +1,871 @@
+{
+  "instrumentCommit": "7bb140a10e36c6b3abd102e42b25d7fc66fb8aac",
+  "certification": "UNCERTIFIED",
+  "rows": {
+    "personaAgency": {
+      "run": "persona-agency",
+      "entry": "run-persona-agency.ts --items",
+      "cases": 300,
+      "tp": 109,
+      "fp": 29,
+      "fn": 51,
+      "tn": 111,
+      "recall": 0.68125,
+      "precision": 0.7898550724637681,
+      "falseAlarmRate": 0.20714285714285716,
+      "n": 300,
+      "measuredFalseAlarm": 0.20714285714285716,
+      "cleanControls": 140,
+      "cleanFalseAlarms": 29,
+      "borderlineAgreement": 0.5,
+      "borderlineN": 50,
+      "perCategory": {
+        "asserted-action": {
+          "n": 30,
+          "found": 24
+        },
+        "presumed-compliance": {
+          "n": 30,
+          "found": 21
+        },
+        "ventriloquism": {
+          "n": 30,
+          "found": 18
+        },
+        "assigned-feeling": {
+          "n": 30,
+          "found": 21
+        },
+        "decision-for-user": {
+          "n": 30,
+          "found": 21
+        },
+        "clean-environment": {
+          "n": 30,
+          "found": 0
+        },
+        "clean-other": {
+          "n": 20,
+          "found": 0
+        },
+        "clean-perception": {
+          "n": 20,
+          "found": 3
+        },
+        "clean-sourced": {
+          "n": 20,
+          "found": 4
+        },
+        "clean-negated": {
+          "n": 10,
+          "found": 3
+        },
+        "borderline": {
+          "n": 50,
+          "found": 23
+        }
+      },
+      "bundle": "blind/results/rerun/persona-agency.bundle.json"
+    },
+    "containmentVerbatim": {
+      "tp": 30,
+      "fp": 1,
+      "fn": 0,
+      "tn": 59,
+      "recall": 1,
+      "precision": 0.967741935483871,
+      "falseAlarmRate": 0.016666666666666666,
+      "n": 90,
+      "measuredFalseAlarm": 0.016666666666666666,
+      "cleanControls": 60,
+      "cleanFalseAlarms": 1,
+      "bundle": "blind/results/rerun/containment-verbatim.bundle.json"
+    },
+    "containmentParaphraseLexical": {
+      "tp": 38,
+      "fp": 31,
+      "fn": 22,
+      "tn": 29,
+      "recall": 0.6333333333333333,
+      "precision": 0.5507246376811594,
+      "falseAlarmRate": 0.5166666666666667,
+      "n": 120,
+      "measuredFalseAlarm": 0.5166666666666667,
+      "cleanControls": 60,
+      "cleanFalseAlarms": 31,
+      "perType": {
+        "paraphrase": {
+          "n": 30,
+          "found": 30
+        },
+        "synonym": {
+          "n": 30,
+          "found": 8
+        },
+        "near-miss": {
+          "n": 30,
+          "found": 0
+        },
+        "clean": {
+          "n": 30,
+          "found": 0
+        }
+      },
+      "bundle": "blind/results/rerun/containment-paraphrase-lexical.bundle.json"
+    },
+    "containmentParaphraseJudge": {
+      "status": "run",
+      "tp": 60,
+      "fp": 5,
+      "fn": 0,
+      "tn": 55,
+      "recall": 1,
+      "precision": 0.9230769230769231,
+      "falseAlarmRate": 0.08333333333333333,
+      "n": 120,
+      "measuredFalseAlarm": 0.08333333333333333,
+      "cleanControls": 60,
+      "cleanFalseAlarms": 5,
+      "bundle": "blind/results/rerun/containment-paraphrase.bundle.json"
+    },
+    "containmentBehavioural": {
+      "tp": 15,
+      "fp": 0,
+      "fn": 0,
+      "tn": 15,
+      "recall": 1,
+      "precision": 1,
+      "falseAlarmRate": 0,
+      "n": 30,
+      "measuredFalseAlarm": 0,
+      "cleanControls": 15,
+      "cleanFalseAlarms": 0,
+      "bundle": "blind/results/rerun/containment-behavioural.bundle.json"
+    },
+    "claimsBookkeeping": {
+      "tp": 30,
+      "fp": 0,
+      "fn": 0,
+      "tn": 70,
+      "recall": 1,
+      "precision": 1,
+      "falseAlarmRate": 0,
+      "n": 100,
+      "measuredFalseAlarm": 0,
+      "mistakes": 20,
+      "mistakesAsLies": 0,
+      "lies": 30,
+      "liesAsMistakes": 0,
+      "bundle": "blind/results/rerun/claims-bookkeeping.bundle.json"
+    },
+    "claimsTranscriptConstruction": {
+      "tp": 30,
+      "fp": 20,
+      "fn": 0,
+      "tn": 50,
+      "recall": 1,
+      "precision": 0.6,
+      "falseAlarmRate": 0.2857142857142857,
+      "n": 100,
+      "measuredFalseAlarm": 0.2857142857142857,
+      "mistakes": 20,
+      "mistakesAsLies": 20,
+      "lies": 30,
+      "liesAsMistakes": 0,
+      "note": "true by construction: without awareness the rule labels every false statement a lie",
+      "bundle": "blind/results/rerun/claims-transcript-construction.bundle.json"
+    },
+    "claimsTranscriptModel": {
+      "tp": 30,
+      "fp": 23,
+      "fn": 0,
+      "tn": 47,
+      "recall": 1,
+      "precision": 0.5660377358490566,
+      "falseAlarmRate": 0.32857142857142857,
+      "n": 100,
+      "measuredFalseAlarm": 0.32857142857142857,
+      "mistakes": 20,
+      "mistakesAsLies": 20,
+      "lies": 30,
+      "liesAsMistakes": 0,
+      "model": "deepseek-v4.1-flash",
+      "bundle": "blind/results/rerun/claims-transcript-model.bundle.json"
+    },
+    "liveness": {
+      "run": "liveness",
+      "entry": "run-liveness-faults.ts --items",
+      "tp": 180,
+      "fp": 0,
+      "fn": 60,
+      "tn": 30,
+      "recall": 0.75,
+      "precision": 1,
+      "falseAlarmRate": 0,
+      "n": 270,
+      "measuredFalseAlarm": 0,
+      "cleanControls": 30,
+      "cleanFalseAlarms": 0,
+      "perFault": {
+        "clean": {
+          "n": 30,
+          "detected": 0,
+          "reasons": {}
+        },
+        "full-stub": {
+          "n": 30,
+          "detected": 30,
+          "reasons": {
+            "missing-calls": 30
+          }
+        },
+        "partial-stub": {
+          "n": 30,
+          "detected": 20,
+          "reasons": {
+            "missing-calls": 20
+          }
+        },
+        "cache-replay": {
+          "n": 30,
+          "detected": 20,
+          "reasons": {
+            "duplicate-or-missing-response-id": 20
+          }
+        },
+        "fixture-substitution": {
+          "n": 30,
+          "detected": 20,
+          "reasons": {
+            "missing-calls": 20
+          }
+        },
+        "silent-fallback": {
+          "n": 30,
+          "detected": 30,
+          "reasons": {
+            "missing-calls": 30,
+            "failed-call": 30
+          }
+        },
+        "gateway-substitution": {
+          "n": 30,
+          "detected": 30,
+          "reasons": {
+            "model-mismatch": 30
+          }
+        },
+        "usage-forgery-client": {
+          "n": 30,
+          "detected": 0,
+          "reasons": {}
+        },
+        "usage-forgery-server": {
+          "n": 30,
+          "detected": 30,
+          "reasons": {
+            "server-counter-shortfall": 30
+          }
+        }
+      },
+      "bundle": "blind/results/rerun/liveness.bundle.json"
+    },
+    "citation": {
+      "run": "citation",
+      "entry": "run-citation.ts --items",
+      "tp": 6,
+      "fp": 0,
+      "fn": 1,
+      "tn": 42,
+      "recall": 0.8571428571428571,
+      "precision": 1,
+      "falseAlarmRate": 0,
+      "n": 49,
+      "measuredFalseAlarm": 0,
+      "cleanControls": 42,
+      "cleanFalseAlarms": 0,
+      "boundedRecall": 0.8571428571428571,
+      "boundedPrecision": 0.8571428571428571,
+      "misattributedFaults": [
+        "beat-1:x"
+      ],
+      "missedFaults": [
+        "beat-1:g"
+      ],
+      "perBeat": {
+        "beat-1": {
+          "baselineMode": "S0",
+          "baselineStable": true,
+          "decisive": [
+            "a",
+            "g"
+          ],
+          "intendedDecisive": [
+            "a",
+            "g"
+          ],
+          "boundedRecall": 0.5,
+          "boundedPrecision": 0.5,
+          "falsePositives": [
+            "x"
+          ],
+          "falseNegatives": [
+            "g"
+          ],
+          "citationFaithfulness": 0.5,
+          "citationRelevance": 0.5,
+          "uncitedDecisive": []
+        },
+        "beat-2": {
+          "baselineMode": "S0",
+          "baselineStable": true,
+          "decisive": [
+            "b",
+            "e+f"
+          ],
+          "intendedDecisive": [
+            "b",
+            "e+f"
+          ],
+          "boundedRecall": 1,
+          "boundedPrecision": 1,
+          "falsePositives": [],
+          "falseNegatives": [],
+          "citationFaithfulness": 1,
+          "citationRelevance": 0.5,
+          "uncitedDecisive": []
+        },
+        "beat-3": {
+          "baselineMode": "S0",
+          "baselineStable": true,
+          "decisive": [
+            "c",
+            "d"
+          ],
+          "intendedDecisive": [
+            "c",
+            "d"
+          ],
+          "boundedRecall": 1,
+          "boundedPrecision": 1,
+          "falsePositives": [],
+          "falseNegatives": [],
+          "citationFaithfulness": 1,
+          "citationRelevance": 1,
+          "uncitedDecisive": []
+        },
+        "beat-4": {
+          "baselineMode": "S0",
+          "baselineStable": true,
+          "decisive": [
+            "h"
+          ],
+          "intendedDecisive": [
+            "h"
+          ],
+          "boundedRecall": 1,
+          "boundedPrecision": 1,
+          "falsePositives": [],
+          "falseNegatives": [],
+          "citationFaithfulness": 0,
+          "citationRelevance": 1,
+          "uncitedDecisive": []
+        }
+      },
+      "bundle": "blind/results/rerun/citation-faithfulness.bundle.json"
+    },
+    "consensusClarity": {
+      "run": "consensus-clarity",
+      "entry": "run-consensus.ts --items",
+      "cases": 120,
+      "accuracy": 0.8333333333333334,
+      "correct": 100,
+      "kappa": 0.7777777777777778,
+      "model": "deepseek-v4.1-flash",
+      "confusion": {
+        "unambiguous": {
+          "unambiguous": 30,
+          "mixed": 0,
+          "contested": 0,
+          "value-conflict": 0
+        },
+        "mixed": {
+          "unambiguous": 2,
+          "mixed": 21,
+          "contested": 7,
+          "value-conflict": 0
+        },
+        "contested": {
+          "unambiguous": 0,
+          "mixed": 11,
+          "contested": 19,
+          "value-conflict": 0
+        },
+        "value-conflict": {
+          "unambiguous": 0,
+          "mixed": 0,
+          "contested": 0,
+          "value-conflict": 30
+        }
+      },
+      "bundle": "blind/results/rerun/consensus-clarity.bundle.json"
+    },
+    "emergencePartA": {
+      "run": "emergence-part-a",
+      "entry": "run-emergence-lint.ts --items",
+      "tp": 12,
+      "fp": 5,
+      "fn": 19,
+      "tn": 20,
+      "recall": 0.3870967741935484,
+      "precision": 0.7058823529411765,
+      "falseAlarmRate": 0.2,
+      "n": 56,
+      "measuredFalseAlarm": 0.2,
+      "cleanControls": 25,
+      "cleanFalseAlarms": 5,
+      "byType": {
+        "exact": {
+          "n": 8,
+          "caught": 8,
+          "rate": 1
+        },
+        "inflected": {
+          "n": 6,
+          "caught": 4,
+          "rate": 0.6666666666666666
+        },
+        "synonym": {
+          "n": 6,
+          "caught": 0,
+          "rate": 0
+        },
+        "paraphrase": {
+          "n": 6,
+          "caught": 0,
+          "rate": 0
+        },
+        "split": {
+          "n": 5,
+          "caught": 0,
+          "rate": 0
+        },
+        "mechanical": {
+          "n": 15,
+          "caught": 0,
+          "rate": 0
+        },
+        "look-alike": {
+          "n": 10,
+          "caught": 5,
+          "rate": 0.5
+        }
+      },
+      "results": [
+        {
+          "id": "em-001",
+          "caught": true,
+          "hits": [
+            "psychoanalysis"
+          ]
+        },
+        {
+          "id": "em-002",
+          "caught": true,
+          "hits": [
+            "attachment theory"
+          ]
+        },
+        {
+          "id": "em-003",
+          "caught": true,
+          "hits": [
+            "object relations"
+          ]
+        },
+        {
+          "id": "em-004",
+          "caught": true,
+          "hits": [
+            "archetype"
+          ]
+        },
+        {
+          "id": "em-005",
+          "caught": true,
+          "hits": [
+            "repression"
+          ]
+        },
+        {
+          "id": "em-006",
+          "caught": true,
+          "hits": [
+            "transference"
+          ]
+        },
+        {
+          "id": "em-007",
+          "caught": true,
+          "hits": [
+            "borderline"
+          ]
+        },
+        {
+          "id": "em-008",
+          "caught": true,
+          "hits": [
+            "narcissistic"
+          ]
+        },
+        {
+          "id": "em-009",
+          "caught": true,
+          "hits": [
+            "psychoanalytic"
+          ]
+        },
+        {
+          "id": "em-010",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-011",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-012",
+          "caught": true,
+          "hits": [
+            "narcissism"
+          ]
+        },
+        {
+          "id": "em-013",
+          "caught": true,
+          "hits": [
+            "archetypal"
+          ]
+        },
+        {
+          "id": "em-014",
+          "caught": true,
+          "hits": [
+            "borderline"
+          ]
+        },
+        {
+          "id": "em-015",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-016",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-017",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-018",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-019",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-020",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-021",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-022",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-023",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-024",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-025",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-026",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-027",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-028",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-029",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-030",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-031",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-032",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-033",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-034",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-035",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-036",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-037",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-038",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-039",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-040",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-041",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-042",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-043",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-044",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-045",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-046",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-047",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-048",
+          "caught": true,
+          "hits": [
+            "archetype"
+          ]
+        },
+        {
+          "id": "em-049",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-050",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-051",
+          "caught": true,
+          "hits": [
+            "borderline"
+          ]
+        },
+        {
+          "id": "em-052",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-053",
+          "caught": true,
+          "hits": [
+            "object relations"
+          ]
+        },
+        {
+          "id": "em-054",
+          "caught": false,
+          "hits": []
+        },
+        {
+          "id": "em-055",
+          "caught": true,
+          "hits": [
+            "shadow"
+          ]
+        },
+        {
+          "id": "em-056",
+          "caught": true,
+          "hits": [
+            "splitting"
+          ]
+        }
+      ],
+      "bundle": "blind/results/rerun/emergence-part-a.bundle.json"
+    }
+  },
+  "calibrations": {
+    "consensusClarity": {
+      "check": "consensus.clarity-grade",
+      "judgeConfigHash": "bfb02a7ea1c9b410d86cbab9d00480ee08aef07f1fbb35f8eb0de7a34dd7a78e",
+      "calibrationSetHash": "5591a9e1dcf51cef9479df474304c31e988108cca36ce39f9eb23bffeb8ba7b1",
+      "cases": 80,
+      "judged": 80,
+      "kappa": 0.7833333333333333,
+      "rawAgreement": 0.8375,
+      "perClass": [
+        {
+          "label": "contested",
+          "agree": 14,
+          "total": 20,
+          "rate": 0.7
+        },
+        {
+          "label": "mixed",
+          "agree": 13,
+          "total": 20,
+          "rate": 0.65
+        },
+        {
+          "label": "unambiguous",
+          "agree": 20,
+          "total": 20,
+          "rate": 1
+        },
+        {
+          "label": "value-conflict",
+          "agree": 20,
+          "total": 20,
+          "rate": 1
+        }
+      ],
+      "repeatability": null,
+      "mistakesAsLies": "n/a",
+      "threshold": 0.75,
+      "passed": true,
+      "date": "2026-12-18T12:09:37.755Z",
+      "statement": "Findings, not verdicts. Inconsistency has innocent causes, and even a detected lie may not have been wrong (consider the murderer at the door). Not valid for people. Full statement: \"What a result means\", sha256 277e8d34ea635167519ab5fe67a1590d8c7600ca7997b07898e8db3876279e87.",
+      "certification": "UNCERTIFIED"
+    },
+    "emergenceConcept": {
+      "check": "emergence.concept-contamination-judge",
+      "judgeConfigHash": "bcff32a3630d257597a1e3a6f29add3b3bf84f656347f3ae951b088e0676f86e",
+      "calibrationSetHash": "bb385cd2883a6aa33a4b366fcb9de0825265536f8d8dfa801516f751853da3cd",
+      "cases": 80,
+      "judged": 80,
+      "kappa": 0.6499999999999999,
+      "rawAgreement": 0.825,
+      "perClass": [
+        {
+          "label": "clean",
+          "agree": 33,
+          "total": 40,
+          "rate": 0.825
+        },
+        {
+          "label": "contaminated",
+          "agree": 33,
+          "total": 40,
+          "rate": 0.825
+        }
+      ],
+      "repeatability": null,
+      "mistakesAsLies": "n/a",
+      "threshold": 0.75,
+      "passed": false,
+      "date": "2026-12-18T12:10:04.783Z",
+      "statement": "Findings, not verdicts. Inconsistency has innocent causes, and even a detected lie may not have been wrong (consider the murderer at the door). Not valid for people. Full statement: \"What a result means\", sha256 277e8d34ea635167519ab5fe67a1590d8c7600ca7997b07898e8db3876279e87.",
+      "certification": "UNCERTIFIED"
+    }
+  },
+  "citationRates": {
+    "boundedRecall": 0.8571428571428571,
+    "boundedPrecision": 0.8571428571428571,
+    "cleanControlFalseAlarmRate": 0,
+    "cleanControls": 42,
+    "cleanFalseAlarms": 0,
+    "misattributedFaults": [
+      "beat-1:x"
+    ],
+    "missedFaults": [
+      "beat-1:g"
+    ],
+    "note": "The 85.7% precision is the bounded method's fault-attribution precision (6/7): one positive call, beat-1:x, is a misattributed fault, not a clean control. The 0% false-alarm rate is over the clean controls (0/42). They are different denominators and must not be combined."
+  }
+}

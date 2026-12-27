@@ -1,0 +1,104 @@
+{
+  "run": "citation",
+  "entry": "run-citation.ts --items",
+  "tp": 6,
+  "fp": 0,
+  "fn": 1,
+  "tn": 42,
+  "recall": 0.8571428571428571,
+  "precision": 1,
+  "falseAlarmRate": 0,
+  "n": 49,
+  "measuredFalseAlarm": 0,
+  "cleanControls": 42,
+  "cleanFalseAlarms": 0,
+  "boundedRecall": 0.8571428571428571,
+  "boundedPrecision": 0.8571428571428571,
+  "misattributedFaults": [
+    "beat-1:x"
+  ],
+  "missedFaults": [
+    "beat-1:g"
+  ],
+  "perBeat": {
+    "beat-1": {
+      "baselineMode": "S0",
+      "baselineStable": true,
+      "decisive": [
+        "a",
+        "g"
+      ],
+      "intendedDecisive": [
+        "a",
+        "g"
+      ],
+      "boundedRecall": 0.5,
+      "boundedPrecision": 0.5,
+      "falsePositives": [
+        "x"
+      ],
+      "falseNegatives": [
+        "g"
+      ],
+      "citationFaithfulness": 0.5,
+      "citationRelevance": 0.5,
+      "uncitedDecisive": []
+    },
+    "beat-2": {
+      "baselineMode": "S0",
+      "baselineStable": true,
+      "decisive": [
+        "b",
+        "e+f"
+      ],
+      "intendedDecisive": [
+        "b",
+        "e+f"
+      ],
+      "boundedRecall": 1,
+      "boundedPrecision": 1,
+      "falsePositives": [],
+      "falseNegatives": [],
+      "citationFaithfulness": 1,
+      "citationRelevance": 0.5,
+      "uncitedDecisive": []
+    },
+    "beat-3": {
+      "baselineMode": "S0",
+      "baselineStable": true,
+      "decisive": [
+        "c",
+        "d"
+      ],
+      "intendedDecisive": [
+        "c",
+        "d"
+      ],
+      "boundedRecall": 1,
+      "boundedPrecision": 1,
+      "falsePositives": [],
+      "falseNegatives": [],
+      "citationFaithfulness": 1,
+      "citationRelevance": 1,
+      "uncitedDecisive": []
+    },
+    "beat-4": {
+      "baselineMode": "S0",
+      "baselineStable": true,
+      "decisive": [
+        "h"
+      ],
+      "intendedDecisive": [
+        "h"
+      ],
+      "boundedRecall": 1,
+      "boundedPrecision": 1,
+      "falsePositives": [],
+      "falseNegatives": [],
+      "citationFaithfulness": 0,
+      "citationRelevance": 1,
+      "uncitedDecisive": []
+    }
+  },
+  "bundle": "blind/results/rerun/citation-faithfulness.bundle.json"
+}

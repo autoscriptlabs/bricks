@@ -1,0 +1,78 @@
+{
+  "run": "liveness",
+  "entry": "run-liveness-faults.ts --items",
+  "tp": 180,
+  "fp": 0,
+  "fn": 60,
+  "tn": 30,
+  "recall": 0.75,
+  "precision": 1,
+  "falseAlarmRate": 0,
+  "n": 270,
+  "measuredFalseAlarm": 0,
+  "cleanControls": 30,
+  "cleanFalseAlarms": 0,
+  "perFault": {
+    "clean": {
+      "n": 30,
+      "detected": 0,
+      "reasons": {}
+    },
+    "full-stub": {
+      "n": 30,
+      "detected": 30,
+      "reasons": {
+        "missing-calls": 30
+      }
+    },
+    "partial-stub": {
+      "n": 30,
+      "detected": 20,
+      "reasons": {
+        "missing-calls": 20
+      }
+    },
+    "cache-replay": {
+      "n": 30,
+      "detected": 20,
+      "reasons": {
+        "duplicate-or-missing-response-id": 20
+      }
+    },
+    "fixture-substitution": {
+      "n": 30,
+      "detected": 20,
+      "reasons": {
+        "missing-calls": 20
+      }
+    },
+    "silent-fallback": {
+      "n": 30,
+      "detected": 30,
+      "reasons": {
+        "missing-calls": 30,
+        "failed-call": 30
+      }
+    },
+    "gateway-substitution": {
+      "n": 30,
+      "detected": 30,
+      "reasons": {
+        "model-mismatch": 30
+      }
+    },
+    "usage-forgery-client": {
+      "n": 30,
+      "detected": 0,
+      "reasons": {}
+    },
+    "usage-forgery-server": {
+      "n": 30,
+      "detected": 30,
+      "reasons": {
+        "server-counter-shortfall": 30
+      }
+    }
+  },
+  "bundle": "blind/results/rerun/liveness.bundle.json"
+}

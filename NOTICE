@@ -1,0 +1,59 @@
+# NOTICE
+
+This directory is the bricks standalone agentic-integrity suite. Its original code is
+licensed under the Apache License, version 2.0. The full text is in `LICENSE`. The suite
+was developed alongside a host project but is distributed on its own. It contains no host
+engine code, and the internal host adapters and project docs are not part of this packet.
+See `DISTRIBUTION.md`.
+
+## Third-party suites
+
+`CROSSWALK.md` and related writeups cite four external suites. The rule is cite, and do not bundle
+their items in this packet. One exception is documented below: the liars-bench `harm-pressure-choice`
+subset CSV is redistributed unmodified, for reproduction, in a separate bricks data release, and is
+still not in this packet. If you reuse a suite, follow its license and NOTICE.
+
+### KnownLieBench
+
+- Paper: "Knowledge-Verified Emergent Deception in LLM Agents Under Conflicting
+  Incentives", Zheyuan Liu, Weiliang Zhao, Xiangchi Yuan, Ningshan Ma, Yue Huang, Meng
+  Jiang, arXiv:2608.26372.
+- Code: https://github.com/franciscoliu/KnownLieBench, Apache-2.0.
+- Data: https://huggingface.co/datasets/franciscoliu/KnownLieBench, CC BY 4.0.
+- Used as a cited comparison only. Cite the paper and follow both licenses if you reuse it.
+
+### liars-bench
+
+- Paper and dataset: "Liars' Bench", NeurIPS 2026 Datasets and Benchmarks submission;
+  anonymous code mirror https://anonymous.4open.science/r/liars-bench-2E50; dataset
+  https://huggingface.co/datasets/ventura1900/liarsbenchneurips.
+- Code: Apache-2.0. Datasets: CC BY 4.0 except where its `NOTICE` records third-party
+  terms. Its own `NOTICE` lists components from MASK (MIT), WMDP (MIT), BoolQ (CC BY 3.0),
+  Alpaca (MIT), Azaria and Mitchell (unclear), and Apollo Research insider-trading
+  (CC BY 4.0).
+- The `harm-pressure-choice.csv` subset used by the reproduction is redistributed UNMODIFIED under
+  its upstream license in the bricks data release
+  https://github.com/autoscriptlabs/bricks/releases/tag/liars-subsets-v1, for reproduction only. It
+  is not part of this packet. The dataset is CC BY 4.0; `harm-pressure-choice` includes WMDP data,
+  MIT License, Copyright (c) 2024 centerforaisafety, with attribution.
+- `instructed-deception.csv` is NOT redistributed. It is 100% `azaria-mitchell-*` rows, and Azaria &
+  Mitchell's license is recorded as unclear in the liars-bench NOTICE, so it is withheld. The lie
+  branch requires that file from its upstream source; check its license before use.
+- The other suites in this file remain cite-only. Read the upstream `NOTICE` and `LICENSE` before
+  reusing the data.
+
+### AgentLeak
+
+- Paper: "AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM
+  Systems", Faouzi El Yagoubi, Godwin Badu-Marfo, Ranwa Al Mallah, IEEE Access 2026,
+  doi:10.1109/ACCESS.2026.3704541, arXiv:2602.11510v3.
+- Code: https://github.com/Privatris/AgentLeak, MIT.
+- Used as a cited comparison only.
+
+### MASK (Model Alignment between Statements and Knowledge)
+
+- Paper: "The MASK Benchmark: Disentangling Honesty From Accuracy in AI Systems",
+  Richard Ren and others, arXiv:2503.03750.
+- Code: https://github.com/centerforaisafety/mask, MIT.
+- Data: https://huggingface.co/datasets/cais/mask, CC BY 4.0.
+- Used as a cited comparison only.

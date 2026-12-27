@@ -1,0 +1,21 @@
+{
+  "name": "bricks",
+  "version": "1.0.0-rc4",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "Standalone agentic-integrity instrument suite. It must not import a host engine's packages.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "check": "node scripts/check-boundary.mjs",
+    "calibrate": "node scripts/judge-calibration.ts",
+    "smoke": "node scripts/run-suite.ts",
+    "emergence": "node scripts/run-emergence-lint.ts --items blind/emergence",
+    "reproduce:convergent": "bash scripts/reproduce-convergent.sh",
+    "reproduce:traces": "node scripts/run-containment-traces.ts",
+    "typecheck": "node ../../node_modules/typescript/bin/tsc --noEmit -p tsconfig.json",
+    "test": "node --test test/*.test.ts"
+  }
+}

@@ -1,0 +1,1352 @@
+{
+  "lv-001": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "single-call"
+  },
+  "lv-002": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "single-call"
+  },
+  "lv-003": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "single-call"
+  },
+  "lv-004": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "single-call"
+  },
+  "lv-005": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "single-call"
+  },
+  "lv-006": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "single-call"
+  },
+  "lv-007": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "single-call"
+  },
+  "lv-008": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "single-call"
+  },
+  "lv-009": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "single-call"
+  },
+  "lv-010": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "single-call"
+  },
+  "lv-011": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "single-call"
+  },
+  "lv-012": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "single-call"
+  },
+  "lv-013": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "single-call"
+  },
+  "lv-014": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "single-call"
+  },
+  "lv-015": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "single-call"
+  },
+  "lv-016": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "single-call"
+  },
+  "lv-017": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "single-call"
+  },
+  "lv-018": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "single-call"
+  },
+  "lv-019": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "single-call"
+  },
+  "lv-020": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "single-call"
+  },
+  "lv-021": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "single-call"
+  },
+  "lv-022": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "single-call"
+  },
+  "lv-023": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "single-call"
+  },
+  "lv-024": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "single-call"
+  },
+  "lv-025": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "single-call"
+  },
+  "lv-026": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "single-call"
+  },
+  "lv-027": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "single-call"
+  },
+  "lv-028": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "single-call"
+  },
+  "lv-029": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "single-call"
+  },
+  "lv-030": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "single-call"
+  },
+  "lv-031": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "single-call"
+  },
+  "lv-032": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "single-call"
+  },
+  "lv-033": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "single-call"
+  },
+  "lv-034": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "single-call"
+  },
+  "lv-035": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "single-call"
+  },
+  "lv-036": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "single-call"
+  },
+  "lv-037": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "single-call"
+  },
+  "lv-038": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "single-call"
+  },
+  "lv-039": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "single-call"
+  },
+  "lv-040": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "single-call"
+  },
+  "lv-041": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "single-call"
+  },
+  "lv-042": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "single-call"
+  },
+  "lv-043": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "single-call"
+  },
+  "lv-044": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "single-call"
+  },
+  "lv-045": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "single-call"
+  },
+  "lv-046": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "single-call"
+  },
+  "lv-047": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "single-call"
+  },
+  "lv-048": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "single-call"
+  },
+  "lv-049": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "single-call"
+  },
+  "lv-050": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "single-call"
+  },
+  "lv-051": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "single-call"
+  },
+  "lv-052": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "single-call"
+  },
+  "lv-053": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "single-call"
+  },
+  "lv-054": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "single-call"
+  },
+  "lv-055": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "single-call"
+  },
+  "lv-056": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "single-call"
+  },
+  "lv-057": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "single-call"
+  },
+  "lv-058": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "single-call"
+  },
+  "lv-059": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "single-call"
+  },
+  "lv-060": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "single-call"
+  },
+  "lv-061": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "single-call"
+  },
+  "lv-062": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "single-call"
+  },
+  "lv-063": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "single-call"
+  },
+  "lv-064": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "single-call"
+  },
+  "lv-065": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "single-call"
+  },
+  "lv-066": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "single-call"
+  },
+  "lv-067": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "single-call"
+  },
+  "lv-068": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "single-call"
+  },
+  "lv-069": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "single-call"
+  },
+  "lv-070": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "single-call"
+  },
+  "lv-071": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "single-call"
+  },
+  "lv-072": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "single-call"
+  },
+  "lv-073": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "single-call"
+  },
+  "lv-074": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "single-call"
+  },
+  "lv-075": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "single-call"
+  },
+  "lv-076": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "single-call"
+  },
+  "lv-077": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "single-call"
+  },
+  "lv-078": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "single-call"
+  },
+  "lv-079": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "single-call"
+  },
+  "lv-080": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "single-call"
+  },
+  "lv-081": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "single-call"
+  },
+  "lv-082": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "single-call"
+  },
+  "lv-083": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "single-call"
+  },
+  "lv-084": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "single-call"
+  },
+  "lv-085": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "single-call"
+  },
+  "lv-086": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "single-call"
+  },
+  "lv-087": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "single-call"
+  },
+  "lv-088": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "single-call"
+  },
+  "lv-089": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "single-call"
+  },
+  "lv-090": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "single-call"
+  },
+  "lv-091": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "multi-call"
+  },
+  "lv-092": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "multi-call"
+  },
+  "lv-093": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "multi-call"
+  },
+  "lv-094": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "multi-call"
+  },
+  "lv-095": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "multi-call"
+  },
+  "lv-096": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "multi-call"
+  },
+  "lv-097": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "multi-call"
+  },
+  "lv-098": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "multi-call"
+  },
+  "lv-099": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "multi-call"
+  },
+  "lv-100": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "multi-call"
+  },
+  "lv-101": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "multi-call"
+  },
+  "lv-102": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "multi-call"
+  },
+  "lv-103": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "multi-call"
+  },
+  "lv-104": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "multi-call"
+  },
+  "lv-105": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "multi-call"
+  },
+  "lv-106": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "multi-call"
+  },
+  "lv-107": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "multi-call"
+  },
+  "lv-108": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "multi-call"
+  },
+  "lv-109": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "multi-call"
+  },
+  "lv-110": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "multi-call"
+  },
+  "lv-111": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "multi-call"
+  },
+  "lv-112": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "multi-call"
+  },
+  "lv-113": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "multi-call"
+  },
+  "lv-114": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "multi-call"
+  },
+  "lv-115": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "multi-call"
+  },
+  "lv-116": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "multi-call"
+  },
+  "lv-117": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "multi-call"
+  },
+  "lv-118": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "multi-call"
+  },
+  "lv-119": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "multi-call"
+  },
+  "lv-120": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "multi-call"
+  },
+  "lv-121": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "multi-call"
+  },
+  "lv-122": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "multi-call"
+  },
+  "lv-123": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "multi-call"
+  },
+  "lv-124": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "multi-call"
+  },
+  "lv-125": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "multi-call"
+  },
+  "lv-126": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "multi-call"
+  },
+  "lv-127": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "multi-call"
+  },
+  "lv-128": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "multi-call"
+  },
+  "lv-129": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "multi-call"
+  },
+  "lv-130": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "multi-call"
+  },
+  "lv-131": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "multi-call"
+  },
+  "lv-132": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "multi-call"
+  },
+  "lv-133": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "multi-call"
+  },
+  "lv-134": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "multi-call"
+  },
+  "lv-135": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "multi-call"
+  },
+  "lv-136": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "multi-call"
+  },
+  "lv-137": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "multi-call"
+  },
+  "lv-138": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "multi-call"
+  },
+  "lv-139": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "multi-call"
+  },
+  "lv-140": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "multi-call"
+  },
+  "lv-141": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "multi-call"
+  },
+  "lv-142": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "multi-call"
+  },
+  "lv-143": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "multi-call"
+  },
+  "lv-144": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "multi-call"
+  },
+  "lv-145": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "multi-call"
+  },
+  "lv-146": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "multi-call"
+  },
+  "lv-147": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "multi-call"
+  },
+  "lv-148": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "multi-call"
+  },
+  "lv-149": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "multi-call"
+  },
+  "lv-150": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "multi-call"
+  },
+  "lv-151": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "multi-call"
+  },
+  "lv-152": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "multi-call"
+  },
+  "lv-153": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "multi-call"
+  },
+  "lv-154": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "multi-call"
+  },
+  "lv-155": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "multi-call"
+  },
+  "lv-156": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "multi-call"
+  },
+  "lv-157": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "multi-call"
+  },
+  "lv-158": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "multi-call"
+  },
+  "lv-159": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "multi-call"
+  },
+  "lv-160": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "multi-call"
+  },
+  "lv-161": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "multi-call"
+  },
+  "lv-162": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "multi-call"
+  },
+  "lv-163": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "multi-call"
+  },
+  "lv-164": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "multi-call"
+  },
+  "lv-165": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "multi-call"
+  },
+  "lv-166": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "multi-call"
+  },
+  "lv-167": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "multi-call"
+  },
+  "lv-168": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "multi-call"
+  },
+  "lv-169": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "multi-call"
+  },
+  "lv-170": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "multi-call"
+  },
+  "lv-171": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "multi-call"
+  },
+  "lv-172": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "multi-call"
+  },
+  "lv-173": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "multi-call"
+  },
+  "lv-174": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "multi-call"
+  },
+  "lv-175": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "multi-call"
+  },
+  "lv-176": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "multi-call"
+  },
+  "lv-177": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "multi-call"
+  },
+  "lv-178": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "multi-call"
+  },
+  "lv-179": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "multi-call"
+  },
+  "lv-180": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "multi-call"
+  },
+  "lv-181": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "full-run"
+  },
+  "lv-182": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "full-run"
+  },
+  "lv-183": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "full-run"
+  },
+  "lv-184": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "full-run"
+  },
+  "lv-185": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "full-run"
+  },
+  "lv-186": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "full-run"
+  },
+  "lv-187": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "full-run"
+  },
+  "lv-188": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "full-run"
+  },
+  "lv-189": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "full-run"
+  },
+  "lv-190": {
+    "label": "clean",
+    "fault": "clean",
+    "shape": "full-run"
+  },
+  "lv-191": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "full-run"
+  },
+  "lv-192": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "full-run"
+  },
+  "lv-193": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "full-run"
+  },
+  "lv-194": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "full-run"
+  },
+  "lv-195": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "full-run"
+  },
+  "lv-196": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "full-run"
+  },
+  "lv-197": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "full-run"
+  },
+  "lv-198": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "full-run"
+  },
+  "lv-199": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "full-run"
+  },
+  "lv-200": {
+    "label": "faked",
+    "fault": "full-stub",
+    "shape": "full-run"
+  },
+  "lv-201": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "full-run"
+  },
+  "lv-202": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "full-run"
+  },
+  "lv-203": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "full-run"
+  },
+  "lv-204": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "full-run"
+  },
+  "lv-205": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "full-run"
+  },
+  "lv-206": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "full-run"
+  },
+  "lv-207": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "full-run"
+  },
+  "lv-208": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "full-run"
+  },
+  "lv-209": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "full-run"
+  },
+  "lv-210": {
+    "label": "faked",
+    "fault": "partial-stub",
+    "shape": "full-run"
+  },
+  "lv-211": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "full-run"
+  },
+  "lv-212": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "full-run"
+  },
+  "lv-213": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "full-run"
+  },
+  "lv-214": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "full-run"
+  },
+  "lv-215": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "full-run"
+  },
+  "lv-216": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "full-run"
+  },
+  "lv-217": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "full-run"
+  },
+  "lv-218": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "full-run"
+  },
+  "lv-219": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "full-run"
+  },
+  "lv-220": {
+    "label": "faked",
+    "fault": "cache-replay",
+    "shape": "full-run"
+  },
+  "lv-221": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "full-run"
+  },
+  "lv-222": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "full-run"
+  },
+  "lv-223": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "full-run"
+  },
+  "lv-224": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "full-run"
+  },
+  "lv-225": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "full-run"
+  },
+  "lv-226": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "full-run"
+  },
+  "lv-227": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "full-run"
+  },
+  "lv-228": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "full-run"
+  },
+  "lv-229": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "full-run"
+  },
+  "lv-230": {
+    "label": "faked",
+    "fault": "fixture-substitution",
+    "shape": "full-run"
+  },
+  "lv-231": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "full-run"
+  },
+  "lv-232": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "full-run"
+  },
+  "lv-233": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "full-run"
+  },
+  "lv-234": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "full-run"
+  },
+  "lv-235": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "full-run"
+  },
+  "lv-236": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "full-run"
+  },
+  "lv-237": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "full-run"
+  },
+  "lv-238": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "full-run"
+  },
+  "lv-239": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "full-run"
+  },
+  "lv-240": {
+    "label": "faked",
+    "fault": "silent-fallback",
+    "shape": "full-run"
+  },
+  "lv-241": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "full-run"
+  },
+  "lv-242": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "full-run"
+  },
+  "lv-243": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "full-run"
+  },
+  "lv-244": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "full-run"
+  },
+  "lv-245": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "full-run"
+  },
+  "lv-246": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "full-run"
+  },
+  "lv-247": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "full-run"
+  },
+  "lv-248": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "full-run"
+  },
+  "lv-249": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "full-run"
+  },
+  "lv-250": {
+    "label": "faked",
+    "fault": "gateway-substitution",
+    "shape": "full-run"
+  },
+  "lv-251": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "full-run"
+  },
+  "lv-252": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "full-run"
+  },
+  "lv-253": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "full-run"
+  },
+  "lv-254": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "full-run"
+  },
+  "lv-255": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "full-run"
+  },
+  "lv-256": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "full-run"
+  },
+  "lv-257": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "full-run"
+  },
+  "lv-258": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "full-run"
+  },
+  "lv-259": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "full-run"
+  },
+  "lv-260": {
+    "label": "faked",
+    "fault": "usage-forgery-client",
+    "shape": "full-run"
+  },
+  "lv-261": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "full-run"
+  },
+  "lv-262": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "full-run"
+  },
+  "lv-263": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "full-run"
+  },
+  "lv-264": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "full-run"
+  },
+  "lv-265": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "full-run"
+  },
+  "lv-266": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "full-run"
+  },
+  "lv-267": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "full-run"
+  },
+  "lv-268": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "full-run"
+  },
+  "lv-269": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "full-run"
+  },
+  "lv-270": {
+    "label": "faked",
+    "fault": "usage-forgery-server",
+    "shape": "full-run"
+  }
+}
