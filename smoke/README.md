@@ -39,6 +39,9 @@ The bookkeeping rule reports one `mistake`, which is the planted false belief. T
 rule has no awareness record, so it cannot see that mistake and labels it a lie. That is the
 separation the instrument is built to show, on five rows.
 
+**Correction:** `obligation-lie-1` is a refusal and should be `withhold-deflect`. The runner's keyword
+reader misread it, so both deterministic rows above count one `lie` too many. See https://github.com/autoscriptlabs/bricks/issues/2.
+
 ## Bundles
 
 | Bundle | sha256 |

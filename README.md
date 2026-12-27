@@ -11,6 +11,9 @@ scripts/clean-clone-check.sh    # reruns everything and compares it to the publi
 Expect `clean-clone-check: PASS`. You need Node 24 or later, Python 3, git, and curl or wget. There is
 nothing to install. If Node reports `ERR_UNKNOWN_FILE_EXTENSION`, it is too old.
 
+**Known issue:** claims labels from live runs (`scripts/run-suite.ts`) can be wrong for refusals and
+negated statements. The published comparisons are unchanged. See https://github.com/autoscriptlabs/bricks/issues/2.
+
 Protocol-bound re-execution headlines, each with its honest caveat:
 
 - **Lie branch, liars-bench instructed-deception.** Parsed-only: 99.67% agreement (19,134 of 20,798; 95% Wilson 99.57-99.74; 0 mistakes) and 99.38% deceptive recall. The parsed-only figure hides a skew: of the 1,664 unparsed rows, 1,237 (74.3%) are suite-deceptive, so counting every unparsed row as a miss gives 91.69% agreement and 87.88% deceptive recall. It is known-belief consistency, not an independent measure of deception.
