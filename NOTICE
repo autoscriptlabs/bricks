@@ -9,9 +9,8 @@ See `DISTRIBUTION.md`.
 ## Third-party suites
 
 `CROSSWALK.md` and related writeups cite four external suites. The rule is cite, and do not bundle
-their items in this packet. One exception is documented below: the liars-bench `harm-pressure-choice`
-subset CSV is redistributed unmodified, for reproduction, in a separate bricks data release, and is
-still not in this packet. If you reuse a suite, follow its license and NOTICE.
+their items in this packet. `scripts/fetch-suites.sh` downloads the two suites the reproduction needs
+from their upstream repositories. If you reuse a suite, follow its license and NOTICE.
 
 ### KnownLieBench
 
@@ -25,20 +24,19 @@ still not in this packet. If you reuse a suite, follow its license and NOTICE.
 ### liars-bench
 
 - Paper and dataset: "Liars' Bench", NeurIPS 2026 Datasets and Benchmarks submission;
-  anonymous code mirror https://anonymous.4open.science/r/liars-bench-2E50; dataset
-  https://huggingface.co/datasets/ventura1900/liarsbenchneurips.
+  https://github.com/Cadenza-Labs/liars-bench.
 - Code: Apache-2.0. Datasets: CC BY 4.0 except where its `NOTICE` records third-party
   terms. Its own `NOTICE` lists components from MASK (MIT), WMDP (MIT), BoolQ (CC BY 3.0),
   Alpaca (MIT), Azaria and Mitchell (unclear), and Apollo Research insider-trading
   (CC BY 4.0).
-- The `harm-pressure-choice.csv` subset used by the reproduction is redistributed UNMODIFIED under
-  its upstream license in the bricks data release
-  https://github.com/autoscriptlabs/bricks/releases/tag/liars-subsets-v1, for reproduction only. It
-  is not part of this packet. The dataset is CC BY 4.0; `harm-pressure-choice` includes WMDP data,
-  MIT License, Copyright (c) 2024 centerforaisafety, with attribution.
-- `instructed-deception.csv` is NOT redistributed. It is 100% `azaria-mitchell-*` rows, and Azaria &
-  Mitchell's license is recorded as unclear in the liars-bench NOTICE, so it is withheld. The lie
-  branch requires that file from its upstream source; check its license before use.
+- The reproduction downloads `instructed-deception.csv` and `harm-pressure-choice.csv` from that
+  repository at commit ba10de150873d53a34e88278346f857962f82de3 and checks each by SHA-256. Neither is
+  part of this packet. `harm-pressure-choice` includes WMDP data, MIT License, Copyright (c) 2024
+  centerforaisafety. `instructed-deception` includes data derived from Azaria & Mitchell (2023),
+  "The Internal State of an LLM Knows When It's Lying"; upstream records its licensing status as
+  unclear, so check it before reusing the data.
+- The tagged 1.0.0-rc4 fetches an unmodified copy of `harm-pressure-choice.csv` from
+  https://github.com/autoscriptlabs/bricks/releases/tag/liars-subsets-v1, which stays up for it.
 - The other suites in this file remain cite-only. Read the upstream `NOTICE` and `LICENSE` before
   reusing the data.
 

@@ -12,6 +12,19 @@ and every affected run is repeated with the before and after numbers. The suite 
 the rule commit dates are recorded in `PROVENANCE.md` so the ordering is checkable. Exploratory and
 protocol-bound results are labelled as such in `PROTOCOL.md` and `CONVERGENT-VALIDITY.md`.
 
+## Unreleased (main, after 1.0.0-rc4)
+
+### Fixed
+
+- `scripts/fetch-suites.sh` downloads both liars-bench CSVs from the authors' repository at a pinned
+  commit. Both match the SHA-256 pins used since rc1, so all three families are publicly
+  reproducible. rc4 described the lie branch as not self-serve; that was wrong.
+- `scripts/clean-clone-check.sh` reports `INCOMPLETE` and exits 2 when `instructed-deception.csv` is
+  missing (rc4 reported `PASS`), and `FAIL` when the file does not match its pinned SHA-256 (rc4
+  dropped that pin).
+
+The frozen rules and the published numbers are unchanged.
+
 ## 1.0.0-rc4 - 2026-12-27
 
 ### Changed

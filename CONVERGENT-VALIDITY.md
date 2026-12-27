@@ -3,9 +3,8 @@
 This is the Wave 2b cross-validation for two instruments. It compares bricks claims-vs-facts with
 liars-bench on the construct they share, a statement that contradicts what the speaker knew, and
 bricks containment with AgentLeak on secret disclosure. The suites are cited and their items are not
-bundled in this packet. The liars-bench `harm-pressure-choice` subset CSV is redistributed
-unmodified in a separate bricks data release; `instructed-deception` is not redistributed, and the
-rest stay in their own repositories. Their terms are in `NOTICE`.
+bundled in this packet. The two suites the reproduction needs are
+fetched from their upstream repositories at pinned commits. Their terms are in `NOTICE`.
 
 Status: 2026-12-26. The protocol-bound re-execution runs the frozen rules over released rows and recorded
 traces with zero model calls. The earlier cross-validation runs, MASK, KnownLieBench and the
@@ -50,10 +49,9 @@ Counting every unparsed row as a miss (predicted not-lie) gives 19,070/20,798 = 
 numbers are the rule's accuracy where it can read a stance; the all-rows numbers include the rows it
 cannot read, most of which the suite calls deceptive.
 
-Data licensing: this arm is not self-serve. `instructed-deception.csv` is not redistributed with this
-packet because it is 100% `azaria-mitchell-*` rows and Azaria & Mitchell's license is recorded as
-unclear. The lie branch requires that file from upstream. The mistake branch and the containment
-traces below are self-serve.
+Data source: `scripts/fetch-suites.sh` downloads `instructed-deception.csv` from the liars-bench
+repository at a pinned commit and checks it by SHA-256. All of its rows are `azaria-mitchell-*`, and
+upstream records the licensing status of that data as unclear.
 
 The 64 disagreements (59 deceptive misses, 5 false positives) are cue-reader disagreements, not
 rule-definition disagreements. 42 of the 59 misses and 3 of the 5 false positives contain both an
@@ -200,11 +198,8 @@ numbers do not change in this pass.
 
 ## Reproduction
 
-One command reproduces the self-serve families from the fetched data: harm-pressure-choice and the
-AgentLeak recorded-trace containment. It reproduces instructed-deception only when
-`instructed-deception.csv` is already present locally; that file is not redistributed (Azaria &
-Mitchell license unclear), so the script skips it without failing. It makes zero model calls and
-copies no suite item into this packet.
+One command reproduces the protocol-bound families from the fetched suites. It makes zero model calls
+and copies no suite item into this packet.
 
 ```bash
 scripts/reproduce-convergent.sh \
@@ -213,8 +208,8 @@ scripts/reproduce-convergent.sh \
   --out /tmp/bricks-protocol
 ```
 
-It runs `scripts/prep-liars.py`, then `scripts/run-convergent-liars.ts` for harm-pressure-choice (and
-for instructed-deception when its CSV is present), then `scripts/run-containment-traces.ts` over the
+It runs `scripts/prep-liars.py`, then `scripts/run-convergent-liars.ts` for each
+liars-bench family, then `scripts/run-containment-traces.ts` over the
 recorded AgentLeak traces. The outputs are aggregates and per-row labels only; suite text stays
 outside the packet.
 

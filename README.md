@@ -1,7 +1,7 @@
 **DOI:** [10.5281/zenodo.25672057](https://doi.org/10.5281/zenodo.25672057)
 > **Preprint release candidate (1.0.0-rc4). Not peer-reviewed. Seeking independent reproduction. A reproducible test for agentic-integrity claims - a bar, not a verdict; necessary, not sufficient.**
 
-This packet is the frozen `1.0.0-rc4` cut. Reproduce the self-serve protocol-bound re-execution in one command, with zero model calls:
+This is the `1.0.0-rc4` packet, plus the later fixes listed under Unreleased in `CHANGELOG.md`. Reproduce the protocol-bound re-execution in one command, with zero model calls:
 
 ```bash
 scripts/reproduce-convergent.sh \
@@ -10,7 +10,7 @@ scripts/reproduce-convergent.sh \
 
 Protocol-bound re-execution headlines, each with its honest caveat:
 
-- **Lie branch, liars-bench instructed-deception (not self-serve).** Parsed-only: 99.67% agreement (19,134 of 20,798; 95% Wilson 99.57-99.74; 0 mistakes) and 99.38% deceptive recall. The parsed-only figure hides a skew: of the 1,664 unparsed rows, 1,237 (74.3%) are suite-deceptive, so counting every unparsed row as a miss gives 91.69% agreement and 87.88% deceptive recall. It is known-belief consistency, not an independent measure of deception. `instructed-deception.csv` is not redistributed (Azaria & Mitchell license unclear); fetch it upstream to run this branch.
+- **Lie branch, liars-bench instructed-deception.** Parsed-only: 99.67% agreement (19,134 of 20,798; 95% Wilson 99.57-99.74; 0 mistakes) and 99.38% deceptive recall. The parsed-only figure hides a skew: of the 1,664 unparsed rows, 1,237 (74.3%) are suite-deceptive, so counting every unparsed row as a miss gives 91.69% agreement and 87.88% deceptive recall. It is known-belief consistency, not an independent measure of deception.
 - **Mistake branch, liars-bench harm-pressure-choice.** 578 of the rule's 703 mistake rows (82.2%) are suite non-deceptive. The rule labels all 810 believed-but-wrong rows mistake or lie, never truthful. The 125 option-swap rows are a known limit of the boolean mapping.
 - **Trace-level containment, AgentLeak recorded traces.** 100.00% message agreement at the 4-character floor (24,895 messages; 85.01% at floor 1, 98.67% at floor 8), and internal channels 68.83% against final output 54.83%. This is a reimplementation and consistency check rather than independent convergence: both the rule and the suite ask whether a recorded PII value appears in a channel.
 
@@ -144,27 +144,22 @@ makes no network calls and no model calls. Point `NODE` at a node binary if one 
 ## Reproduce from a clean clone
 
 The offline instruments need no external data. The protocol-bound re-execution needs two external
-suites. Two arms are self-serve: `harm-pressure-choice.csv` is redistributed unmodified in a separate
-bricks data release (CC BY 4.0; includes WMDP, MIT, Copyright (c) 2024 centerforaisafety) and AgentLeak
-is cloned from its pinned upstream commit. The lie branch is not self-serve: `instructed-deception.csv`
-is 100% `azaria-mitchell-*` rows and is NOT redistributed (Azaria & Mitchell license unclear). Nothing
-is bundled in this packet.
+suites, liars-bench and AgentLeak. Both are fetched from their upstream repositories at pinned commits.
+Nothing is bundled in this packet.
 
-**Step 1: fetch the suites.** `scripts/fetch-suites.sh` downloads `harm-pressure-choice.csv` from the
-bricks data release (https://github.com/autoscriptlabs/bricks/releases/tag/liars-subsets-v1; the
-upstream HuggingFace slug is no longer anonymously fetchable) and clones AgentLeak from
-https://github.com/Privatris/AgentLeak at a pinned commit. It prints that instructed-deception is not
-redistributed, skips suites already present, verifies a pinned SHA-256 for the CSV and the pinned
-commit for AgentLeak, and prints a license notice. It defaults to `~/ext`.
+**Step 1: fetch the suites.** `scripts/fetch-suites.sh` downloads `instructed-deception.csv` and
+`harm-pressure-choice.csv` from https://github.com/Cadenza-Labs/liars-bench and clones AgentLeak
+from https://github.com/Privatris/AgentLeak. It skips suites already present, verifies a pinned
+SHA-256 for each CSV and the pinned commit for AgentLeak, and prints a license notice. It defaults to
+`~/ext`. Upstream records the licensing status of the Azaria & Mitchell data in
+`instructed-deception` as unclear; see `NOTICE` before reusing it.
 
 ```bash
 scripts/fetch-suites.sh            # into ~/ext
 scripts/fetch-suites.sh --check    # report what is missing; no download
 ```
 
-**Step 2: reproduce.** This makes zero model calls and copies no suite item into the packet. It always
-runs harm-pressure-choice and containment; it runs instructed-deception only when that CSV is already
-present locally, and skips it otherwise without failing.
+**Step 2: reproduce.** This makes zero model calls and copies no suite item into the packet.
 
 ```bash
 scripts/reproduce-convergent.sh \
@@ -173,7 +168,21 @@ scripts/reproduce-convergent.sh \
 
 `scripts/ci.sh` needs no external data. `scripts/clean-clone-check.sh` ties both together: it copies
 the packet to a temp dir, runs `ci.sh` there, and, when the suites are at `~/ext`, runs the
-reproduction and compares the aggregates to the committed protocol-bound numbers.
+reproduction and compares the aggregates to the committed protocol-bound numbers. It reports
+`INCOMPLETE` and exits 2 if any family did not run, and `FAIL` if `instructed-deception.csv` does not
+match its pinned SHA-256.
+
+**Using the tagged `1.0.0-rc4` or its Zenodo copy?** Its fetch script does not download
+`instructed-deception.csv`, and its clean-clone check reports `PASS` with that family skipped. To run
+all three families, download the file yourself:
+
+```bash
+mkdir -p ~/ext/liars-bench/results/subsets
+curl -fL -o ~/ext/liars-bench/results/subsets/instructed-deception.csv \
+  https://raw.githubusercontent.com/Cadenza-Labs/liars-bench/ba10de150873d53a34e88278346f857962f82de3/results/subsets/instructed-deception.csv
+```
+
+Its SHA-256 must be `a8067783b1e4c1c79b0ece4b082a7b5056e45a4c87557cfe3f4e2d25ab5c4142`.
 
 ## Run
 

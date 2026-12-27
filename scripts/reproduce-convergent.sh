@@ -3,9 +3,8 @@
 # containment runs. Zero model calls. Suite rows and trace text stay outside this packet; this
 # script writes aggregates and per-row labels only.
 #
-# It always runs harm-pressure-choice and AgentLeak containment. It runs instructed-deception only
-# if instructed-deception.csv is already present locally; that CSV is not redistributed (Azaria &
-# Mitchell license unclear), so it is skipped without failing the run.
+# scripts/fetch-suites.sh fetches both suites. If instructed-deception.csv is missing, that family is
+# skipped here and clean-clone-check.sh reports INCOMPLETE.
 #
 #   scripts/reproduce-convergent.sh \
 #     --liars ~/ext/liars-bench --agentleak ~/ext/AgentLeak --out /tmp/bricks-protocol
@@ -42,7 +41,7 @@ if [[ -f "$OUT/instructed-deception.jsonl" ]]; then
     --data "$OUT/instructed-deception.jsonl" \
     --out "$OUT"
 else
-  echo "== instructed-deception: SKIPPED (data not redistributed; license) =="
+  echo "== instructed-deception: SKIPPED (instructed-deception.csv not present) =="
 fi
 
 echo "== harm-pressure-choice (protocol-bound re-execution) =="

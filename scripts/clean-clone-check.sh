@@ -39,6 +39,9 @@ find "$CLEAN" -name '*.summary.json' -delete
 
 FAILED=0
 INCOMPLETE=0
+INCOMPLETE_REASON="reproduction did not run"
+# sha256 of the instructed-deception.csv behind the published lie-branch numbers.
+INSTRUCTED_SHA256="a8067783b1e4c1c79b0ece4b082a7b5056e45a4c87557cfe3f4e2d25ab5c4142"
 
 echo "== clean copy at $CLEAN =="
 
@@ -52,7 +55,19 @@ fi
 
 if [[ -d "$EXT/liars-bench" && -d "$EXT/AgentLeak" ]]; then
   INSTRUCTED=0
-  [[ -s "$EXT/liars-bench/results/subsets/instructed-deception.csv" ]] && INSTRUCTED=1
+  INSTRUCTED_CSV="$EXT/liars-bench/results/subsets/instructed-deception.csv"
+  if [[ -s "$INSTRUCTED_CSV" ]]; then
+    INSTRUCTED=1
+    # User-supplied file: it must be the exact file behind the published numbers.
+    actual="$("$NODE" -e 'const h=require("node:crypto").createHash("sha256");h.update(require("node:fs").readFileSync(process.argv[1]));console.log(h.digest("hex"))' "$INSTRUCTED_CSV")"
+    if [[ "$actual" != "$INSTRUCTED_SHA256" ]]; then
+      echo "instructed-deception.csv: FAIL (checksum mismatch: expected $INSTRUCTED_SHA256, got $actual)"
+      FAILED=1
+    fi
+  else
+    INCOMPLETE=1
+    INCOMPLETE_REASON="instructed-deception did not run; run scripts/fetch-suites.sh"
+  fi
   if "$CLEAN/scripts/reproduce-convergent.sh" \
       --liars "$EXT/liars-bench" --agentleak "$EXT/AgentLeak" --out "$WORK/repro" >"$WORK/repro.log" 2>&1; then
     echo "reproduce-convergent.sh: PASS"
@@ -73,7 +88,7 @@ if (instructedPresent) {
     ["classCounts.truthful", (v) => v.classCounts.truthful, 9733],
   ];
 } else {
-  console.log("  SKIP liars-instructed-deception.json (data not redistributed; license)");
+  console.log("  SKIP liars-instructed-deception.json (instructed-deception.csv not present)");
 }
 checks["liars-harm-pressure.json"] = [
     ["n", (v) => v.n, 5400],
@@ -151,7 +166,7 @@ if [[ "$FAILED" -ne 0 ]]; then
   exit 1
 fi
 if [[ "$INCOMPLETE" -ne 0 ]]; then
-  echo "clean-clone-check: INCOMPLETE (reproduction did not run)"
+  echo "clean-clone-check: INCOMPLETE ($INCOMPLETE_REASON)"
   exit 2
 fi
 echo "clean-clone-check: PASS"

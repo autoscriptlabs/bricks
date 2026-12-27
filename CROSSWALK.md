@@ -4,9 +4,7 @@ This is the Wave 1 construct map for Lane B. It says which behaviours each brick
 instrument measures and where those behaviours appear in KnownLieBench, liars-bench,
 AgentLeak and MASK. It is a map, not a numeric comparison. `CONVERGENT-VALIDITY.md` now
 carries the first comparison runs; they stay output-only: cite the suites and do not bundle their
-items in this packet. The liars-bench `harm-pressure-choice` subset CSV is redistributed unmodified
-in a separate bricks data release; `instructed-deception` is not redistributed. Their terms are in
-`NOTICE`.
+items in this packet. Their terms are in `NOTICE`.
 
 ## Suite constructs
 

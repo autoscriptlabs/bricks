@@ -46,9 +46,8 @@ verifies the 24 committed result bundles.
 - The internal project notes and method writeups are outside the packet.
 - The internal eval runners and results are outside the packet.
 - The host engine's `packages/` directory is outside the packet.
-- The four external suites are not copied into this packet; the liars-bench `harm-pressure-choice`
-  subset CSV is redistributed unmodified in a separate bricks data release, and `instructed-deception`
-  is not redistributed. See `NOTICE`.
+- The four external suites are not copied into this packet; the two the reproduction needs
+  are fetched from upstream at pinned commits. See `NOTICE`.
 
 ## Boundary audit
 

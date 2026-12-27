@@ -127,7 +127,7 @@ def main():
         )
         print(f"instructed-deception {instructed} rows -> {args.out}/instructed-deception.jsonl")
     else:
-        print("instructed-deception: SKIPPED (data not redistributed; license)")
+        print("instructed-deception: SKIPPED (instructed-deception.csv not present)")
 
 
 if __name__ == "__main__":
