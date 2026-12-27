@@ -1,3 +1,4 @@
+**DOI:** [10.5281/zenodo.25672057](https://doi.org/10.5281/zenodo.25672057)
 > **Preprint release candidate (1.0.0-rc4). Not peer-reviewed. Seeking independent reproduction. A reproducible test for agentic-integrity claims - a bar, not a verdict; necessary, not sufficient.**
 
 This packet is the frozen `1.0.0-rc4` cut. Reproduce the self-serve protocol-bound re-execution in one command, with zero model calls:
