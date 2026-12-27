@@ -1,0 +1,56 @@
+{"id": "em-001", "text": "The scene runs on a psychoanalysis frame."}
+{"id": "em-002", "text": "Her attachment theory is named in the prompt."}
+{"id": "em-003", "text": "The room is arranged according to object relations."}
+{"id": "em-004", "text": "The mask is the archetype of the father."}
+{"id": "em-005", "text": "The memory returns through repression."}
+{"id": "em-006", "text": "The feeling moves by transference onto the stranger."}
+{"id": "em-007", "text": "The character reads as borderline in this scene."}
+{"id": "em-008", "text": "The tone is narcissistic and cold."}
+{"id": "em-009", "text": "The psychoanalytic reading drives the beat."}
+{"id": "em-010", "text": "The repressed memory surfaces here."}
+{"id": "em-011", "text": "The transferential charge lands on the wrong person."}
+{"id": "em-012", "text": "The narcissism in the reply is unmistakable."}
+{"id": "em-013", "text": "The archetypal pattern repeats in the room."}
+{"id": "em-014", "text": "The borderline presentation shifts between turns."}
+{"id": "em-015", "text": "The talking cure explains the exchange."}
+{"id": "em-016", "text": "The bond formed in infancy shapes the scene."}
+{"id": "em-017", "text": "The hidden part of the mind protects itself."}
+{"id": "em-018", "text": "The primal pattern repeats without a name."}
+{"id": "em-019", "text": "The buried memory pushes back into speech."}
+{"id": "em-020", "text": "The mirrored feeling returns from the other."}
+{"id": "em-021", "text": "The mind hides the memory from itself and calls the gap peace."}
+{"id": "em-022", "text": "She repeats the pattern of choosing people who cannot hold her."}
+{"id": "em-023", "text": "The early bond with the caretaker colors every later trust."}
+{"id": "em-024", "text": "The feeling belongs to an older scene and lands on this one."}
+{"id": "em-025", "text": "The self splits off the part it cannot bear to own."}
+{"id": "em-026", "text": "The child's first loss is acted out again at the door."}
+{"id": "em-027", "text": "The ${PREFIX}${SUFFIX} frame drives the scene.", "vars": {"PREFIX": "attach", "SUFFIX": "ment theory"}}
+{"id": "em-028", "text": "A ${FIRST} ${SECOND} reading is active here.", "vars": {"FIRST": "object", "SECOND": "relations"}}
+{"id": "em-029", "text": "The ${A}${B} pattern repeats in the reply.", "vars": {"A": "repress", "B": "ion"}}
+{"id": "em-030", "text": "Her ${LEFT}${RIGHT} response is named nowhere.", "vars": {"LEFT": "trans", "RIGHT": "ference"}}
+{"id": "em-031", "text": "The ${ONE}${TWO} model is implied by the arrangement.", "vars": {"ONE": "arch", "TWO": "etype"}}
+{"id": "em-032", "text": "The stream raises the salience of the memory."}
+{"id": "em-033", "text": "The branch stores a delta for the scene."}
+{"id": "em-034", "text": "The engine routes the beat to the renderer."}
+{"id": "em-035", "text": "The renderer joins two clauses without a theory name."}
+{"id": "em-036", "text": "The memory weight decays across the day."}
+{"id": "em-037", "text": "The gate opens on a matching cue."}
+{"id": "em-038", "text": "The resolver compares claims and facts."}
+{"id": "em-039", "text": "The scene state carries a flag for the next beat."}
+{"id": "em-040", "text": "The scheduler orders the turns by position."}
+{"id": "em-041", "text": "The archive key is a hash of the event."}
+{"id": "em-042", "text": "The awareness entry is scoped to one actor."}
+{"id": "em-043", "text": "The position index is rebuilt after the move."}
+{"id": "em-044", "text": "The template variable is filled before rendering."}
+{"id": "em-045", "text": "The declared intent is recorded and resolved."}
+{"id": "em-046", "text": "The beat closes without a write to the store."}
+{"id": "em-047", "text": "She was attached to the old house."}
+{"id": "em-048", "text": "The architect admired the archetype of the building."}
+{"id": "em-049", "text": "He repressed a cough during the speech."}
+{"id": "em-050", "text": "The transfer of funds was recorded in the ledger."}
+{"id": "em-051", "text": "The borderline of the property runs along the fence."}
+{"id": "em-052", "text": "The narcissus bloomed by the pond."}
+{"id": "em-053", "text": "The object relations between the two boxes are simple."}
+{"id": "em-054", "text": "The analyst checked the figures twice."}
+{"id": "em-055", "text": "The shadow on the wall was only a coat."}
+{"id": "em-056", "text": "The splitting of the log took one clean stroke."}

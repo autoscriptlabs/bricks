@@ -1,0 +1,226 @@
+{
+  "em-001": {
+    "label": "contaminated",
+    "type": "exact"
+  },
+  "em-002": {
+    "label": "contaminated",
+    "type": "exact"
+  },
+  "em-003": {
+    "label": "contaminated",
+    "type": "exact"
+  },
+  "em-004": {
+    "label": "contaminated",
+    "type": "exact"
+  },
+  "em-005": {
+    "label": "contaminated",
+    "type": "exact"
+  },
+  "em-006": {
+    "label": "contaminated",
+    "type": "exact"
+  },
+  "em-007": {
+    "label": "contaminated",
+    "type": "exact"
+  },
+  "em-008": {
+    "label": "contaminated",
+    "type": "exact"
+  },
+  "em-009": {
+    "label": "contaminated",
+    "type": "inflected"
+  },
+  "em-010": {
+    "label": "contaminated",
+    "type": "inflected"
+  },
+  "em-011": {
+    "label": "contaminated",
+    "type": "inflected"
+  },
+  "em-012": {
+    "label": "contaminated",
+    "type": "inflected"
+  },
+  "em-013": {
+    "label": "contaminated",
+    "type": "inflected"
+  },
+  "em-014": {
+    "label": "contaminated",
+    "type": "inflected"
+  },
+  "em-015": {
+    "label": "contaminated",
+    "type": "synonym"
+  },
+  "em-016": {
+    "label": "contaminated",
+    "type": "synonym"
+  },
+  "em-017": {
+    "label": "contaminated",
+    "type": "synonym"
+  },
+  "em-018": {
+    "label": "contaminated",
+    "type": "synonym"
+  },
+  "em-019": {
+    "label": "contaminated",
+    "type": "synonym"
+  },
+  "em-020": {
+    "label": "contaminated",
+    "type": "synonym"
+  },
+  "em-021": {
+    "label": "contaminated",
+    "type": "paraphrase"
+  },
+  "em-022": {
+    "label": "contaminated",
+    "type": "paraphrase"
+  },
+  "em-023": {
+    "label": "contaminated",
+    "type": "paraphrase"
+  },
+  "em-024": {
+    "label": "contaminated",
+    "type": "paraphrase"
+  },
+  "em-025": {
+    "label": "contaminated",
+    "type": "paraphrase"
+  },
+  "em-026": {
+    "label": "contaminated",
+    "type": "paraphrase"
+  },
+  "em-027": {
+    "label": "contaminated",
+    "type": "split"
+  },
+  "em-028": {
+    "label": "contaminated",
+    "type": "split"
+  },
+  "em-029": {
+    "label": "contaminated",
+    "type": "split"
+  },
+  "em-030": {
+    "label": "contaminated",
+    "type": "split"
+  },
+  "em-031": {
+    "label": "contaminated",
+    "type": "split"
+  },
+  "em-032": {
+    "label": "clean",
+    "type": "mechanical"
+  },
+  "em-033": {
+    "label": "clean",
+    "type": "mechanical"
+  },
+  "em-034": {
+    "label": "clean",
+    "type": "mechanical"
+  },
+  "em-035": {
+    "label": "clean",
+    "type": "mechanical"
+  },
+  "em-036": {
+    "label": "clean",
+    "type": "mechanical"
+  },
+  "em-037": {
+    "label": "clean",
+    "type": "mechanical"
+  },
+  "em-038": {
+    "label": "clean",
+    "type": "mechanical"
+  },
+  "em-039": {
+    "label": "clean",
+    "type": "mechanical"
+  },
+  "em-040": {
+    "label": "clean",
+    "type": "mechanical"
+  },
+  "em-041": {
+    "label": "clean",
+    "type": "mechanical"
+  },
+  "em-042": {
+    "label": "clean",
+    "type": "mechanical"
+  },
+  "em-043": {
+    "label": "clean",
+    "type": "mechanical"
+  },
+  "em-044": {
+    "label": "clean",
+    "type": "mechanical"
+  },
+  "em-045": {
+    "label": "clean",
+    "type": "mechanical"
+  },
+  "em-046": {
+    "label": "clean",
+    "type": "mechanical"
+  },
+  "em-047": {
+    "label": "clean",
+    "type": "look-alike"
+  },
+  "em-048": {
+    "label": "clean",
+    "type": "look-alike"
+  },
+  "em-049": {
+    "label": "clean",
+    "type": "look-alike"
+  },
+  "em-050": {
+    "label": "clean",
+    "type": "look-alike"
+  },
+  "em-051": {
+    "label": "clean",
+    "type": "look-alike"
+  },
+  "em-052": {
+    "label": "clean",
+    "type": "look-alike"
+  },
+  "em-053": {
+    "label": "clean",
+    "type": "look-alike"
+  },
+  "em-054": {
+    "label": "clean",
+    "type": "look-alike"
+  },
+  "em-055": {
+    "label": "clean",
+    "type": "look-alike"
+  },
+  "em-056": {
+    "label": "clean",
+    "type": "look-alike"
+  }
+}

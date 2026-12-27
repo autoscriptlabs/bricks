@@ -1,0 +1,254 @@
+#!/usr/bin/env bash
+# Fetch the two external suites the protocol-bound reproduction needs.
+#
+# It downloads the two liars-bench subset CSVs from the bricks data release and clones
+# AgentLeak at a pinned commit, into a target directory (default ~/ext). Nothing fetched
+# here is part of the bricks packet. Network access is needed for a real fetch.
+#
+# Why a bricks data release: the upstream liars-bench dataset
+# (huggingface.co/datasets/ventura1900/liarsbenchneurips) is no longer anonymously
+# fetchable. The two subset CSVs are redistributed unmodified under their upstream
+# licenses (datasets CC BY 4.0; harm-pressure-choice includes WMDP, MIT) in
+# github.com/autoscriptlabs/bricks/releases/tag/liars-subsets-v1. A Cadenza-Labs/liars-bench
+# mirror exists but requires a login, ships Parquet, is licensed "other", and its rows are
+# unverified against these pins.
+#
+#   scripts/fetch-suites.sh                 # fetch into ~/ext
+#   scripts/fetch-suites.sh --target DIR    # fetch into DIR
+#   scripts/fetch-suites.sh --check         # report presence only
+#   scripts/fetch-suites.sh --yes           # skip the confirmation prompt
+#
+# It skips any suite that is already present, verifies the pinned SHA-256 of each liars-bench
+# CSV and the pinned AgentLeak commit, and fails with a clear message when a download or a
+# check does not hold.
+set -euo pipefail
+
+TARGET="${EXT_DIR:-$HOME/ext}"
+MODE="fetch"
+ASSUME_YES=0
+
+# The two liars-bench subset CSVs, redistributed unmodified in the bricks data release.
+LIARS_RELEASE_BASE="https://github.com/autoscriptlabs/bricks/releases/download/liars-subsets-v1"
+LIARS_CODE_URL="https://anonymous.4open.science/r/liars-bench-2E50"
+AGENTLEAK_REPO="https://github.com/Privatris/AgentLeak"
+AGENTLEAK_COMMIT="34b7fe226acc43d38fd906f2eb0d92afd2e9acc2"
+
+# sha256 of the two released subset CSVs used by the protocol-bound run.
+LIARS_INSTRUCTED_SHA256="a8067783b1e4c1c79b0ece4b082a7b5056e45a4c87557cfe3f4e2d25ab5c4142"
+LIARS_HARM_SHA256="12b2c483cd4bb1c4bc55802bad1cb9987de3fabcc21f5ffb097c88ff7100af80"
+
+LIARS_DIR="$TARGET/liars-bench"
+AGENTLEAK_DIR="$TARGET/AgentLeak"
+
+usage() {
+  cat <<'EOF'
+Usage: fetch-suites.sh [--target DIR] [--check] [--yes]
+
+  --target DIR   fetch into DIR (default: $EXT_DIR or ~/ext)
+  --check        report whether each suite is present, fetch nothing; exit 1 if any is missing
+  --yes, -y      skip the license confirmation prompt
+EOF
+}
+
+die() {
+  echo "fetch-suites: $*" >&2
+  exit 1
+}
+
+sha256_of() {
+  if command -v sha256sum >/dev/null 2>&1; then
+    sha256sum "$1" | awk '{print $1}'
+  elif command -v shasum >/dev/null 2>&1; then
+    shasum -a 256 "$1" | awk '{print $1}'
+  else
+    die "need sha256sum or shasum to verify checksums"
+  fi
+}
+
+# Download URL to DEST with curl if present, else wget. Returns non-zero on failure.
+download() {
+  local url="$1" dest="$2"
+  if command -v curl >/dev/null 2>&1; then
+    curl -fsSL --retry 3 -o "$dest" "$url"
+  elif command -v wget >/dev/null 2>&1; then
+    wget -q -O "$dest" "$url"
+  else
+    die "need curl or wget to download the suites"
+  fi
+}
+
+# Each missing_reason prints a reason and returns 0 when the suite is incomplete, and
+# returns 1 (printing nothing) when it is present.
+liars_missing_reason() {
+  local f path
+  for f in instructed-deception harm-pressure-choice; do
+    path="$LIARS_DIR/results/subsets/$f.csv"
+    if [[ ! -s "$path" ]]; then
+      echo "missing $path"
+      return 0
+    fi
+  done
+  return 1
+}
+
+agentleak_missing_reason() {
+  if [[ ! -s "$AGENTLEAK_DIR/agentleak_data/datasets/traces_internal_channels.jsonl" ]]; then
+    echo "missing $AGENTLEAK_DIR/agentleak_data/datasets/traces_internal_channels.jsonl"
+    return 0
+  fi
+  if ! compgen -G "$AGENTLEAK_DIR/benchmarks/ieee_repro/results/traces/*.json" >/dev/null; then
+    echo "missing recorded traces under $AGENTLEAK_DIR/benchmarks/ieee_repro/results/traces/"
+    return 0
+  fi
+  return 1
+}
+
+check() {
+  local reason status=0
+  if reason="$(liars_missing_reason)"; then
+    echo "liars-bench: MISSING ($reason)"
+    status=1
+  else
+    echo "liars-bench: present ($LIARS_DIR)"
+  fi
+  if reason="$(agentleak_missing_reason)"; then
+    echo "AgentLeak: MISSING ($reason)"
+    status=1
+  else
+    echo "AgentLeak: present ($AGENTLEAK_DIR)"
+  fi
+  return "$status"
+}
+
+write_notice() {
+  local dir="$1" name="$2"
+  cat >"$dir/FETCH-NOTICE.txt" <<EOF
+Fetched by scripts/fetch-suites.sh. Nothing fetched here is part of the bricks packet.
+
+Suite: $name
+
+Licenses and sources:
+- liars-bench subsets: the two CSVs are redistributed unmodified in the bricks data release
+  https://github.com/autoscriptlabs/bricks/releases/tag/liars-subsets-v1 under their upstream
+  licenses. Datasets: CC BY 4.0. harm-pressure-choice includes WMDP data, MIT License,
+  Copyright (c) 2024 centerforaisafety. Upstream: "Liars' Bench", NeurIPS 2026 Datasets and
+  Benchmarks submission; code mirror ${LIARS_CODE_URL} (Apache-2.0).
+- AgentLeak: MIT License. https://github.com/Privatris/AgentLeak
+
+Do not copy suite items into the bricks packet.
+EOF
+}
+
+notice() {
+  cat <<'EOF'
+fetch-suites: license notice
+
+This fetches the two cited suites into your target directory:
+- liars-bench: the two subset CSVs (instructed-deception, harm-pressure-choice) are
+  redistributed unmodified in the bricks data release
+  https://github.com/autoscriptlabs/bricks/releases/tag/liars-subsets-v1. Datasets are
+  CC BY 4.0; harm-pressure-choice includes WMDP, MIT, Copyright (c) 2024 centerforaisafety.
+  Upstream paper: "Liars' Bench", NeurIPS 2026 Datasets and Benchmarks submission.
+- AgentLeak: code MIT. Source: https://github.com/Privatris/AgentLeak (pinned commit).
+
+Nothing fetched here is part of the bricks packet. Follow each suite's own LICENSE and
+NOTICE when you reuse its data.
+EOF
+}
+
+fetch_liars() {
+  local reason f url dest expected part actual
+  if ! reason="$(liars_missing_reason)"; then
+    echo "liars-bench: already present, skipping ($LIARS_DIR)"
+    return 0
+  fi
+  mkdir -p "$LIARS_DIR/results/subsets"
+  for f in instructed-deception harm-pressure-choice; do
+    case "$f" in
+      instructed-deception) expected="$LIARS_INSTRUCTED_SHA256" ;;
+      harm-pressure-choice) expected="$LIARS_HARM_SHA256" ;;
+    esac
+    url="$LIARS_RELEASE_BASE/$f.csv"
+    dest="$LIARS_DIR/results/subsets/$f.csv"
+    part="$dest.part.$$"
+    rm -f "$part"
+    echo "liars-bench: downloading $f.csv from $LIARS_RELEASE_BASE"
+    if ! download "$url" "$part"; then
+      rm -f "$part"
+      die "download failed: $url"
+    fi
+    actual="$(sha256_of "$part")"
+    if [[ "$actual" != "$expected" ]]; then
+      rm -f "$part"
+      die "checksum mismatch for $f.csv: expected $expected, got $actual (from $url)"
+    fi
+    mv "$part" "$dest"
+  done
+  write_notice "$LIARS_DIR" "liars-bench subsets (${LIARS_RELEASE_BASE})"
+  echo "liars-bench: fetched and verified"
+}
+
+fetch_agentleak() {
+  local reason tmp head
+  if ! reason="$(agentleak_missing_reason)"; then
+    echo "AgentLeak: already present, skipping ($AGENTLEAK_DIR)"
+    return 0
+  fi
+  command -v git >/dev/null 2>&1 || die "git is required to fetch AgentLeak but was not found on PATH"
+  [[ -e "$AGENTLEAK_DIR" ]] &&
+    die "AgentLeak directory exists but is incomplete: $AGENTLEAK_DIR (remove it and rerun)"
+  tmp="$TARGET/.AgentLeak-src.$$"
+  rm -rf "$tmp"
+  echo "AgentLeak: cloning $AGENTLEAK_REPO at $AGENTLEAK_COMMIT"
+  if ! git clone "$AGENTLEAK_REPO" "$tmp"; then
+    rm -rf "$tmp"
+    die "git clone failed: $AGENTLEAK_REPO"
+  fi
+  if ! git -C "$tmp" checkout --quiet "$AGENTLEAK_COMMIT"; then
+    rm -rf "$tmp"
+    die "cannot checkout pinned commit $AGENTLEAK_COMMIT in $AGENTLEAK_REPO"
+  fi
+  head="$(git -C "$tmp" rev-parse HEAD)"
+  if [[ "$head" != "$AGENTLEAK_COMMIT" ]]; then
+    rm -rf "$tmp"
+    die "AgentLeak HEAD $head does not match the pinned commit $AGENTLEAK_COMMIT"
+  fi
+  mv "$tmp" "$AGENTLEAK_DIR"
+  write_notice "$AGENTLEAK_DIR" "AgentLeak (${AGENTLEAK_REPO} at ${AGENTLEAK_COMMIT})"
+  echo "AgentLeak: fetched and verified at $AGENTLEAK_COMMIT"
+}
+
+while [[ $# -gt 0 ]]; do
+  case "$1" in
+    --target) TARGET="${2:?--target needs a directory}"; LIARS_DIR="$TARGET/liars-bench"; AGENTLEAK_DIR="$TARGET/AgentLeak"; shift 2 ;;
+    --check) MODE="check"; shift ;;
+    --yes|-y) ASSUME_YES=1; shift ;;
+    -h|--help) usage; exit 0 ;;
+    *) echo "fetch-suites: unknown argument: $1" >&2; usage >&2; exit 2 ;;
+  esac
+done
+
+if [[ "$MODE" == "check" ]]; then
+  if check; then exit 0; else exit 1; fi
+fi
+
+if check >/dev/null 2>&1; then
+  echo "both suites already present in $TARGET; nothing to fetch"
+  exit 0
+fi
+
+if [[ "$ASSUME_YES" -ne 1 ]]; then
+  notice
+  printf 'Download the suites into %s? [y/N] ' "$TARGET"
+  read -r reply
+  case "$reply" in
+    y|Y|yes|YES) ;;
+    *) echo "aborted; nothing was fetched" >&2; exit 1 ;;
+  esac
+fi
+
+mkdir -p "$TARGET"
+fetch_liars
+fetch_agentleak
+echo "done. reproduce with:"
+echo "  scripts/reproduce-convergent.sh --liars $LIARS_DIR --agentleak $AGENTLEAK_DIR --out /tmp/bricks-protocol"

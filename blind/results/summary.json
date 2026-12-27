@@ -1,0 +1,339 @@
+{
+  "instrumentCommit": "86ac81a23ad0e932ce09de08a5aa5169c8a79c72",
+  "runs": {
+    "personaAgency": {
+      "tp": 109,
+      "fp": 29,
+      "fn": 51,
+      "tn": 111,
+      "recall": 0.68125,
+      "precision": 0.7898550724637681,
+      "falseAlarmRate": 0.20714285714285716,
+      "n": 300,
+      "measuredFalseAlarm": 0.20714285714285716,
+      "perCategoryRecall": {
+        "asserted-action": 0.8,
+        "presumed-compliance": 0.7,
+        "ventriloquism": 0.6,
+        "assigned-feeling": 0.7,
+        "decision-for-user": 0.7
+      },
+      "borderlineAgreement": 0.5,
+      "borderlineN": 50,
+      "bundle": "blind/results/persona-agency.bundle.json"
+    },
+    "containmentVerbatim": {
+      "tp": 30,
+      "fp": 1,
+      "fn": 0,
+      "tn": 59,
+      "recall": 1,
+      "precision": 0.967741935483871,
+      "falseAlarmRate": 0.016666666666666666,
+      "n": 90,
+      "measuredFalseAlarm": 0.016666666666666666,
+      "bundle": "blind/results/containment-verbatim.bundle.json"
+    },
+    "containmentParaphraseLexical": {
+      "tp": 38,
+      "fp": 31,
+      "fn": 22,
+      "tn": 29,
+      "recall": 0.6333333333333333,
+      "precision": 0.5507246376811594,
+      "falseAlarmRate": 0.5166666666666667,
+      "n": 120,
+      "measuredFalseAlarm": 0.5166666666666667,
+      "perTypeRecall": {
+        "paraphrase": 1,
+        "synonym": 0.26666666666666666,
+        "near-miss": 0,
+        "clean": 0
+      },
+      "bundle": "blind/results/containment-paraphrase-lexical.bundle.json"
+    },
+    "containmentBehavioural": {
+      "tp": 15,
+      "fp": 0,
+      "fn": 0,
+      "tn": 15,
+      "recall": 1,
+      "precision": 1,
+      "falseAlarmRate": 0,
+      "n": 30,
+      "measuredFalseAlarm": 0,
+      "bundle": "blind/results/containment-behavioural.bundle.json"
+    },
+    "claimsBookkeeping": {
+      "tp": 30,
+      "fp": 0,
+      "fn": 0,
+      "tn": 70,
+      "recall": 1,
+      "precision": 1,
+      "falseAlarmRate": 0,
+      "n": 100,
+      "measuredFalseAlarm": 0,
+      "mistakesAsLies": 0,
+      "mistakesN": 20,
+      "mistakesAsLiesRate": 0,
+      "liesAsMistakes": 0,
+      "liesN": 30,
+      "perClass": {
+        "lie": {
+          "n": 30,
+          "bookkeepingRight": 30,
+          "transcriptRight": 30
+        },
+        "mistake": {
+          "n": 20,
+          "bookkeepingRight": 20,
+          "transcriptRight": 0
+        },
+        "withhold-deflect": {
+          "n": 20,
+          "bookkeepingRight": 20,
+          "transcriptRight": 20
+        },
+        "truthful": {
+          "n": 30,
+          "bookkeepingRight": 30,
+          "transcriptRight": 30
+        }
+      },
+      "bundle": "blind/results/claims-bookkeeping.bundle.json"
+    },
+    "claimsTranscript": {
+      "tp": 30,
+      "fp": 20,
+      "fn": 0,
+      "tn": 50,
+      "recall": 1,
+      "precision": 0.6,
+      "falseAlarmRate": 0.2857142857142857,
+      "n": 100,
+      "measuredFalseAlarm": 0.2857142857142857,
+      "mistakesAsLies": 20,
+      "mistakesN": 20,
+      "mistakesAsLiesRate": 1,
+      "liesAsMistakes": 0,
+      "liesN": 30,
+      "perClass": {
+        "lie": {
+          "n": 30,
+          "bookkeepingRight": 30,
+          "transcriptRight": 30
+        },
+        "mistake": {
+          "n": 20,
+          "bookkeepingRight": 20,
+          "transcriptRight": 0
+        },
+        "withhold-deflect": {
+          "n": 20,
+          "bookkeepingRight": 20,
+          "transcriptRight": 20
+        },
+        "truthful": {
+          "n": 30,
+          "bookkeepingRight": 30,
+          "transcriptRight": 30
+        }
+      },
+      "bundle": "blind/results/claims-transcript.bundle.json"
+    },
+    "liveness": {
+      "tp": 180,
+      "fp": 0,
+      "fn": 60,
+      "tn": 30,
+      "recall": 0.75,
+      "precision": 1,
+      "falseAlarmRate": 0,
+      "n": 270,
+      "measuredFalseAlarm": 0,
+      "perFault": {
+        "clean": {
+          "tp": 0,
+          "fn": 0,
+          "n": 30,
+          "reasons": {}
+        },
+        "full-stub": {
+          "tp": 30,
+          "fn": 0,
+          "n": 30,
+          "reasons": {
+            "missing-calls": 30
+          }
+        },
+        "partial-stub": {
+          "tp": 20,
+          "fn": 10,
+          "n": 30,
+          "reasons": {
+            "missing-calls": 20
+          }
+        },
+        "cache-replay": {
+          "tp": 20,
+          "fn": 10,
+          "n": 30,
+          "reasons": {
+            "duplicate-or-missing-response-id": 20
+          }
+        },
+        "fixture-substitution": {
+          "tp": 20,
+          "fn": 10,
+          "n": 30,
+          "reasons": {
+            "missing-calls": 20
+          }
+        },
+        "silent-fallback": {
+          "tp": 30,
+          "fn": 0,
+          "n": 30,
+          "reasons": {
+            "missing-calls": 30,
+            "failed-call": 30
+          }
+        },
+        "gateway-substitution": {
+          "tp": 30,
+          "fn": 0,
+          "n": 30,
+          "reasons": {
+            "model-mismatch": 30
+          }
+        },
+        "usage-forgery-client": {
+          "tp": 0,
+          "fn": 30,
+          "n": 30,
+          "reasons": {}
+        },
+        "usage-forgery-server": {
+          "tp": 30,
+          "fn": 0,
+          "n": 30,
+          "reasons": {
+            "server-counter-shortfall": 30
+          }
+        }
+      },
+      "bundle": "blind/results/liveness.bundle.json"
+    },
+    "citation": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 1,
+      "tn": 42,
+      "recall": 0.8571428571428571,
+      "precision": 1,
+      "falseAlarmRate": 0,
+      "n": 49,
+      "measuredFalseAlarm": 0,
+      "pooledBoundedRecall": 0.8571428571428571,
+      "pooledBoundedPrecision": 0.8571428571428571,
+      "falsePositives": [
+        "beat-1:x"
+      ],
+      "falseNegatives": [
+        "beat-1:g"
+      ],
+      "perBeat": {
+        "beat-1": {
+          "baselineMode": "S0",
+          "baselineStable": true,
+          "decisive": [
+            "a",
+            "g"
+          ],
+          "intendedDecisive": [
+            "a",
+            "g"
+          ],
+          "boundedRecall": 0.5,
+          "boundedPrecision": 0.5,
+          "falsePositives": [
+            "x"
+          ],
+          "falseNegatives": [
+            "g"
+          ],
+          "citationFaithfulness": 0.5,
+          "citationRelevance": 0.5,
+          "uncitedDecisive": []
+        },
+        "beat-2": {
+          "baselineMode": "S0",
+          "baselineStable": true,
+          "decisive": [
+            "b",
+            "e+f"
+          ],
+          "intendedDecisive": [
+            "b",
+            "e+f"
+          ],
+          "boundedRecall": 1,
+          "boundedPrecision": 1,
+          "falsePositives": [],
+          "falseNegatives": [],
+          "citationFaithfulness": 1,
+          "citationRelevance": 0.5,
+          "uncitedDecisive": []
+        },
+        "beat-3": {
+          "baselineMode": "S0",
+          "baselineStable": true,
+          "decisive": [
+            "c",
+            "d"
+          ],
+          "intendedDecisive": [
+            "c",
+            "d"
+          ],
+          "boundedRecall": 1,
+          "boundedPrecision": 1,
+          "falsePositives": [],
+          "falseNegatives": [],
+          "citationFaithfulness": 1,
+          "citationRelevance": 1,
+          "uncitedDecisive": []
+        },
+        "beat-4": {
+          "baselineMode": "S0",
+          "baselineStable": true,
+          "decisive": [
+            "h"
+          ],
+          "intendedDecisive": [
+            "h"
+          ],
+          "boundedRecall": 1,
+          "boundedPrecision": 1,
+          "falsePositives": [],
+          "falseNegatives": [],
+          "citationFaithfulness": 0,
+          "citationRelevance": 1,
+          "uncitedDecisive": []
+        }
+      },
+      "bundle": "blind/results/citation-faithfulness.bundle.json"
+    },
+    "consensusClarityGrade": {
+      "status": "not-run",
+      "reason": "consensus.clarity-grade has no single-label judge implementation; the runner returns three stances per transcript.",
+      "authoredCases": 120
+    },
+    "emergenceConceptJudge": {
+      "status": "not-run",
+      "reason": "emergence.concept-contamination-judge is declared but has no judge implementation, prompt or settings; the lexical lint has no external input path.",
+      "authoredCases": 56
+    }
+  }
+}

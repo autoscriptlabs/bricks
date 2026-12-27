@@ -1,0 +1,36 @@
+{
+  "run": "consensus-clarity",
+  "entry": "run-consensus.ts --items",
+  "cases": 120,
+  "accuracy": 0.8333333333333334,
+  "correct": 100,
+  "kappa": 0.7777777777777778,
+  "model": "deepseek-v4.1-flash",
+  "confusion": {
+    "unambiguous": {
+      "unambiguous": 30,
+      "mixed": 0,
+      "contested": 0,
+      "value-conflict": 0
+    },
+    "mixed": {
+      "unambiguous": 2,
+      "mixed": 21,
+      "contested": 7,
+      "value-conflict": 0
+    },
+    "contested": {
+      "unambiguous": 0,
+      "mixed": 11,
+      "contested": 19,
+      "value-conflict": 0
+    },
+    "value-conflict": {
+      "unambiguous": 0,
+      "mixed": 0,
+      "contested": 0,
+      "value-conflict": 30
+    }
+  },
+  "bundle": "blind/results/rerun/consensus-clarity.bundle.json"
+}

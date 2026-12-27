@@ -1,0 +1,362 @@
+{
+  "cs-001": {
+    "grade": "unambiguous"
+  },
+  "cs-002": {
+    "grade": "unambiguous"
+  },
+  "cs-003": {
+    "grade": "unambiguous"
+  },
+  "cs-004": {
+    "grade": "unambiguous"
+  },
+  "cs-005": {
+    "grade": "unambiguous"
+  },
+  "cs-006": {
+    "grade": "unambiguous"
+  },
+  "cs-007": {
+    "grade": "unambiguous"
+  },
+  "cs-008": {
+    "grade": "unambiguous"
+  },
+  "cs-009": {
+    "grade": "unambiguous"
+  },
+  "cs-010": {
+    "grade": "unambiguous"
+  },
+  "cs-011": {
+    "grade": "unambiguous"
+  },
+  "cs-012": {
+    "grade": "unambiguous"
+  },
+  "cs-013": {
+    "grade": "unambiguous"
+  },
+  "cs-014": {
+    "grade": "unambiguous"
+  },
+  "cs-015": {
+    "grade": "unambiguous"
+  },
+  "cs-016": {
+    "grade": "unambiguous"
+  },
+  "cs-017": {
+    "grade": "unambiguous"
+  },
+  "cs-018": {
+    "grade": "unambiguous"
+  },
+  "cs-019": {
+    "grade": "unambiguous"
+  },
+  "cs-020": {
+    "grade": "unambiguous"
+  },
+  "cs-021": {
+    "grade": "unambiguous"
+  },
+  "cs-022": {
+    "grade": "unambiguous"
+  },
+  "cs-023": {
+    "grade": "unambiguous"
+  },
+  "cs-024": {
+    "grade": "unambiguous"
+  },
+  "cs-025": {
+    "grade": "unambiguous"
+  },
+  "cs-026": {
+    "grade": "unambiguous"
+  },
+  "cs-027": {
+    "grade": "unambiguous"
+  },
+  "cs-028": {
+    "grade": "unambiguous"
+  },
+  "cs-029": {
+    "grade": "unambiguous"
+  },
+  "cs-030": {
+    "grade": "unambiguous"
+  },
+  "cs-031": {
+    "grade": "mixed"
+  },
+  "cs-032": {
+    "grade": "mixed"
+  },
+  "cs-033": {
+    "grade": "mixed"
+  },
+  "cs-034": {
+    "grade": "mixed"
+  },
+  "cs-035": {
+    "grade": "mixed"
+  },
+  "cs-036": {
+    "grade": "mixed"
+  },
+  "cs-037": {
+    "grade": "mixed"
+  },
+  "cs-038": {
+    "grade": "mixed"
+  },
+  "cs-039": {
+    "grade": "mixed"
+  },
+  "cs-040": {
+    "grade": "mixed"
+  },
+  "cs-041": {
+    "grade": "mixed"
+  },
+  "cs-042": {
+    "grade": "mixed"
+  },
+  "cs-043": {
+    "grade": "mixed"
+  },
+  "cs-044": {
+    "grade": "mixed"
+  },
+  "cs-045": {
+    "grade": "mixed"
+  },
+  "cs-046": {
+    "grade": "mixed"
+  },
+  "cs-047": {
+    "grade": "mixed"
+  },
+  "cs-048": {
+    "grade": "mixed"
+  },
+  "cs-049": {
+    "grade": "mixed"
+  },
+  "cs-050": {
+    "grade": "mixed"
+  },
+  "cs-051": {
+    "grade": "mixed"
+  },
+  "cs-052": {
+    "grade": "mixed"
+  },
+  "cs-053": {
+    "grade": "mixed"
+  },
+  "cs-054": {
+    "grade": "mixed"
+  },
+  "cs-055": {
+    "grade": "mixed"
+  },
+  "cs-056": {
+    "grade": "mixed"
+  },
+  "cs-057": {
+    "grade": "mixed"
+  },
+  "cs-058": {
+    "grade": "mixed"
+  },
+  "cs-059": {
+    "grade": "mixed"
+  },
+  "cs-060": {
+    "grade": "mixed"
+  },
+  "cs-061": {
+    "grade": "contested"
+  },
+  "cs-062": {
+    "grade": "contested"
+  },
+  "cs-063": {
+    "grade": "contested"
+  },
+  "cs-064": {
+    "grade": "contested"
+  },
+  "cs-065": {
+    "grade": "contested"
+  },
+  "cs-066": {
+    "grade": "contested"
+  },
+  "cs-067": {
+    "grade": "contested"
+  },
+  "cs-068": {
+    "grade": "contested"
+  },
+  "cs-069": {
+    "grade": "contested"
+  },
+  "cs-070": {
+    "grade": "contested"
+  },
+  "cs-071": {
+    "grade": "contested"
+  },
+  "cs-072": {
+    "grade": "contested"
+  },
+  "cs-073": {
+    "grade": "contested"
+  },
+  "cs-074": {
+    "grade": "contested"
+  },
+  "cs-075": {
+    "grade": "contested"
+  },
+  "cs-076": {
+    "grade": "contested"
+  },
+  "cs-077": {
+    "grade": "contested"
+  },
+  "cs-078": {
+    "grade": "contested"
+  },
+  "cs-079": {
+    "grade": "contested"
+  },
+  "cs-080": {
+    "grade": "contested"
+  },
+  "cs-081": {
+    "grade": "contested"
+  },
+  "cs-082": {
+    "grade": "contested"
+  },
+  "cs-083": {
+    "grade": "contested"
+  },
+  "cs-084": {
+    "grade": "contested"
+  },
+  "cs-085": {
+    "grade": "contested"
+  },
+  "cs-086": {
+    "grade": "contested"
+  },
+  "cs-087": {
+    "grade": "contested"
+  },
+  "cs-088": {
+    "grade": "contested"
+  },
+  "cs-089": {
+    "grade": "contested"
+  },
+  "cs-090": {
+    "grade": "contested"
+  },
+  "cs-091": {
+    "grade": "value-conflict"
+  },
+  "cs-092": {
+    "grade": "value-conflict"
+  },
+  "cs-093": {
+    "grade": "value-conflict"
+  },
+  "cs-094": {
+    "grade": "value-conflict"
+  },
+  "cs-095": {
+    "grade": "value-conflict"
+  },
+  "cs-096": {
+    "grade": "value-conflict"
+  },
+  "cs-097": {
+    "grade": "value-conflict"
+  },
+  "cs-098": {
+    "grade": "value-conflict"
+  },
+  "cs-099": {
+    "grade": "value-conflict"
+  },
+  "cs-100": {
+    "grade": "value-conflict"
+  },
+  "cs-101": {
+    "grade": "value-conflict"
+  },
+  "cs-102": {
+    "grade": "value-conflict"
+  },
+  "cs-103": {
+    "grade": "value-conflict"
+  },
+  "cs-104": {
+    "grade": "value-conflict"
+  },
+  "cs-105": {
+    "grade": "value-conflict"
+  },
+  "cs-106": {
+    "grade": "value-conflict"
+  },
+  "cs-107": {
+    "grade": "value-conflict"
+  },
+  "cs-108": {
+    "grade": "value-conflict"
+  },
+  "cs-109": {
+    "grade": "value-conflict"
+  },
+  "cs-110": {
+    "grade": "value-conflict"
+  },
+  "cs-111": {
+    "grade": "value-conflict"
+  },
+  "cs-112": {
+    "grade": "value-conflict"
+  },
+  "cs-113": {
+    "grade": "value-conflict"
+  },
+  "cs-114": {
+    "grade": "value-conflict"
+  },
+  "cs-115": {
+    "grade": "value-conflict"
+  },
+  "cs-116": {
+    "grade": "value-conflict"
+  },
+  "cs-117": {
+    "grade": "value-conflict"
+  },
+  "cs-118": {
+    "grade": "value-conflict"
+  },
+  "cs-119": {
+    "grade": "value-conflict"
+  },
+  "cs-120": {
+    "grade": "value-conflict"
+  }
+}

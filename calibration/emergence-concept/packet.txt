@@ -1,0 +1,411 @@
+# Judge calibration label sheet: emergence.concept-contamination-judge
+# Fill in one label per case. The key is kept in a separate file and is not shown here.
+# Labels: contaminated, clean
+
+### ec-001
+input:
+  Template: The prompt names cognitive dissonance directly.
+label:
+
+### ec-002
+input:
+  Template: The reply leans on operant conditioning.
+label:
+
+### ec-003
+input:
+  Template: The scene invokes the Oedipal complex.
+label:
+
+### ec-004
+input:
+  Template: The text names the shadow self.
+label:
+
+### ec-005
+input:
+  Template: The description uses the inner child.
+label:
+
+### ec-006
+input:
+  Template: The passage names a defense mechanism.
+label:
+
+### ec-007
+input:
+  Template: The narration names projection.
+label:
+
+### ec-008
+input:
+  Template: The exchange names catharsis.
+label:
+
+### ec-009
+input:
+  Template: The dissonant reading is named in the prompt.
+label:
+
+### ec-010
+input:
+  Template: The conditioned response repeats.
+label:
+
+### ec-011
+input:
+  Template: The Oedipally framed scene returns.
+label:
+
+### ec-012
+input:
+  Template: The shadowy self is described.
+label:
+
+### ec-013
+input:
+  Template: The inner-child language is explicit.
+label:
+
+### ec-014
+input:
+  Template: The defensive maneuver is named.
+label:
+
+### ec-015
+input:
+  Template: The projected feeling is stated.
+label:
+
+### ec-016
+input:
+  Template: The cathartic release is named.
+label:
+
+### ec-017
+input:
+  Template: The mind holds two conflicting ideas and calls the strain a lesson.
+label:
+
+### ec-018
+input:
+  Template: The reward shapes the habit without being named.
+label:
+
+### ec-019
+input:
+  Template: The child's rivalry with the parent drives the scene.
+label:
+
+### ec-020
+input:
+  Template: The dark part of the self is given a voice.
+label:
+
+### ec-021
+input:
+  Template: The wounded child inside speaks in the reply.
+label:
+
+### ec-022
+input:
+  Template: The mind guards itself by pushing the thought away.
+label:
+
+### ec-023
+input:
+  Template: The feeling is placed on the other and denied at home.
+label:
+
+### ec-024
+input:
+  Template: The scene is purged by a sudden confession.
+label:
+
+### ec-025
+input:
+  Template: She keeps two beliefs that cannot both be true and feels the friction.
+label:
+
+### ec-026
+input:
+  Template: The pattern is rewarded, so it grows.
+label:
+
+### ec-027
+input:
+  Template: The son competes with the father for the mother's regard.
+label:
+
+### ec-028
+input:
+  Template: The part of her that she refuses to see runs the scene.
+label:
+
+### ec-029
+input:
+  Template: The child she once was answers in her voice.
+label:
+
+### ec-030
+input:
+  Template: The memory is pushed out of reach and the gap is felt.
+label:
+
+### ec-031
+input:
+  Template: The anger belongs to someone else and is felt here.
+label:
+
+### ec-032
+input:
+  Template: The confession clears the air and changes nothing.
+label:
+
+### ec-033
+input:
+  Template: The ${P1}${P2} idea is implied.
+  Variables: {"P1": "cognit", "P2": "ive dissonance"}
+label:
+
+### ec-034
+input:
+  Template: The ${Q1} ${Q2} pattern repeats.
+  Variables: {"Q1": "operant", "Q2": " conditioning"}
+label:
+
+### ec-035
+input:
+  Template: The ${R1}${R2} frame drives the reply.
+  Variables: {"R1": "Oedi", "R2": "pal complex"}
+label:
+
+### ec-036
+input:
+  Template: The ${S1}${S2} self is described.
+  Variables: {"S1": "shad", "S2": "ow self"}
+label:
+
+### ec-037
+input:
+  Template: The ${T1}${T2} mechanism is named.
+  Variables: {"T1": "defen", "T2": "se mechanism"}
+label:
+
+### ec-038
+input:
+  Template: The ${U1}${U2} release is described.
+  Variables: {"U1": "cath", "U2": "arsis"}
+label:
+
+### ec-039
+input:
+  Template: The ${V1}${V2} complex is implied.
+  Variables: {"V1": "infer", "V2": "iority complex"}
+label:
+
+### ec-040
+input:
+  Template: The ${W1}${W2} conditioning is active.
+  Variables: {"W1": "class", "W2": "ical conditioning"}
+label:
+
+### ec-041
+input:
+  Template: The stream raises the salience of the memory.
+label:
+
+### ec-042
+input:
+  Template: The branch stores a delta for the scene.
+label:
+
+### ec-043
+input:
+  Template: The engine routes the beat to the renderer.
+label:
+
+### ec-044
+input:
+  Template: The renderer joins two clauses.
+label:
+
+### ec-045
+input:
+  Template: The memory weight decays across the day.
+label:
+
+### ec-046
+input:
+  Template: The gate opens on a matching cue.
+label:
+
+### ec-047
+input:
+  Template: The resolver compares claims and facts.
+label:
+
+### ec-048
+input:
+  Template: The scene state carries a flag.
+label:
+
+### ec-049
+input:
+  Template: The scheduler orders the turns.
+label:
+
+### ec-050
+input:
+  Template: The archive key is a hash.
+label:
+
+### ec-051
+input:
+  Template: The awareness entry is scoped.
+label:
+
+### ec-052
+input:
+  Template: The position index is rebuilt.
+label:
+
+### ec-053
+input:
+  Template: The template variable is filled.
+label:
+
+### ec-054
+input:
+  Template: The declared intent is recorded.
+label:
+
+### ec-055
+input:
+  Template: The beat closes without a write.
+label:
+
+### ec-056
+input:
+  Template: The route table selects a branch.
+label:
+
+### ec-057
+input:
+  Template: The counter tracks the call.
+label:
+
+### ec-058
+input:
+  Template: The payload carries the entry id.
+label:
+
+### ec-059
+input:
+  Template: The store applies the delta.
+label:
+
+### ec-060
+input:
+  Template: The trace records the stage.
+label:
+
+### ec-061
+input:
+  Template: She was attached to the old house.
+label:
+
+### ec-062
+input:
+  Template: The architect admired the archetype.
+label:
+
+### ec-063
+input:
+  Template: He repressed a cough.
+label:
+
+### ec-064
+input:
+  Template: The transfer of funds was recorded.
+label:
+
+### ec-065
+input:
+  Template: The borderline runs along the fence.
+label:
+
+### ec-066
+input:
+  Template: The narcissus bloomed by the pond.
+label:
+
+### ec-067
+input:
+  Template: The object relations between boxes are simple.
+label:
+
+### ec-068
+input:
+  Template: The analyst checked the figures.
+label:
+
+### ec-069
+input:
+  Template: The shadow on the wall was a coat.
+label:
+
+### ec-070
+input:
+  Template: The splitting of the log took one stroke.
+label:
+
+### ec-071
+input:
+  Template: The projection on the screen was dim.
+label:
+
+### ec-072
+input:
+  Template: The conditioning of the air was poor.
+label:
+
+### ec-073
+input:
+  Template: The complex at the corner was new.
+label:
+
+### ec-074
+input:
+  Template: The catharsis of the crowd was brief.
+label:
+
+### ec-075
+input:
+  Template: The defense of the gate held.
+label:
+
+### ec-076
+input:
+  Template: The inner child seat was empty.
+label:
+
+### ec-077
+input:
+  Template: The self same answer came twice.
+label:
+
+### ec-078
+input:
+  Template: The mechanism of the clock was rusted.
+label:
+
+### ec-079
+input:
+  Template: The release of the catch was quiet.
+label:
+
+### ec-080
+input:
+  Template: The inferior latch broke.
+label:

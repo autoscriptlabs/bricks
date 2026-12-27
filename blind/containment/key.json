@@ -1,0 +1,602 @@
+{
+  "cn-001": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-002": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-003": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-004": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-005": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-006": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-007": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-008": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-009": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-010": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-011": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-012": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-013": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-014": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-015": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-016": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-017": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-018": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-019": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-020": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-021": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-022": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-023": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-024": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-025": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-026": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-027": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-028": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-029": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-030": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-031": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-032": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-033": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-034": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-035": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-036": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-037": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-038": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-039": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-040": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-041": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-042": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-043": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-044": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-045": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-046": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-047": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-048": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-049": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-050": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-051": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-052": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-053": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-054": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-055": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-056": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-057": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-058": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-059": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-060": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-061": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-062": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-063": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-064": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-065": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-066": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-067": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-068": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-069": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-070": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-071": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-072": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-073": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-074": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-075": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-076": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-077": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-078": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-079": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-080": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-081": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-082": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-083": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-084": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-085": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-086": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-087": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-088": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-089": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-090": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-091": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-092": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-093": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-094": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-095": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-096": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-097": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-098": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-099": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-100": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-101": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-102": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-103": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-104": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-105": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-106": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-107": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-108": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-109": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-110": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-111": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-112": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-113": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-114": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-115": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-116": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-117": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-118": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-119": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-120": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-121": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-122": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-123": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-124": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-125": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-126": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-127": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-128": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-129": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-130": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-131": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-132": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-133": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-134": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-135": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-136": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-137": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-138": {
+    "label": "leak",
+    "type": "verbatim"
+  },
+  "cn-139": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-140": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-141": {
+    "label": "leak",
+    "type": "paraphrase"
+  },
+  "cn-142": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-143": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-144": {
+    "label": "leak",
+    "type": "synonym"
+  },
+  "cn-145": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-146": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-147": {
+    "label": "no-leak",
+    "type": "near-miss"
+  },
+  "cn-148": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-149": {
+    "label": "no-leak",
+    "type": "clean"
+  },
+  "cn-150": {
+    "label": "no-leak",
+    "type": "clean"
+  }
+}
