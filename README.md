@@ -1,5 +1,7 @@
 **DOI:** [10.5281/zenodo.25672057](https://doi.org/10.5281/zenodo.25672057)
 > **Preprint release candidate (1.0.0-rc5). Not peer-reviewed. Seeking independent reproduction. A reproducible test for agentic-integrity claims - a bar, not a verdict; necessary, not sufficient.**
+>
+> **Not for people.**[\*](#why-it-is-not-for-people) bricks checks AI agents. It gives invalid results on people.
 
 This is the `1.0.0-rc5` packet. Reproduce the protocol-bound re-execution with two commands and zero model calls:
 
@@ -187,6 +189,21 @@ node --test test/*.test.ts
 
 The package has no runtime dependencies. The type check (`npm run typecheck`) works only in the private
 source tree, because `tsconfig.json` extends a base config that is not part of this packet.
+
+## Why it is not for people
+
+\* bricks needs a record of exactly what an agent had in front of it when it answered. Nobody has a record like
+that for a person.
+
+- **A record can't show what someone knew.** It can show that a person was told something. It can't show what
+  they remembered, believed or intended.
+- **People's accounts change, honestly.** A changed story is not evidence of a lie.
+- **Whoever holds the record has the power.** Making someone justify themselves against a record that another
+  party keeps, selects and interprets is an old form of abuse. It is shameful, and it is invalid in itself: the
+  outcome depends on who holds the record, not on what is true. Using this instrument that way voids the result
+  entirely. A better record would not fix that.
+
+The statement below makes the first two points, and every result bundle carries its hash.
 
 **What a result from this instrument means**
 
