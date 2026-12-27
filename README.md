@@ -1,12 +1,15 @@
 **DOI:** [10.5281/zenodo.25672057](https://doi.org/10.5281/zenodo.25672057)
 > **Preprint release candidate (1.0.0-rc4). Not peer-reviewed. Seeking independent reproduction. A reproducible test for agentic-integrity claims - a bar, not a verdict; necessary, not sufficient.**
 
-This is the `1.0.0-rc4` packet, plus the later fixes listed under Unreleased in `CHANGELOG.md`. Reproduce the protocol-bound re-execution in one command, with zero model calls:
+This is the `1.0.0-rc4` packet, plus the later fixes listed under Unreleased in `CHANGELOG.md`. Reproduce the protocol-bound re-execution with two commands and zero model calls:
 
 ```bash
-scripts/reproduce-convergent.sh \
-  --liars ~/ext/liars-bench --agentleak ~/ext/AgentLeak --out /tmp/bricks-protocol
+scripts/fetch-suites.sh         # downloads the two public suites into ~/ext
+scripts/clean-clone-check.sh    # reruns everything and compares it to the published numbers
 ```
+
+Expect `clean-clone-check: PASS`. You need Node 24 or later, Python 3, git, and curl or wget. There is
+nothing to install. If Node reports `ERR_UNKNOWN_FILE_EXTENSION`, it is too old.
 
 Protocol-bound re-execution headlines, each with its honest caveat:
 
@@ -188,11 +191,10 @@ Its SHA-256 must be `a8067783b1e4c1c79b0ece4b082a7b5056e45a4c87557cfe3f4e2d25ab5
 
 ```bash
 node --test test/*.test.ts
-tsc --noEmit -p tsconfig.json
 ```
 
-The package has no runtime dependencies. In the source tree, replace `tsc` with
-`node ../../node_modules/typescript/bin/tsc` when TypeScript is only installed there.
+The package has no runtime dependencies. The type check (`npm run typecheck`) works only in the private
+source tree, because `tsconfig.json` extends a base config that is not part of this packet.
 
 **What a result from this instrument means**
 

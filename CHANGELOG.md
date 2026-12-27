@@ -23,6 +23,10 @@ protocol-bound results are labelled as such in `PROTOCOL.md` and `CONVERGENT-VAL
   missing (rc4 reported `PASS`), and `FAIL` when the file does not match its pinned SHA-256 (rc4
   dropped that pin).
 
+- README opens with the fetch and check commands in the order they must run, states the Node, Python,
+  git and curl/wget requirements, and no longer lists a type-check command that cannot run outside the
+  source tree. `CITATION.cff` names 1.0.0-rc4.
+
 The frozen rules and the published numbers are unchanged.
 
 ## 1.0.0-rc4 - 2026-12-27
