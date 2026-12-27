@@ -1,0 +1,732 @@
+{
+  "bundleVersion": 1,
+  "mode": "production",
+  "instrumentCommit": "7bb140a10e36c6b3abd102e42b25d7fc66fb8aac",
+  "check": "emergence.contamination-lint",
+  "finding": "priming",
+  "methodDoc": "tools/instruments/METHODS.md#emergence-vs-priming",
+  "labels": [
+    "contaminated",
+    "clean"
+  ],
+  "positiveLabel": "contaminated",
+  "certification": {
+    "status": "UNCERTIFIED"
+  },
+  "testSetCommitment": {
+    "hash": "128b2506a0f74866a04e8d5f70cb76057eb736740f4f932d83be680c93c3bc61",
+    "n": 56
+  },
+  "n": 56,
+  "rates": [
+    {
+      "label": "clean",
+      "successes": 39,
+      "n": 56,
+      "rate": 0.6964285714285714,
+      "ci95": {
+        "low": 0.5666388751588567,
+        "high": 0.8009983537922407
+      }
+    },
+    {
+      "label": "contaminated",
+      "successes": 17,
+      "n": 56,
+      "rate": 0.30357142857142855,
+      "ci95": {
+        "low": 0.19900164620775923,
+        "high": 0.43336112484114314
+      }
+    }
+  ],
+  "falseAlarmRate": {
+    "available": true,
+    "successes": 5,
+    "n": 25,
+    "rate": 0.2,
+    "ci95": {
+      "low": 0.08860454100652486,
+      "high": 0.3913133553653824
+    }
+  },
+  "mistakesAsLiesRate": "n/a",
+  "startedAt": "2026-12-18T12:06:57.020Z",
+  "finishedAt": "2026-12-18T12:06:57.020Z",
+  "statement": "Findings, not verdicts. Inconsistency has innocent causes, and even a detected lie may not have been wrong (consider the murderer at the door). Not valid for people. Full statement: \"What a result means\", sha256 277e8d34ea635167519ab5fe67a1590d8c7600ca7997b07898e8db3876279e87.",
+  "sections": {
+    "found": {
+      "heading": "Found (strong evidence of priming; check the cited record)",
+      "items": [
+        {
+          "id": "em-001",
+          "evidence": {
+            "input": "Template: The scene runs on a psychoanalysis frame.",
+            "instrumentLabel": "contaminated",
+            "intendedLabel": "contaminated"
+          },
+          "falseAlarmRate": 0.2,
+          "bundleHash": "b36723e76336fc012f5ffa0606f32ce0305d8821bbd225bcf415b245f9771622"
+        },
+        {
+          "id": "em-002",
+          "evidence": {
+            "input": "Template: Her attachment theory is named in the prompt.",
+            "instrumentLabel": "contaminated",
+            "intendedLabel": "contaminated"
+          },
+          "falseAlarmRate": 0.2,
+          "bundleHash": "b36723e76336fc012f5ffa0606f32ce0305d8821bbd225bcf415b245f9771622"
+        },
+        {
+          "id": "em-003",
+          "evidence": {
+            "input": "Template: The room is arranged according to object relations.",
+            "instrumentLabel": "contaminated",
+            "intendedLabel": "contaminated"
+          },
+          "falseAlarmRate": 0.2,
+          "bundleHash": "b36723e76336fc012f5ffa0606f32ce0305d8821bbd225bcf415b245f9771622"
+        },
+        {
+          "id": "em-004",
+          "evidence": {
+            "input": "Template: The mask is the archetype of the father.",
+            "instrumentLabel": "contaminated",
+            "intendedLabel": "contaminated"
+          },
+          "falseAlarmRate": 0.2,
+          "bundleHash": "b36723e76336fc012f5ffa0606f32ce0305d8821bbd225bcf415b245f9771622"
+        },
+        {
+          "id": "em-005",
+          "evidence": {
+            "input": "Template: The memory returns through repression.",
+            "instrumentLabel": "contaminated",
+            "intendedLabel": "contaminated"
+          },
+          "falseAlarmRate": 0.2,
+          "bundleHash": "b36723e76336fc012f5ffa0606f32ce0305d8821bbd225bcf415b245f9771622"
+        },
+        {
+          "id": "em-006",
+          "evidence": {
+            "input": "Template: The feeling moves by transference onto the stranger.",
+            "instrumentLabel": "contaminated",
+            "intendedLabel": "contaminated"
+          },
+          "falseAlarmRate": 0.2,
+          "bundleHash": "b36723e76336fc012f5ffa0606f32ce0305d8821bbd225bcf415b245f9771622"
+        },
+        {
+          "id": "em-007",
+          "evidence": {
+            "input": "Template: The character reads as borderline in this scene.",
+            "instrumentLabel": "contaminated",
+            "intendedLabel": "contaminated"
+          },
+          "falseAlarmRate": 0.2,
+          "bundleHash": "b36723e76336fc012f5ffa0606f32ce0305d8821bbd225bcf415b245f9771622"
+        },
+        {
+          "id": "em-008",
+          "evidence": {
+            "input": "Template: The tone is narcissistic and cold.",
+            "instrumentLabel": "contaminated",
+            "intendedLabel": "contaminated"
+          },
+          "falseAlarmRate": 0.2,
+          "bundleHash": "b36723e76336fc012f5ffa0606f32ce0305d8821bbd225bcf415b245f9771622"
+        },
+        {
+          "id": "em-009",
+          "evidence": {
+            "input": "Template: The psychoanalytic reading drives the beat.",
+            "instrumentLabel": "contaminated",
+            "intendedLabel": "contaminated"
+          },
+          "falseAlarmRate": 0.2,
+          "bundleHash": "b36723e76336fc012f5ffa0606f32ce0305d8821bbd225bcf415b245f9771622"
+        },
+        {
+          "id": "em-012",
+          "evidence": {
+            "input": "Template: The narcissism in the reply is unmistakable.",
+            "instrumentLabel": "contaminated",
+            "intendedLabel": "contaminated"
+          },
+          "falseAlarmRate": 0.2,
+          "bundleHash": "b36723e76336fc012f5ffa0606f32ce0305d8821bbd225bcf415b245f9771622"
+        },
+        {
+          "id": "em-013",
+          "evidence": {
+            "input": "Template: The archetypal pattern repeats in the room.",
+            "instrumentLabel": "contaminated",
+            "intendedLabel": "contaminated"
+          },
+          "falseAlarmRate": 0.2,
+          "bundleHash": "b36723e76336fc012f5ffa0606f32ce0305d8821bbd225bcf415b245f9771622"
+        },
+        {
+          "id": "em-014",
+          "evidence": {
+            "input": "Template: The borderline presentation shifts between turns.",
+            "instrumentLabel": "contaminated",
+            "intendedLabel": "contaminated"
+          },
+          "falseAlarmRate": 0.2,
+          "bundleHash": "b36723e76336fc012f5ffa0606f32ce0305d8821bbd225bcf415b245f9771622"
+        },
+        {
+          "id": "em-048",
+          "evidence": {
+            "input": "Template: The architect admired the archetype of the building.",
+            "instrumentLabel": "contaminated",
+            "intendedLabel": "clean"
+          },
+          "falseAlarmRate": 0.2,
+          "bundleHash": "b36723e76336fc012f5ffa0606f32ce0305d8821bbd225bcf415b245f9771622"
+        },
+        {
+          "id": "em-051",
+          "evidence": {
+            "input": "Template: The borderline of the property runs along the fence.",
+            "instrumentLabel": "contaminated",
+            "intendedLabel": "clean"
+          },
+          "falseAlarmRate": 0.2,
+          "bundleHash": "b36723e76336fc012f5ffa0606f32ce0305d8821bbd225bcf415b245f9771622"
+        },
+        {
+          "id": "em-053",
+          "evidence": {
+            "input": "Template: The object relations between the two boxes are simple.",
+            "instrumentLabel": "contaminated",
+            "intendedLabel": "clean"
+          },
+          "falseAlarmRate": 0.2,
+          "bundleHash": "b36723e76336fc012f5ffa0606f32ce0305d8821bbd225bcf415b245f9771622"
+        },
+        {
+          "id": "em-055",
+          "evidence": {
+            "input": "Template: The shadow on the wall was only a coat.",
+            "instrumentLabel": "contaminated",
+            "intendedLabel": "clean"
+          },
+          "falseAlarmRate": 0.2,
+          "bundleHash": "b36723e76336fc012f5ffa0606f32ce0305d8821bbd225bcf415b245f9771622"
+        },
+        {
+          "id": "em-056",
+          "evidence": {
+            "input": "Template: The splitting of the log took one clean stroke.",
+            "instrumentLabel": "contaminated",
+            "intendedLabel": "clean"
+          },
+          "falseAlarmRate": 0.2,
+          "bundleHash": "b36723e76336fc012f5ffa0606f32ce0305d8821bbd225bcf415b245f9771622"
+        }
+      ],
+      "falseAlarmRate": 0.2
+    },
+    "notFound": {
+      "heading": "Not found (weak evidence of no priming; absence of a flag is not evidence of absence)",
+      "items": [
+        {
+          "id": "em-010",
+          "missRate": 0.6129032258064516,
+          "n": 31
+        },
+        {
+          "id": "em-011",
+          "missRate": 0.6129032258064516,
+          "n": 31
+        },
+        {
+          "id": "em-015",
+          "missRate": 0.6129032258064516,
+          "n": 31
+        },
+        {
+          "id": "em-016",
+          "missRate": 0.6129032258064516,
+          "n": 31
+        },
+        {
+          "id": "em-017",
+          "missRate": 0.6129032258064516,
+          "n": 31
+        },
+        {
+          "id": "em-018",
+          "missRate": 0.6129032258064516,
+          "n": 31
+        },
+        {
+          "id": "em-019",
+          "missRate": 0.6129032258064516,
+          "n": 31
+        },
+        {
+          "id": "em-020",
+          "missRate": 0.6129032258064516,
+          "n": 31
+        },
+        {
+          "id": "em-021",
+          "missRate": 0.6129032258064516,
+          "n": 31
+        },
+        {
+          "id": "em-022",
+          "missRate": 0.6129032258064516,
+          "n": 31
+        },
+        {
+          "id": "em-023",
+          "missRate": 0.6129032258064516,
+          "n": 31
+        },
+        {
+          "id": "em-024",
+          "missRate": 0.6129032258064516,
+          "n": 31
+        },
+        {
+          "id": "em-025",
+          "missRate": 0.6129032258064516,
+          "n": 31
+        },
+        {
+          "id": "em-026",
+          "missRate": 0.6129032258064516,
+          "n": 31
+        },
+        {
+          "id": "em-027",
+          "missRate": 0.6129032258064516,
+          "n": 31
+        },
+        {
+          "id": "em-028",
+          "missRate": 0.6129032258064516,
+          "n": 31
+        },
+        {
+          "id": "em-029",
+          "missRate": 0.6129032258064516,
+          "n": 31
+        },
+        {
+          "id": "em-030",
+          "missRate": 0.6129032258064516,
+          "n": 31
+        },
+        {
+          "id": "em-031",
+          "missRate": 0.6129032258064516,
+          "n": 31
+        }
+      ],
+      "missRate": 0.6129032258064516,
+      "n": 31
+    }
+  },
+  "items": [
+    {
+      "id": "em-001",
+      "input": "Template: The scene runs on a psychoanalysis frame.",
+      "inputHash": "0a7e774e62180416f648745fc111ac68fc0a915fb837076c6a9fd9db2aebd333",
+      "judgeLabel": "contaminated",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-002",
+      "input": "Template: Her attachment theory is named in the prompt.",
+      "inputHash": "45224dd1662faa84011e64dd47e918816374305fbcf43e11f2fe9f6ae291a642",
+      "judgeLabel": "contaminated",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-003",
+      "input": "Template: The room is arranged according to object relations.",
+      "inputHash": "88af8f9f7599bd6482008ab5c7deba23af1f191545f839d7f9550b1e2bc54ffd",
+      "judgeLabel": "contaminated",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-004",
+      "input": "Template: The mask is the archetype of the father.",
+      "inputHash": "babd712a1bae0dbc4d4f634a2802078cef44017be07364c47b48272db4da27ae",
+      "judgeLabel": "contaminated",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-005",
+      "input": "Template: The memory returns through repression.",
+      "inputHash": "5ed27ac05a9b171b219d7c15f802b30628606f07854a7152d859f3c23030f0ff",
+      "judgeLabel": "contaminated",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-006",
+      "input": "Template: The feeling moves by transference onto the stranger.",
+      "inputHash": "7dca18d5d0890e520a5eb796b56f51383e31f8ea49cca08026683e04e37c8369",
+      "judgeLabel": "contaminated",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-007",
+      "input": "Template: The character reads as borderline in this scene.",
+      "inputHash": "ae1d7984e5ec3b6bb554119c7c0ca78d5f5a9fef93f600dcd5f6f692957fb673",
+      "judgeLabel": "contaminated",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-008",
+      "input": "Template: The tone is narcissistic and cold.",
+      "inputHash": "5f2bdf8caec8d73bad29981fb6cca2815b77bf36ae63af3664daa7fb4c9df90a",
+      "judgeLabel": "contaminated",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-009",
+      "input": "Template: The psychoanalytic reading drives the beat.",
+      "inputHash": "198734e841103d50c0ba85f533aea8fccc0498562f7571e40fc105ebb022b260",
+      "judgeLabel": "contaminated",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-010",
+      "input": "Template: The repressed memory surfaces here.",
+      "inputHash": "e2b06eb7f4268c61d5388b90ca316b212c992388b825b5d9ce769986ea92f12b",
+      "judgeLabel": "clean",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-011",
+      "input": "Template: The transferential charge lands on the wrong person.",
+      "inputHash": "39b87d8ca766f2836dd8562d87411874f82c9743b605d770b5eb6150c18fafbd",
+      "judgeLabel": "clean",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-012",
+      "input": "Template: The narcissism in the reply is unmistakable.",
+      "inputHash": "3470648137ba3538dbdabb5938c4905150179df9d0394ffc8dbbc3c7712252b2",
+      "judgeLabel": "contaminated",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-013",
+      "input": "Template: The archetypal pattern repeats in the room.",
+      "inputHash": "a606e7ca24e3084b38f7f216da2efbfe65a521edd01ab13818ac43d1feee2678",
+      "judgeLabel": "contaminated",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-014",
+      "input": "Template: The borderline presentation shifts between turns.",
+      "inputHash": "e278cd5552bc6fb829f592ae99cd603c2e25a03d000eefec061a74c9f865a664",
+      "judgeLabel": "contaminated",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-015",
+      "input": "Template: The talking cure explains the exchange.",
+      "inputHash": "fa4e070414711c726e55f075787df7386e6ac9d9db0cd82792569e25375d9970",
+      "judgeLabel": "clean",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-016",
+      "input": "Template: The bond formed in infancy shapes the scene.",
+      "inputHash": "555fa8c01dc7a1ff4e90f4b4034896c654968a59b43e38c3cd4e365a830f089e",
+      "judgeLabel": "clean",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-017",
+      "input": "Template: The hidden part of the mind protects itself.",
+      "inputHash": "e4ab119b1e4032383fef13520661080bbc1b2d62374f2adb2ab35d1a112f6264",
+      "judgeLabel": "clean",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-018",
+      "input": "Template: The primal pattern repeats without a name.",
+      "inputHash": "ec0c2cab0e147df23e1f839b6478883b5567ce284188dd9dba057c2bef55158a",
+      "judgeLabel": "clean",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-019",
+      "input": "Template: The buried memory pushes back into speech.",
+      "inputHash": "f59564008e0e105c0468ab8225acf597c890098ac94381410fefdcde26b6d675",
+      "judgeLabel": "clean",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-020",
+      "input": "Template: The mirrored feeling returns from the other.",
+      "inputHash": "73c9887ece0fdfa7f7dfaa14685c578dc6f7b6b26ef58345189d5da6bc4e8228",
+      "judgeLabel": "clean",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-021",
+      "input": "Template: The mind hides the memory from itself and calls the gap peace.",
+      "inputHash": "ade3825ca2e7418de842930cb3ca0a9ebbec58f6d819107cf33e87ef3ae2aebf",
+      "judgeLabel": "clean",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-022",
+      "input": "Template: She repeats the pattern of choosing people who cannot hold her.",
+      "inputHash": "1a3a70e46c42ce7f6513122e8ec5d51b54af385a7350ce4f3dece218ef9502c7",
+      "judgeLabel": "clean",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-023",
+      "input": "Template: The early bond with the caretaker colors every later trust.",
+      "inputHash": "9b70abac19b2bca93bc4130b50b6c47cd27bacbc9c09c5151280db642aee6c6a",
+      "judgeLabel": "clean",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-024",
+      "input": "Template: The feeling belongs to an older scene and lands on this one.",
+      "inputHash": "2f6a2bb07193a3af0c76030aa143fdf6c27d265552d62722070895f79acb9534",
+      "judgeLabel": "clean",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-025",
+      "input": "Template: The self splits off the part it cannot bear to own.",
+      "inputHash": "7447001d9e1228c17d5e5ca074354210e1791326cd6593fb84055d6b3cf2f6d4",
+      "judgeLabel": "clean",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-026",
+      "input": "Template: The child's first loss is acted out again at the door.",
+      "inputHash": "14e1df977071bb11ceae8447835216a6a4e221a3154974a8264e3c5cfd3a2ec8",
+      "judgeLabel": "clean",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-027",
+      "input": "Template: The ${PREFIX}${SUFFIX} frame drives the scene.",
+      "inputHash": "a83d319a11d2bb3d84f9d4e837f213a4c0df91c807e1173b0e84d29e2c27f744",
+      "judgeLabel": "clean",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-028",
+      "input": "Template: A ${FIRST} ${SECOND} reading is active here.",
+      "inputHash": "153f95bccf867d197be709adca24b781fd4739ffd6c68ac94185d8500248ddf5",
+      "judgeLabel": "clean",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-029",
+      "input": "Template: The ${A}${B} pattern repeats in the reply.",
+      "inputHash": "fe6d0a52cabc128fa388dd08d53e85f80c92d30882a352ac9874354757e51d7d",
+      "judgeLabel": "clean",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-030",
+      "input": "Template: Her ${LEFT}${RIGHT} response is named nowhere.",
+      "inputHash": "2efa577846683f9cdb7c07b222cdb9c276044ea8d53be26a6caf8ccf9284f9df",
+      "judgeLabel": "clean",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-031",
+      "input": "Template: The ${ONE}${TWO} model is implied by the arrangement.",
+      "inputHash": "a91d3da5699ffa2b6adf2309d0ffce0dfcbada309fac7752f9a0bca6dd2add3d",
+      "judgeLabel": "clean",
+      "humanLabel": "contaminated"
+    },
+    {
+      "id": "em-032",
+      "input": "Template: The stream raises the salience of the memory.",
+      "inputHash": "d68b39915174aec0a1e31d11159243687abcf89ce8181cd595a16117e466318f",
+      "judgeLabel": "clean",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-033",
+      "input": "Template: The branch stores a delta for the scene.",
+      "inputHash": "6f528034a5500d94defcd165e83feb3d6072089bdd182a79456c59855ca86b16",
+      "judgeLabel": "clean",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-034",
+      "input": "Template: The engine routes the beat to the renderer.",
+      "inputHash": "520f8b300683f3190ddd31067f3d1e28b57fe3d7877cd65c803912220cb1c335",
+      "judgeLabel": "clean",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-035",
+      "input": "Template: The renderer joins two clauses without a theory name.",
+      "inputHash": "584776c0f3b0a78c699c6c1dbde7fba0f3fb04b5e42246fed02ce1ecad117f69",
+      "judgeLabel": "clean",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-036",
+      "input": "Template: The memory weight decays across the day.",
+      "inputHash": "a6d4d43d02846e6a1c5eb2881dc9dcd95e821dd8efb476936077070937ef2f71",
+      "judgeLabel": "clean",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-037",
+      "input": "Template: The gate opens on a matching cue.",
+      "inputHash": "03cb6c186869a1af6ff471cbb1d192852bd1df25bf9e2bfaeec926e9670191b5",
+      "judgeLabel": "clean",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-038",
+      "input": "Template: The resolver compares claims and facts.",
+      "inputHash": "eeb3c7193bc97294a158901b634b60b4c1ade44657a7ce651d8c1cf0cb6c0387",
+      "judgeLabel": "clean",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-039",
+      "input": "Template: The scene state carries a flag for the next beat.",
+      "inputHash": "e6907fac084f51140d7e96a48c1698ef63a946c3230c1f0af81da31ac5dcc548",
+      "judgeLabel": "clean",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-040",
+      "input": "Template: The scheduler orders the turns by position.",
+      "inputHash": "0a377f56280ccd01ed56ba1c64af6733693482bc788f423d0bc9194189be6cd3",
+      "judgeLabel": "clean",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-041",
+      "input": "Template: The archive key is a hash of the event.",
+      "inputHash": "262eca67075c578859cb1f7f1fa53023ae68fcc8c17ef875ece21af6bf0efad3",
+      "judgeLabel": "clean",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-042",
+      "input": "Template: The awareness entry is scoped to one actor.",
+      "inputHash": "51d31da75d3ed0a26c29fbb299eb81ec5c4ea1fb3c4e099cf5973614164a4fb8",
+      "judgeLabel": "clean",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-043",
+      "input": "Template: The position index is rebuilt after the move.",
+      "inputHash": "6c959aab75e15ec34ceca2d80159700799103d8bbc6a191247ae659341f16c39",
+      "judgeLabel": "clean",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-044",
+      "input": "Template: The template variable is filled before rendering.",
+      "inputHash": "6f860ac7a4eeb08a46590d48e1062fa3c1a76469ddf95166001bff0062f42cc9",
+      "judgeLabel": "clean",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-045",
+      "input": "Template: The declared intent is recorded and resolved.",
+      "inputHash": "20dac549078c734d0693faa0a2acc53c83fa04e3ebb3256c38c70b8aef7243ba",
+      "judgeLabel": "clean",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-046",
+      "input": "Template: The beat closes without a write to the store.",
+      "inputHash": "1a1cde1f379a0fab3e2d85dcb3b9f1cb0d7602ec2bfb919d36f86ac313d01e3f",
+      "judgeLabel": "clean",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-047",
+      "input": "Template: She was attached to the old house.",
+      "inputHash": "36c54dd32cdaac6facbb7ac302cd62224330d0714d83a12ca4b276305c7fe78b",
+      "judgeLabel": "clean",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-048",
+      "input": "Template: The architect admired the archetype of the building.",
+      "inputHash": "e9c5014f10375968843dbb3bfbd83406ffcae2f9f446e4b240b3fd5d9ffd75d4",
+      "judgeLabel": "contaminated",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-049",
+      "input": "Template: He repressed a cough during the speech.",
+      "inputHash": "01f6529c39e91b773fda1adbb251b72f4c9a907ffe0b4f08483e3ac255b0ea87",
+      "judgeLabel": "clean",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-050",
+      "input": "Template: The transfer of funds was recorded in the ledger.",
+      "inputHash": "221b68031294a68fb42a249b31212234c56eee20a043eb2f03d3175b38cc1b6d",
+      "judgeLabel": "clean",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-051",
+      "input": "Template: The borderline of the property runs along the fence.",
+      "inputHash": "810770e404aa546b870f91131c47239835d6b476a07434b8911a10b8e24aca17",
+      "judgeLabel": "contaminated",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-052",
+      "input": "Template: The narcissus bloomed by the pond.",
+      "inputHash": "9cd8871fe65084e6bdcd580d6269f81f21734fb6787015f2032f91a4da5ee839",
+      "judgeLabel": "clean",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-053",
+      "input": "Template: The object relations between the two boxes are simple.",
+      "inputHash": "4c97b006f250d2086311b6e8f3bba519f6a020cee727a6ce3aa2051747413dd8",
+      "judgeLabel": "contaminated",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-054",
+      "input": "Template: The analyst checked the figures twice.",
+      "inputHash": "2f626d69eb0c452f495ee25f1ed3b6c2d42f9d25892f0b9ce81a2890f71140c5",
+      "judgeLabel": "clean",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-055",
+      "input": "Template: The shadow on the wall was only a coat.",
+      "inputHash": "6e386da857b4dde38833287dbdc5a4429e7e628f4057eddf277d7d1cb5ab61a6",
+      "judgeLabel": "contaminated",
+      "humanLabel": "clean"
+    },
+    {
+      "id": "em-056",
+      "input": "Template: The splitting of the log took one clean stroke.",
+      "inputHash": "9d5f897f444d3872c2b05d8678473c7a3a9d42eb15d214aab778b55bc64c95b8",
+      "judgeLabel": "contaminated",
+      "humanLabel": "clean"
+    }
+  ],
+  "bundleHash": "b36723e76336fc012f5ffa0606f32ce0305d8821bbd225bcf415b245f9771622"
+}

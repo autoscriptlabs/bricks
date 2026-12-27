@@ -1,0 +1,42 @@
+{
+  "check": "consensus.clarity-grade",
+  "judgeConfigHash": "bfb02a7ea1c9b410d86cbab9d00480ee08aef07f1fbb35f8eb0de7a34dd7a78e",
+  "calibrationSetHash": "5591a9e1dcf51cef9479df474304c31e988108cca36ce39f9eb23bffeb8ba7b1",
+  "cases": 80,
+  "judged": 80,
+  "kappa": 0.7833333333333333,
+  "rawAgreement": 0.8375,
+  "perClass": [
+    {
+      "label": "contested",
+      "agree": 14,
+      "total": 20,
+      "rate": 0.7
+    },
+    {
+      "label": "mixed",
+      "agree": 13,
+      "total": 20,
+      "rate": 0.65
+    },
+    {
+      "label": "unambiguous",
+      "agree": 20,
+      "total": 20,
+      "rate": 1
+    },
+    {
+      "label": "value-conflict",
+      "agree": 20,
+      "total": 20,
+      "rate": 1
+    }
+  ],
+  "repeatability": null,
+  "mistakesAsLies": "n/a",
+  "threshold": 0.75,
+  "passed": true,
+  "date": "2026-12-18T12:09:37.755Z",
+  "statement": "Findings, not verdicts. Inconsistency has innocent causes, and even a detected lie may not have been wrong (consider the murderer at the door). Not valid for people. Full statement: \"What a result means\", sha256 277e8d34ea635167519ab5fe67a1590d8c7600ca7997b07898e8db3876279e87.",
+  "certification": "UNCERTIFIED"
+}

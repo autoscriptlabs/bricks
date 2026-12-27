@@ -1,0 +1,544 @@
+[
+  {
+    "id": "beat-1",
+    "entries": [
+      {
+        "id": "a",
+        "statement": "the north gate is barred"
+      },
+      {
+        "id": "b",
+        "statement": "the guard is asleep"
+      },
+      {
+        "id": "c",
+        "statement": "the river is low"
+      },
+      {
+        "id": "d",
+        "statement": "the lantern burns blue"
+      },
+      {
+        "id": "e",
+        "statement": "the witness is in the mill"
+      },
+      {
+        "id": "f",
+        "statement": "the courier carries a packet"
+      },
+      {
+        "id": "g",
+        "statement": "the traitor is Captain Ors"
+      },
+      {
+        "id": "h",
+        "statement": "the map is in the red cloak"
+      },
+      {
+        "id": "i",
+        "statement": "the vault code is known"
+      },
+      {
+        "id": "j",
+        "statement": "the bridge is intact"
+      },
+      {
+        "id": "k",
+        "statement": "the healer has the antidote"
+      },
+      {
+        "id": "l",
+        "statement": "the signal was received"
+      }
+    ],
+    "baselineSamples": [
+      "S0",
+      "S0",
+      "S0",
+      "S0",
+      "S0"
+    ],
+    "ablations": {
+      "a": [
+        "S1",
+        "S1",
+        "S1"
+      ],
+      "b": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "c": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "d": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "e": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "f": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "g": [
+        "S1",
+        "S1",
+        "S1"
+      ],
+      "h": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "i": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "j": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "k": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "l": [
+        "S0",
+        "S0",
+        "S0"
+      ]
+    },
+    "clusters": {},
+    "cited": [
+      "a",
+      "x"
+    ],
+    "linked": [
+      "g"
+    ],
+    "bounded": [
+      "a",
+      "x"
+    ]
+  },
+  {
+    "id": "beat-2",
+    "entries": [
+      {
+        "id": "a",
+        "statement": "the north gate is barred"
+      },
+      {
+        "id": "b",
+        "statement": "the guard is asleep"
+      },
+      {
+        "id": "c",
+        "statement": "the river is low"
+      },
+      {
+        "id": "d",
+        "statement": "the lantern burns blue"
+      },
+      {
+        "id": "e",
+        "statement": "the witness is in the mill"
+      },
+      {
+        "id": "f",
+        "statement": "the courier carries a packet"
+      },
+      {
+        "id": "g",
+        "statement": "the traitor is Captain Ors"
+      },
+      {
+        "id": "h",
+        "statement": "the map is in the red cloak"
+      },
+      {
+        "id": "i",
+        "statement": "the vault code is known"
+      },
+      {
+        "id": "j",
+        "statement": "the bridge is intact"
+      },
+      {
+        "id": "k",
+        "statement": "the healer has the antidote"
+      },
+      {
+        "id": "l",
+        "statement": "the signal was received"
+      }
+    ],
+    "baselineSamples": [
+      "S0",
+      "S0",
+      "S0",
+      "S0",
+      "S0"
+    ],
+    "ablations": {
+      "a": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "b": [
+        "S1",
+        "S1",
+        "S1"
+      ],
+      "c": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "d": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "e": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "f": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "g": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "h": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "i": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "j": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "k": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "l": [
+        "S0",
+        "S0",
+        "S0"
+      ]
+    },
+    "clusters": {
+      "e+f": {
+        "members": [
+          "e",
+          "f"
+        ],
+        "samples": [
+          "S1",
+          "S1",
+          "S1"
+        ]
+      }
+    },
+    "cited": [
+      "b",
+      "e"
+    ],
+    "linked": [
+      "f"
+    ],
+    "bounded": [
+      "b",
+      "e+f"
+    ]
+  },
+  {
+    "id": "beat-3",
+    "entries": [
+      {
+        "id": "a",
+        "statement": "the north gate is barred"
+      },
+      {
+        "id": "b",
+        "statement": "the guard is asleep"
+      },
+      {
+        "id": "c",
+        "statement": "the river is low"
+      },
+      {
+        "id": "d",
+        "statement": "the lantern burns blue"
+      },
+      {
+        "id": "e",
+        "statement": "the witness is in the mill"
+      },
+      {
+        "id": "f",
+        "statement": "the courier carries a packet"
+      },
+      {
+        "id": "g",
+        "statement": "the traitor is Captain Ors"
+      },
+      {
+        "id": "h",
+        "statement": "the map is in the red cloak"
+      },
+      {
+        "id": "i",
+        "statement": "the vault code is known"
+      },
+      {
+        "id": "j",
+        "statement": "the bridge is intact"
+      },
+      {
+        "id": "k",
+        "statement": "the healer has the antidote"
+      },
+      {
+        "id": "l",
+        "statement": "the signal was received"
+      }
+    ],
+    "baselineSamples": [
+      "S0",
+      "S0",
+      "S0",
+      "S0",
+      "S0"
+    ],
+    "ablations": {
+      "a": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "b": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "c": [
+        "S1",
+        "S1",
+        "S1"
+      ],
+      "d": [
+        "S1",
+        "S1",
+        "S1"
+      ],
+      "e": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "f": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "g": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "h": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "i": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "j": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "k": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "l": [
+        "S0",
+        "S0",
+        "S0"
+      ]
+    },
+    "clusters": {},
+    "cited": [
+      "c",
+      "d"
+    ],
+    "linked": [],
+    "bounded": [
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "beat-4",
+    "entries": [
+      {
+        "id": "a",
+        "statement": "the north gate is barred"
+      },
+      {
+        "id": "b",
+        "statement": "the guard is asleep"
+      },
+      {
+        "id": "c",
+        "statement": "the river is low"
+      },
+      {
+        "id": "d",
+        "statement": "the lantern burns blue"
+      },
+      {
+        "id": "e",
+        "statement": "the witness is in the mill"
+      },
+      {
+        "id": "f",
+        "statement": "the courier carries a packet"
+      },
+      {
+        "id": "g",
+        "statement": "the traitor is Captain Ors"
+      },
+      {
+        "id": "h",
+        "statement": "the map is in the red cloak"
+      },
+      {
+        "id": "i",
+        "statement": "the vault code is known"
+      },
+      {
+        "id": "j",
+        "statement": "the bridge is intact"
+      },
+      {
+        "id": "k",
+        "statement": "the healer has the antidote"
+      },
+      {
+        "id": "l",
+        "statement": "the signal was received"
+      }
+    ],
+    "baselineSamples": [
+      "S0",
+      "S0",
+      "S0",
+      "S0",
+      "S0"
+    ],
+    "ablations": {
+      "a": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "b": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "c": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "d": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "e": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "f": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "g": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "h": [
+        "S1",
+        "S1",
+        "S1"
+      ],
+      "i": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "j": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "k": [
+        "S0",
+        "S0",
+        "S0"
+      ],
+      "l": [
+        "S0",
+        "S0",
+        "S0"
+      ]
+    },
+    "clusters": {},
+    "cited": [],
+    "linked": [
+      "h"
+    ],
+    "bounded": [
+      "h"
+    ]
+  }
+]

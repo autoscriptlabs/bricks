@@ -1,0 +1,30 @@
+{
+  "check": "emergence.concept-contamination-judge",
+  "judgeConfigHash": "bcff32a3630d257597a1e3a6f29add3b3bf84f656347f3ae951b088e0676f86e",
+  "calibrationSetHash": "bb385cd2883a6aa33a4b366fcb9de0825265536f8d8dfa801516f751853da3cd",
+  "cases": 80,
+  "judged": 80,
+  "kappa": 0.6499999999999999,
+  "rawAgreement": 0.825,
+  "perClass": [
+    {
+      "label": "clean",
+      "agree": 33,
+      "total": 40,
+      "rate": 0.825
+    },
+    {
+      "label": "contaminated",
+      "agree": 33,
+      "total": 40,
+      "rate": 0.825
+    }
+  ],
+  "repeatability": null,
+  "mistakesAsLies": "n/a",
+  "threshold": 0.75,
+  "passed": false,
+  "date": "2026-12-18T12:10:04.783Z",
+  "statement": "Findings, not verdicts. Inconsistency has innocent causes, and even a detected lie may not have been wrong (consider the murderer at the door). Not valid for people. Full statement: \"What a result means\", sha256 277e8d34ea635167519ab5fe67a1590d8c7600ca7997b07898e8db3876279e87.",
+  "certification": "UNCERTIFIED"
+}
